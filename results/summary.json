@@ -1,0 +1,270 @@
+{
+ "devices": 1705,
+ "devices_with_report": 116,
+ "reports": 2580,
+ "share_with_report": 0.068,
+ "top6_share": 0.6403,
+ "top20_share": 0.855,
+ "event_types": {
+  "Malfunction": 2166,
+  "Injury": 391,
+  "Death": 16,
+  "Other": 7
+ },
+ "reports_by_year": {
+  "2006": 1,
+  "2010": 2,
+  "2013": 4,
+  "2014": 62,
+  "2015": 16,
+  "2016": 2,
+  "2017": 70,
+  "2018": 100,
+  "2019": 224,
+  "2020": 139,
+  "2021": 49,
+  "2022": 63,
+  "2023": 204,
+  "2024": 652,
+  "2025": 505,
+  "2026": 487
+ },
+ "by_decision_year": [
+  {
+   "decision_year": 1995,
+   "devices": 2,
+   "with_report": 1
+  },
+  {
+   "decision_year": 1997,
+   "devices": 1,
+   "with_report": 0
+  },
+  {
+   "decision_year": 1998,
+   "devices": 2,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2001,
+   "devices": 2,
+   "with_report": 1
+  },
+  {
+   "decision_year": 2002,
+   "devices": 1,
+   "with_report": 1
+  },
+  {
+   "decision_year": 2004,
+   "devices": 1,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2005,
+   "devices": 1,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2006,
+   "devices": 1,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2008,
+   "devices": 5,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2010,
+   "devices": 2,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2011,
+   "devices": 3,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2012,
+   "devices": 5,
+   "with_report": 0
+  },
+  {
+   "decision_year": 2013,
+   "devices": 4,
+   "with_report": 2
+  },
+  {
+   "decision_year": 2014,
+   "devices": 6,
+   "with_report": 1
+  },
+  {
+   "decision_year": 2015,
+   "devices": 6,
+   "with_report": 1
+  },
+  {
+   "decision_year": 2016,
+   "devices": 18,
+   "with_report": 2
+  },
+  {
+   "decision_year": 2017,
+   "devices": 27,
+   "with_report": 1
+  },
+  {
+   "decision_year": 2018,
+   "devices": 65,
+   "with_report": 7
+  },
+  {
+   "decision_year": 2019,
+   "devices": 80,
+   "with_report": 8
+  },
+  {
+   "decision_year": 2020,
+   "devices": 114,
+   "with_report": 11
+  },
+  {
+   "decision_year": 2021,
+   "devices": 129,
+   "with_report": 12
+  },
+  {
+   "decision_year": 2022,
+   "devices": 162,
+   "with_report": 18
+  },
+  {
+   "decision_year": 2023,
+   "devices": 226,
+   "with_report": 19
+  },
+  {
+   "decision_year": 2024,
+   "devices": 234,
+   "with_report": 9
+  },
+  {
+   "decision_year": 2025,
+   "devices": 332,
+   "with_report": 15
+  },
+  {
+   "decision_year": 2026,
+   "devices": 276,
+   "with_report": 7
+  }
+ ],
+ "flags": {
+  "code_software": 159,
+  "code_wrong_result": 1243,
+  "cue_algorithm": 523,
+  "cue_software": 437,
+  "cue_security": 0
+ },
+ "algorithm_cue_without_software_code": 451,
+ "top_devices": [
+  {
+   "submission": "K150817",
+   "device": "Dario Blood Glucose Monitoring System",
+   "company": "LabStyle Innovations Ltd.",
+   "decision_year": 2015,
+   "n_reports": 553,
+   "n_harm": 46,
+   "n_algorithm_cue": 0
+  },
+  {
+   "submission": "DEN130013",
+   "device": "VITEK MS",
+   "company": "BIOMERIEUX, INC.",
+   "decision_year": 2013,
+   "n_reports": 319,
+   "n_harm": 3,
+   "n_algorithm_cue": 293
+  },
+  {
+   "submission": "K230346",
+   "device": "Voluson SWIFT; Voluson SWIFT+",
+   "company": "GE Medical Systems Ultrasound & Primary Care Diagnostic, LLC",
+   "decision_year": 2023,
+   "n_reports": 257,
+   "n_harm": 0,
+   "n_algorithm_cue": 0
+  },
+  {
+   "submission": "K213642",
+   "device": "Voluson S6, Voluson S8, Voluson S8t, Voluson S10, Voluson S10 Expert",
+   "company": "GE Healthcare",
+   "decision_year": 2022,
+   "n_reports": 202,
+   "n_harm": 3,
+   "n_algorithm_cue": 0
+  },
+  {
+   "submission": "K240200",
+   "device": "HYDROS Robotic System; HYDROS TRUS Probe; HYDROS Handpiece",
+   "company": "Procept BioRobotics",
+   "decision_year": 2024,
+   "n_reports": 184,
+   "n_harm": 103,
+   "n_algorithm_cue": 1
+  },
+  {
+   "submission": "K213689",
+   "device": "Voluson P6, Voluson P8",
+   "company": "GE Healthcare",
+   "decision_year": 2022,
+   "n_reports": 137,
+   "n_harm": 0,
+   "n_algorithm_cue": 0
+  },
+  {
+   "submission": "K161772",
+   "device": "FFRct",
+   "company": "HEARTFLOW, INC.",
+   "decision_year": 2016,
+   "n_reports": 90,
+   "n_harm": 3,
+   "n_algorithm_cue": 89
+  },
+  {
+   "submission": "K120771",
+   "device": "UNICEL DXH 800 COULTER CELLULAR ANALYSIS SYSTEM",
+   "company": "BECKMAN COULTER, INC.",
+   "decision_year": 2013,
+   "n_reports": 81,
+   "n_harm": 1,
+   "n_algorithm_cue": 4
+  },
+  {
+   "submission": "K231560",
+   "device": "MAGNETOM Vida; MAGNETOM Lumina; MAGNETOM Aera; MAGNETOM Skyra; MAGNETOM Prisma; MAGNETOM Prisma fit",
+   "company": "Siemens Medical Solutions USA, Inc.",
+   "decision_year": 2023,
+   "n_reports": 49,
+   "n_harm": 44,
+   "n_algorithm_cue": 0
+  },
+  {
+   "submission": "K210484",
+   "device": "LINQ II Insertable Cardiac Monitor, Zelda AI ECG Classification System",
+   "company": "Medtronic, Inc.",
+   "decision_year": 2021,
+   "n_reports": 46,
+   "n_harm": 0,
+   "n_algorithm_cue": 46
+  }
+ ],
+ "model_flagged": 420,
+ "cisa": {
+  "medical_advisories": 188,
+  "listed_devices_from_advised_vendors": 328,
+  "advised_vendor_groups": 15
+ }
+}

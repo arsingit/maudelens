@@ -1,0 +1,441 @@
+{
+ "devices_listed": 1709,
+ "devices_queried": 1705,
+ "reports": 2580,
+ "devices_with_report": 116,
+ "share_with_report": 0.068,
+ "devices_with_injury_or_death": 66,
+ "cohorts": {
+  "before_2022": {
+   "devices": 475,
+   "with_report": 48,
+   "share": 0.1011
+  },
+  "2022_2023": {
+   "devices": 388,
+   "with_report": 37,
+   "share": 0.0954
+  },
+  "2024_2026": {
+   "devices": 842,
+   "with_report": 31,
+   "share": 0.0368
+  }
+ },
+ "H4_ratio": 2.75,
+ "H4_supported": false,
+ "H4_fisher_p": 5.160410794617218e-06,
+ "logit_odds_ratio": {
+  "per_year_on_market": 1.097,
+  "radiology_vs_other": 0.82
+ },
+ "by_panel": [
+  {
+   "panel": "Radiology",
+   "devices": 1293,
+   "with_report": 81,
+   "reports": 957
+  },
+  {
+   "panel": "Cardiovascular",
+   "devices": 162,
+   "with_report": 15,
+   "reports": 334
+  },
+  {
+   "panel": "Neurology",
+   "devices": 76,
+   "with_report": 10,
+   "reports": 120
+  },
+  {
+   "panel": "Anesthesiology",
+   "devices": 34,
+   "with_report": 0,
+   "reports": 0
+  },
+  {
+   "panel": "Gastroenterology-Urology",
+   "devices": 31,
+   "with_report": 0,
+   "reports": 0
+  },
+  {
+   "panel": "Hematology",
+   "devices": 22,
+   "with_report": 2,
+   "reports": 82
+  },
+  {
+   "panel": "Pathology",
+   "devices": 12,
+   "with_report": 1,
+   "reports": 12
+  },
+  {
+   "panel": "Ophthalmic",
+   "devices": 11,
+   "with_report": 0,
+   "reports": 0
+  }
+ ],
+ "device_years": 6423.0,
+ "reports_per_100_device_years": 40.2,
+ "top_shares": {
+  "top1": 0.2143,
+  "top3": 0.4376,
+  "top6": 0.6403,
+  "top10": 0.7434,
+  "top20": 0.855
+ },
+ "gini_all_devices": 0.988,
+ "top_devices": [
+  {
+   "submission": "K150817",
+   "device": "Dario Blood Glucose Monitoring System",
+   "company": "LabStyle Innovations Ltd.",
+   "panel": "Clinical Chemistry",
+   "decision_year": 2015,
+   "n_reports": 553,
+   "n_injury": 44,
+   "n_death": 2
+  },
+  {
+   "submission": "DEN130013",
+   "device": "VITEK MS",
+   "company": "BIOMERIEUX, INC.",
+   "panel": "Microbiology",
+   "decision_year": 2013,
+   "n_reports": 319,
+   "n_injury": 3,
+   "n_death": 0
+  },
+  {
+   "submission": "K230346",
+   "device": "Voluson SWIFT; Voluson SWIFT+",
+   "company": "GE Medical Systems Ultrasound & Primary Care Diagnostic, LLC",
+   "panel": "Radiology",
+   "decision_year": 2023,
+   "n_reports": 257,
+   "n_injury": 0,
+   "n_death": 0
+  },
+  {
+   "submission": "K213642",
+   "device": "Voluson S6, Voluson S8, Voluson S8t, Voluson S10, Voluson S10 Expert",
+   "company": "GE Healthcare",
+   "panel": "Radiology",
+   "decision_year": 2022,
+   "n_reports": 202,
+   "n_injury": 3,
+   "n_death": 0
+  },
+  {
+   "submission": "K240200",
+   "device": "HYDROS Robotic System; HYDROS TRUS Probe; HYDROS Handpiece",
+   "company": "Procept BioRobotics",
+   "panel": "General and Plastic Surgery",
+   "decision_year": 2024,
+   "n_reports": 184,
+   "n_injury": 96,
+   "n_death": 7
+  },
+  {
+   "submission": "K213689",
+   "device": "Voluson P6, Voluson P8",
+   "company": "GE Healthcare",
+   "panel": "Radiology",
+   "decision_year": 2022,
+   "n_reports": 137,
+   "n_injury": 0,
+   "n_death": 0
+  },
+  {
+   "submission": "K161772",
+   "device": "FFRct",
+   "company": "HEARTFLOW, INC.",
+   "panel": "Cardiovascular",
+   "decision_year": 2016,
+   "n_reports": 90,
+   "n_injury": 3,
+   "n_death": 0
+  },
+  {
+   "submission": "K120771",
+   "device": "UNICEL DXH 800 COULTER CELLULAR ANALYSIS SYSTEM",
+   "company": "BECKMAN COULTER, INC.",
+   "panel": "Hematology",
+   "decision_year": 2013,
+   "n_reports": 81,
+   "n_injury": 1,
+   "n_death": 0
+  },
+  {
+   "submission": "K231560",
+   "device": "MAGNETOM Vida; MAGNETOM Lumina; MAGNETOM Aera; MAGNETOM Skyra; MAGNETOM Prisma; MAGNETOM Prisma fit",
+   "company": "Siemens Medical Solutions USA, Inc.",
+   "panel": "Radiology",
+   "decision_year": 2023,
+   "n_reports": 49,
+   "n_injury": 44,
+   "n_death": 0
+  },
+  {
+   "submission": "K210484",
+   "device": "LINQ II Insertable Cardiac Monitor, Zelda AI ECG Classification System",
+   "company": "Medtronic, Inc.",
+   "panel": "Cardiovascular",
+   "decision_year": 2021,
+   "n_reports": 46,
+   "n_injury": 0,
+   "n_death": 0
+  }
+ ],
+ "median_reports_among_reported": 3.0,
+ "devices_with_one_report": 32,
+ "reports_by_year": {
+  "2006": 1,
+  "2010": 2,
+  "2013": 4,
+  "2014": 62,
+  "2015": 16,
+  "2016": 2,
+  "2017": 70,
+  "2018": 100,
+  "2019": 224,
+  "2020": 139,
+  "2021": 49,
+  "2022": 63,
+  "2023": 204,
+  "2024": 652,
+  "2025": 505,
+  "2026": 487
+ },
+ "event_types": {
+  "Malfunction": 2166,
+  "Injury": 391,
+  "Death": 16,
+  "Other": 7
+ },
+ "reports_2024_2026": 1644,
+ "source_types": {
+  "foreign": 1009,
+  "health professional": 984,
+  "user facility": 852,
+  "company representation": 656,
+  "consumer": 590,
+  "other": 284,
+  "u": 231,
+  "user faci": 54
+ },
+ "reports_without_any_text": 93,
+ "security_regex": "cyber|hack|malware|ransomware|unauthori[sz]ed access|vulnerabilit|security (patch|breach|incident|update|flaw)|data breach|phishing|\\bvirus\\b|intrusion|\\bcve-|exploit",
+ "security_keyword_hits": 1,
+ "security_hits_detail": [
+  {
+   "mdr_report_key": "15906097",
+   "brand": "RAYSTATION",
+   "matched": "cyber",
+   "context": "customer is located in switzerland. when using raytreat to deliver radixact and cyberknife treatment plans, there is a risk to deliver a different session from "
+  }
+ ],
+ "security_problem_codes": 0,
+ "capped_pool": 857,
+ "weighted_label_shares": {
+  "ALGORITHM": 0.1074,
+  "SOFTWARE": 0.0734,
+  "HARDWARE": 0.4491,
+  "USE": 0.2674,
+  "CLINICAL": 0.0317,
+  "INSUFFICIENT": 0.071
+ },
+ "H5_algorithm_share": 0.1074,
+ "H5_ci": [
+  0.0689,
+  0.1581
+ ],
+ "H5_supported": true,
+ "unweighted_algorithm_share_random_stratum": 0.19,
+ "H6_table": {
+  "algorithm_harm": 7,
+  "algorithm_n": 78,
+  "other_harm": 57,
+  "other_n": 222
+ },
+ "H6_fisher_p": 0.00201,
+ "harm_share_by_label": [
+  {
+   "label": "ALGORITHM",
+   "sum": 7,
+   "size": 78,
+   "share": 0.09
+  },
+  {
+   "label": "CLINICAL",
+   "sum": 14,
+   "size": 15,
+   "share": 0.933
+  },
+  {
+   "label": "HARDWARE",
+   "sum": 5,
+   "size": 77,
+   "share": 0.065
+  },
+  {
+   "label": "INSUFFICIENT",
+   "sum": 2,
+   "size": 32,
+   "share": 0.062
+  },
+  {
+   "label": "SOFTWARE",
+   "sum": 2,
+   "size": 25,
+   "share": 0.08
+  },
+  {
+   "label": "USE",
+   "sum": 34,
+   "size": 73,
+   "share": 0.466
+  }
+ ],
+ "labelled_algorithm_devices": {
+  "VITEK MS": 18,
+  "FFRct": 17,
+  "ZEUS System": 7,
+  "AUTOPAP(R) 300 QC AUTOMATIC PAP SCREENER": 5,
+  "LINQ II Insertable Cardiac Monitor, Zeld": 4,
+  "UNiD Spine Analyzer": 4,
+  "Philips Incisive CT": 4,
+  "SurgiCount+ System": 3
+ },
+ "cisa": {
+  "medical_advisories": 188,
+  "span": [
+   "2016-07-09",
+   "2026-09-10"
+  ],
+  "advisories_by_year": {
+   "2016": 2,
+   "2017": 16,
+   "2018": 30,
+   "2019": 20,
+   "2020": 24,
+   "2021": 19,
+   "2022": 15,
+   "2023": 10,
+   "2024": 13,
+   "2025": 24,
+   "2026": 15
+  },
+  "median_max_cvss": 7.5,
+  "share_network_vector": 0.473,
+  "advisories_with_kev_cve": 6,
+  "shared_vendor_groups": 15,
+  "listed_devices_from_those_vendors": 328,
+  "share_of_listed_devices": 0.1924,
+  "advisories_from_shared_vendors": 100,
+  "listed_companies": 559,
+  "advisory_vendor_groups": 70,
+  "candidate_pairs": 11,
+  "candidate_devices": 10,
+  "candidate_advisories": 6,
+  "pairs_confirmed_same_product": 0,
+  "pairs_reviewed": 0,
+  "those_vendor_devices_with_maude_report": 57,
+  "per_vendor": [
+   {
+    "vendor_root": "ge",
+    "listed_devices": 115,
+    "with_report": 15,
+    "advisories": 6
+   },
+   {
+    "vendor_root": "siemens",
+    "listed_devices": 105,
+    "with_report": 22,
+    "advisories": 2
+   },
+   {
+    "vendor_root": "philips",
+    "listed_devices": 52,
+    "with_report": 12,
+    "advisories": 39
+   },
+   {
+    "vendor_root": "fujifilm",
+    "listed_devices": 17,
+    "with_report": 1,
+    "advisories": 2
+   },
+   {
+    "vendor_root": "medtronic",
+    "listed_devices": 13,
+    "with_report": 2,
+    "advisories": 15
+   },
+   {
+    "vendor_root": "alivecor",
+    "listed_devices": 6,
+    "with_report": 0,
+    "advisories": 1
+   },
+   {
+    "vendor_root": "abbott",
+    "listed_devices": 5,
+    "with_report": 1,
+    "advisories": 3
+   },
+   {
+    "vendor_root": "stryker",
+    "listed_devices": 3,
+    "with_report": 1,
+    "advisories": 1
+   },
+   {
+    "vendor_root": "jnj",
+    "listed_devices": 3,
+    "with_report": 2,
+    "advisories": 2
+   },
+   {
+    "vendor_root": "carestream",
+    "listed_devices": 3,
+    "with_report": 0,
+    "advisories": 1
+   },
+   {
+    "vendor_root": "infinitt",
+    "listed_devices": 2,
+    "with_report": 0,
+    "advisories": 1
+   },
+   {
+    "vendor_root": "change",
+    "listed_devices": 1,
+    "with_report": 0,
+    "advisories": 2
+   },
+   {
+    "vendor_root": "bostonscientific",
+    "listed_devices": 1,
+    "with_report": 0,
+    "advisories": 2
+   },
+   {
+    "vendor_root": "bd",
+    "listed_devices": 1,
+    "with_report": 1,
+    "advisories": 22
+   },
+   {
+    "vendor_root": "roche",
+    "listed_devices": 1,
+    "with_report": 0,
+    "advisories": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "n": 300,
+ "label_counts": {
+  "ALGORITHM": 78,
+  "HARDWARE": 77,
+  "USE": 73,
+  "INSUFFICIENT": 32,
+  "SOFTWARE": 25,
+  "CLINICAL": 15
+ },
+ "label_counts_random_stratum": {
+  "HARDWARE": 58,
+  "USE": 47,
+  "ALGORITHM": 38,
+  "INSUFFICIENT": 27,
+  "SOFTWARE": 17,
+  "CLINICAL": 13
+ },
+ "labels_changed_from_draft": 0,
+ "rows_still_marked_ai_draft": 300,
+ "devices": 75,
+ "second_annotator_n": 0,
+ "kappa": null,
+ "rules": {
+  "p_code": {
+   "all": {
+    "precision": 0.46,
+    "recall": 0.295,
+    "f1": 0.359,
+    "n_pos": 78,
+    "n_pred": 50
+   },
+   "random_stratum": {
+    "precision": 0.438,
+    "recall": 0.368,
+    "f1": 0.4,
+    "n_pos": 38,
+    "n_pred": 32
+   },
+   "recall_ci_random": [
+    0.212,
+    0.523
+   ],
+   "f1_ci_all": [
+    0.25,
+    0.462
+   ]
+  },
+  "p_code_wide": {
+   "all": {
+    "precision": 0.493,
+    "recall": 0.962,
+    "f1": 0.652,
+    "n_pos": 78,
+    "n_pred": 152
+   },
+   "random_stratum": {
+    "precision": 0.432,
+    "recall": 0.921,
+    "f1": 0.588,
+    "n_pos": 38,
+    "n_pred": 81
+   },
+   "recall_ci_random": [
+    0.821,
+    1.0
+   ],
+   "f1_ci_all": [
+    0.579,
+    0.723
+   ]
+  },
+  "p_kw": {
+   "all": {
+    "precision": 0.646,
+    "recall": 0.795,
+    "f1": 0.713,
+    "n_pos": 78,
+    "n_pred": 96
+   },
+   "random_stratum": {
+    "precision": 0.658,
+    "recall": 0.658,
+    "f1": 0.658,
+    "n_pos": 38,
+    "n_pred": 38
+   },
+   "recall_ci_random": [
+    0.511,
+    0.816
+   ],
+   "f1_ci_all": [
+    0.631,
+    0.782
+   ]
+  }
+ },
+ "H1_code_recall_random": 0.368,
+ "H1_supported": true,
+ "codes_on_algorithm_reports": {
+  "False Negative Result": 25,
+  "Incorrect, Inadequate or Imprecise Result or Readings": 18,
+  "Computer Software Problem": 10,
+  "Inaccurate Information": 7,
+  "Application Program Problem: Parameter Calculation Error": 5,
+  "Program or Algorithm Execution Problem": 4,
+  "Program or Algorithm Execution Failure": 3,
+  "Incorrect Or Inadequate Test Results": 2,
+  "Low Readings": 2,
+  "False Positive Result": 1,
+  "Application Program Problem: Medication Error": 1,
+  "Adverse Event Without Identified Device or Use Problem": 1
+ },
+ "sw_related": {
+  "p_code": {
+   "precision": 0.82,
+   "recall": 0.398,
+   "f1": 0.536,
+   "n_pos": 103,
+   "n_pred": 50
+  }
+ },
+ "cv": {
+  "tfidf_lr|grouped": {
+   "f1_mean": 0.452,
+   "f1_sd": 0.025,
+   "precision_mean": 0.599,
+   "recall_mean": 0.364
+  },
+  "tfidf_lr|random": {
+   "f1_mean": 0.788,
+   "f1_sd": 0.02,
+   "precision_mean": 0.775,
+   "recall_mean": 0.803
+  },
+  "tfidf_svm|grouped": {
+   "f1_mean": 0.466,
+   "f1_sd": 0.019,
+   "precision_mean": 0.607,
+   "recall_mean": 0.379
+  },
+  "tfidf_svm|random": {
+   "f1_mean": 0.793,
+   "f1_sd": 0.018,
+   "precision_mean": 0.776,
+   "recall_mean": 0.81
+  },
+  "tfidf_cnb|grouped": {
+   "f1_mean": 0.289,
+   "f1_sd": 0.029,
+   "precision_mean": 0.61,
+   "recall_mean": 0.19
+  },
+  "tfidf_cnb|random": {
+   "f1_mean": 0.665,
+   "f1_sd": 0.037,
+   "precision_mean": 0.698,
+   "recall_mean": 0.636
+  },
+  "char_lr|grouped": {
+   "f1_mean": 0.309,
+   "f1_sd": 0.05,
+   "precision_mean": 0.469,
+   "recall_mean": 0.231
+  },
+  "char_lr|random": {
+   "f1_mean": 0.789,
+   "f1_sd": 0.019,
+   "precision_mean": 0.759,
+   "recall_mean": 0.823
+  }
+ },
+ "H2_lr_grouped_minus_keyword_f1": -0.261,
+ "H2_supported": false,
+ "H3_lr_random_minus_grouped_f1": 0.336,
+ "H3_supported": true,
+ "leave_one_device_out": {
+  "VITEK MS": {
+   "n": 34,
+   "n_pos": 18,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "FFRct": {
+   "n": 24,
+   "n_pos": 17,
+   "precision": 0.708,
+   "recall": 1.0,
+   "f1": 0.829
+  },
+  "UNICEL DXH 800 COULTER CELLULAR ANALYSIS": {
+   "n": 16,
+   "n_pos": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "CARTO\u0099 3 EP Navigation System Software V": {
+   "n": 13,
+   "n_pos": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "LINQ II Insertable Cardiac Monitor, Zeld": {
+   "n": 12,
+   "n_pos": 4,
+   "precision": 0.333,
+   "recall": 1.0,
+   "f1": 0.5
+  },
+  "Cranial Navigation, Navigation Software ": {
+   "n": 10,
+   "n_pos": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  }
+ },
+ "top_terms_algorithm": [
+  "false negative",
+  "species",
+  "negative",
+  "dose",
+  "vitek",
+  "vitek ms",
+  "ms",
+  "false",
+  "region",
+  "result",
+  "potential false",
+  "following",
+  "review",
+  "the dose",
+  "the vitek",
+  "ref 410895",
+  "intervention",
+  "interpretation",
+  "sample",
+  "410895"
+ ],
+ "top_terms_other": [
+  "analyst",
+  "analyst error",
+  "to analyst",
+  "mdr is",
+  "this mdr",
+  "remote monitoring",
+  "additional follow",
+  "is expected",
+  "patient no",
+  "network",
+  "monitoring network",
+  "at the",
+  "siemens",
+  "error when",
+  "the most",
+  "performed as",
+  "set",
+  "analysis showed",
+  "up to",
+  "navigation"
+ ],
+ "model_flagged_all_reports": 420
+}
