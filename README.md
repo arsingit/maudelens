@@ -2,6 +2,8 @@
 
 The FDA lists 1,709 AI-enabled medical devices. MAUDElens shows what two public US records say about their failures, and how much they leave out.
 
+https://github.com/user-attachments/assets/2d719f9f-e3cf-42fb-8af6-600a4292ad04
+
 It links three public sources: the FDA list of AI-enabled devices, FDA adverse event reports (MAUDE, through openFDA) and CISA medical advisories. For every device it counts reports, flags the ones that concern the software's analytic output, and checks whether the vendor has a security advisory. It works offline on files you download yourself.
 
 ![MAUDElens demo page](images/app.png)
