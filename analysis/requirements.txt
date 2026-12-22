@@ -1,0 +1,8 @@
+# Main environment (Python 3.13)
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+spacy==3.8.21
+matplotlib==3.11.2
+# plus the spaCy model: python -m spacy download en_core_web_md   (version 3.8.0)

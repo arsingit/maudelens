@@ -1,0 +1,1173 @@
+{
+ "folds_ranking_weights_categories": {
+  "folds": {
+   "random": {
+    "reports": [
+     497,
+     498
+    ],
+    "positive": [
+     224,
+     224
+    ],
+    "devices": [
+     53,
+     69
+    ],
+    "manufacturers": [
+     26,
+     36
+    ],
+    "positive_devices": [
+     13,
+     19
+    ],
+    "positive_manufacturers": [
+     11,
+     16
+    ]
+   },
+   "device": {
+    "reports": [
+     333,
+     819
+    ],
+    "positive": [
+     60,
+     546
+    ],
+    "devices": [
+     19,
+     25
+    ],
+    "manufacturers": [
+     9,
+     20
+    ],
+    "positive_devices": [
+     1,
+     13
+    ],
+    "positive_manufacturers": [
+     1,
+     12
+    ]
+   },
+   "vendor": {
+    "reports": [
+     260,
+     718
+    ],
+    "positive": [
+     40,
+     534
+    ],
+    "devices": [
+     9,
+     38
+    ],
+    "manufacturers": [
+     6,
+     14
+    ],
+    "positive_devices": [
+     2,
+     9
+    ],
+    "positive_manufacturers": [
+     1,
+     9
+    ]
+   }
+  },
+  "positive_manufacturers": 22,
+  "check_f1_cap": {
+   "random": 0.938,
+   "device": 0.522,
+   "vendor": 0.377
+  },
+  "ranking": {
+   "random": {
+    "ap_cap": 0.984,
+    "auc_cap": 0.992,
+    "ap_all": 0.998,
+    "auc_all": 0.998,
+    "top10": [
+     0.348,
+     1.0
+    ],
+    "top20": [
+     0.689,
+     0.989
+    ],
+    "top30": [
+     0.957,
+     0.915
+    ],
+    "auc_ci": [
+     0.992,
+     0.979,
+     0.997
+    ]
+   },
+   "device": {
+    "ap_cap": 0.69,
+    "auc_cap": 0.849,
+    "ap_all": 0.851,
+    "auc_all": 0.924,
+    "top10": [
+     0.255,
+     0.731
+    ],
+    "top20": [
+     0.493,
+     0.706
+    ],
+    "top30": [
+     0.649,
+     0.62
+    ],
+    "auc_ci": [
+     0.849,
+     0.638,
+     0.95
+    ]
+   },
+   "vendor": {
+    "ap_cap": 0.434,
+    "auc_cap": 0.686,
+    "ap_all": 0.781,
+    "auc_all": 0.892,
+    "top10": [
+     0.176,
+     0.504
+    ],
+    "top20": [
+     0.39,
+     0.56
+    ],
+    "top30": [
+     0.525,
+     0.501
+    ],
+    "auc_ci": [
+     0.688,
+     0.396,
+     0.856
+    ]
+   }
+  },
+  "prevalence_cap": 0.286,
+  "kw_flags_share_cap": 0.191,
+  "kw": [
+   0.624,
+   0.417,
+   0.5
+  ],
+  "lr_at_kw_budget": {
+   "random": [
+    0.657,
+    0.989
+   ],
+   "device": [
+    0.475,
+    0.714
+   ],
+   "vendor": [
+    0.378,
+    0.568
+   ]
+  },
+  "lr-device_minus_kw": [
+   0.022,
+   -0.52,
+   0.336
+  ],
+  "lr-device_minus_flag": [
+   0.077,
+   -0.384,
+   0.346
+  ],
+  "lr-vendor_minus_kw": [
+   -0.123,
+   -0.536,
+   0.188
+  ],
+  "lr-vendor_minus_flag": [
+   -0.069,
+   -0.404,
+   0.166
+  ],
+  "cap": {
+   "1": {
+    "random": 0.833,
+    "device": 0.405,
+    "vendor": 0.306,
+    "flag": 0.298,
+    "kw": 0.355
+   },
+   "5": {
+    "random": 0.894,
+    "device": 0.441,
+    "vendor": 0.326,
+    "flag": 0.364,
+    "kw": 0.414
+   },
+   "10": {
+    "random": 0.911,
+    "device": 0.455,
+    "vendor": 0.326,
+    "flag": 0.404,
+    "kw": 0.443
+   },
+   "25": {
+    "random": 0.938,
+    "device": 0.522,
+    "vendor": 0.377,
+    "flag": 0.445,
+    "kw": 0.5
+   },
+   "50": {
+    "random": 0.949,
+    "device": 0.574,
+    "vendor": 0.437,
+    "flag": 0.46,
+    "kw": 0.544
+   },
+   "100": {
+    "random": 0.958,
+    "device": 0.624,
+    "vendor": 0.506,
+    "flag": 0.487,
+    "kw": 0.602
+   },
+   "1000000": {
+    "random": 0.979,
+    "device": 0.695,
+    "vendor": 0.6,
+    "flag": 0.621,
+    "kw": 0.536
+   }
+  },
+  "equal_manufacturer": {
+   "random": 0.802,
+   "device": 0.22,
+   "vendor": 0.161,
+   "flag": 0.482
+  },
+  "leave_one_out": {
+   "low": [
+    "heartflow",
+    0.187
+   ],
+   "high": [
+    "biomerieux",
+    0.406
+   ]
+  },
+  "mixed": {
+   "devices": 15,
+   "reports": 1095,
+   "pos": 971,
+   "random": 0.916,
+   "device": 0.501,
+   "vendor": 0.353,
+   "flag": 0.817,
+   "auc": {
+    "random": 0.953,
+    "device": 0.799,
+    "vendor": 0.703
+   },
+   "ci_random": [
+    0.916,
+    0.804,
+    0.962
+   ],
+   "ci_vendor": [
+    0.353,
+    0.028,
+    0.608
+   ]
+  },
+  "lookup": {
+   "uncovered_reports": [
+    39,
+    47
+   ],
+   "mean_uncovered": 44.4,
+   "lookup_f1_covered": 0.925,
+   "lr_f1_covered": 0.945
+  },
+  "maker_lookup_on_device_folds": [
+   0.423,
+   0.222
+  ],
+  "category": {
+   "product_code_shared": {
+    "n": 1579,
+    "pos": 613,
+    "pos_devices": 15,
+    "makers": 32,
+    "lr": 0.323,
+    "lr_random": 0.909,
+    "flag": 0.346,
+    "auc": 0.672
+   },
+   "product_code_not_shared": {
+    "n": 908,
+    "pos": 507,
+    "pos_devices": 11,
+    "makers": 21,
+    "lr": 0.409,
+    "lr_random": 0.962,
+    "flag": 0.582,
+    "auc": 0.578
+   },
+   "specialty_shared": {
+    "n": 2476,
+    "pos": 1115,
+    "pos_devices": 25,
+    "makers": 48,
+    "lr": 0.382,
+    "lr_random": 0.937,
+    "flag": 0.442,
+    "auc": 0.689
+   },
+   "specialty_not_shared": {
+    "n": 11,
+    "pos": 5,
+    "pos_devices": 1,
+    "makers": 4,
+    "lr": 0.0,
+    "lr_random": 1.0,
+    "flag": 0.625,
+    "auc": 0.3
+   }
+  }
+ },
+ "fixed_test_repeats_masking_targets_time": {
+  "fixed_ci": [
+   0.55,
+   0.348,
+   0.906
+  ],
+  "fixed_test": {
+   "other_makers_cap": 0.377,
+   "with_same_makers_cap": 0.917,
+   "other_makers_all": 0.6,
+   "with_same_makers_all": 0.974
+  },
+  "near_dup_0.7": {
+   "groups": 1683,
+   "pos": 962,
+   "devices": 114,
+   "flag": 0.436,
+   "cross_maker_groups": 0,
+   "random": 0.909,
+   "device": 0.472,
+   "vendor": 0.189,
+   "random_no_template_in_training": 0.906
+  },
+  "near_dup_0.5": {
+   "groups": 1534,
+   "pos": 891,
+   "devices": 114,
+   "flag": 0.41,
+   "cross_maker_groups": 1,
+   "random": 0.887,
+   "device": 0.464,
+   "vendor": 0.132,
+   "random_no_template_in_training": 0.839
+  },
+  "maker_from_plain": {
+   "makers": 20,
+   "reports": 2413,
+   "acc": 0.998,
+   "balanced_acc": 0.992,
+   "majority": 0.255
+  },
+  "maker_from_masked": {
+   "makers": 20,
+   "reports": 2413,
+   "acc": 0.998,
+   "balanced_acc": 0.99,
+   "majority": 0.255
+  },
+  "masked_reports_with_own_name_word_left": 24,
+  "target: readings only (high, low, incorrect result)": {
+   "codes": 10,
+   "pos": 1064,
+   "flag": 0.364,
+   "random": 0.938,
+   "device": 0.507,
+   "vendor": 0.108
+  },
+  "target: without the largest code": {
+   "codes": 14,
+   "pos": 753,
+   "flag": 0.309,
+   "random": 0.874,
+   "device": 0.487,
+   "vendor": 0.128
+  },
+  "target: without missing or unavailable results": {
+   "codes": 13,
+   "pos": 1116,
+   "flag": 0.442,
+   "random": 0.938,
+   "device": 0.513,
+   "vendor": 0.362
+  },
+  "time: all": {
+   "n": 899,
+   "pos": 241,
+   "devices": 67,
+   "makers": 31,
+   "pos_makers": 9,
+   "top_pos_maker": {
+    "labstyle": 181,
+    "heartflow": 32,
+    "mazor": 19
+   },
+   "f1_all": 0.925,
+   "f1_cap": 0.754,
+   "f1_cap_test": 0.813,
+   "flag_all": 0.423,
+   "flag_cap": 0.289,
+   "auc": 0.996
+  },
+  "time: known": {
+   "n": 749,
+   "pos": 200,
+   "devices": 28,
+   "makers": 15,
+   "pos_makers": 4,
+   "top_pos_maker": {
+    "labstyle": 181,
+    "heartflow": 15,
+    "stryker": 3
+   },
+   "f1_all": 0.976,
+   "f1_cap": 0.884,
+   "f1_cap_test": 0.935,
+   "flag_all": 0.421,
+   "flag_cap": 0.181,
+   "auc": 1.0
+  },
+  "time: new device known maker": {
+   "n": 84,
+   "pos": 19,
+   "devices": 24,
+   "makers": 9,
+   "pos_makers": 2,
+   "top_pos_maker": {
+    "heartflow": 17,
+    "medtronic": 2
+   },
+   "f1_all": 1.0,
+   "f1_cap": 1.0,
+   "f1_cap_test": 1.0,
+   "flag_all": 0.369,
+   "flag_cap": 0.369,
+   "auc": 1.0
+  },
+  "time: new maker": {
+   "n": 66,
+   "pos": 22,
+   "devices": 15,
+   "makers": 15,
+   "pos_makers": 4,
+   "top_pos_maker": {
+    "mazor": 19,
+    "think": 1,
+    "cellavision": 1
+   },
+   "f1_all": 0.4,
+   "f1_cap": 0.4,
+   "f1_cap_test": 0.4,
+   "flag_all": 0.5,
+   "flag_cap": 0.5,
+   "auc": 0.744
+  }
+ },
+ "encoder_scores_capped_uncapped": {
+  "frozen|random": [
+   0.882,
+   0.967
+  ],
+  "frozen|device": [
+   0.491,
+   0.502
+  ],
+  "frozen|vendor": [
+   0.453,
+   0.431
+  ],
+  "tuned|vendor": [
+   0.409,
+   0.624
+  ],
+  "tuned|random": [
+   0.795,
+   0.949
+  ],
+  "tuned|device": [
+   0.501,
+   0.652
+  ]
+ },
+ "encoder_intervals": {
+  "frozen random": [
+   0.882,
+   0.747,
+   0.938
+  ],
+  "pr random": [
+   0.903,
+   0.862
+  ],
+  "frozen device": [
+   0.491,
+   0.169,
+   0.724
+  ],
+  "pr device": [
+   0.564,
+   0.436
+  ],
+  "frozen vendor": [
+   0.453,
+   0.136,
+   0.682
+  ],
+  "pr vendor": [
+   0.504,
+   0.412
+  ],
+  "frozen random-vendor": [
+   0.429,
+   0.238,
+   0.694
+  ],
+  "frozen vendor-flag": [
+   0.008,
+   -0.286,
+   0.208
+  ],
+  "frozen vendor-lr": [
+   0.076,
+   -0.173,
+   0.283
+  ],
+  "tuned random": [
+   0.795,
+   0.49,
+   0.902
+  ],
+  "tuned pr random": [
+   0.9,
+   0.712,
+   0.795
+  ],
+  "tuned random-flag": [
+   0.35,
+   0.115,
+   0.506
+  ],
+  "tuned device": [
+   0.501,
+   0.103,
+   0.737
+  ],
+  "tuned pr device": [
+   0.596,
+   0.433,
+   0.501
+  ],
+  "tuned device-flag": [
+   0.056,
+   -0.296,
+   0.283
+  ],
+  "tuned vendor": [
+   0.409,
+   0.057,
+   0.659
+  ],
+  "tuned pr vendor": [
+   0.411,
+   0.407,
+   0.409
+  ],
+  "tuned vendor-flag": [
+   -0.036,
+   -0.346,
+   0.171
+  ]
+ },
+ "alarms_by_company": {
+  "companies": 22,
+  "n_pos": {
+   "abbott": 2,
+   "accelerate": 1,
+   "agamatrix": 2,
+   "bd": 9,
+   "beckman": 17,
+   "biofourmis": 1,
+   "biomerieux": 316,
+   "cellavision": 1,
+   "cleerly": 2,
+   "edwards": 12,
+   "ge": 1,
+   "heartflow": 146,
+   "irhythm": 25,
+   "labstyle": 529,
+   "mazor": 19,
+   "medicrea": 15,
+   "medtronic": 2,
+   "merge": 5,
+   "nuvasive": 6,
+   "raysearch": 3,
+   "stryker": 5,
+   "think": 1
+  },
+  "random": {
+   "any": 15.0,
+   "first": 11.6,
+   "within5": 15.0,
+   "range_any": [
+    14,
+    16
+   ],
+   "missed_before_first": 14.8,
+   "false_alert_companies": [
+    0.0,
+    28
+   ]
+  },
+  "device": {
+   "any": 5.2,
+   "first": 2.8,
+   "within5": 4.6,
+   "range_any": [
+    3,
+    6
+   ],
+   "missed_before_first": 311.0,
+   "false_alert_companies": [
+    1.0,
+    28
+   ]
+  },
+  "vendor": {
+   "any": 4.0,
+   "first": 2.2,
+   "within5": 3.8,
+   "range_any": [
+    3,
+    5
+   ],
+   "missed_before_first": 381.0,
+   "false_alert_companies": [
+    2.0,
+    28
+   ]
+  },
+  "frozen": {
+   "any": 11.4,
+   "first": 10.4,
+   "within5": 11.0,
+   "range_any": [
+    11,
+    12
+   ],
+   "missed_before_first": 68.0,
+   "false_alert_companies": [
+    9.6,
+    28
+   ]
+  },
+  "keyword": {
+   "any": 7.0,
+   "first": 7.0,
+   "within5": 7.0,
+   "range_any": [
+    7,
+    7
+   ],
+   "missed_before_first": 600.0,
+   "false_alert_companies": [
+    7.0,
+    28
+   ]
+  }
+ },
+ "round3_fixed_test_label_matched": {
+  "A_ci_draw0": [
+   0.553,
+   0.349,
+   0.909
+  ],
+  "A_capped": {
+   "out": [
+    0.358,
+    0.304,
+    0.405
+   ],
+   "in": [
+    0.925,
+    0.905,
+    0.937
+   ]
+  },
+  "A_uncapped": {
+   "out": [
+    0.601,
+    0.577,
+    0.62
+   ],
+   "in": [
+    0.976,
+    0.972,
+    0.979
+   ]
+  },
+  "A_diff": [
+   0.567,
+   0.528,
+   0.629
+  ],
+  "A_not_swapped": [
+   0,
+   0
+  ],
+  "A_pos_share": [
+   0.449,
+   0.331,
+   0.59
+  ],
+  "B_ci other-neither": [
+   0.685,
+   0.044,
+   0.898
+  ],
+  "B_ci same-neither": [
+   0.891,
+   0.256,
+   0.928
+  ],
+  "B_ci same-other": [
+   0.206,
+   -0.001,
+   0.695
+  ],
+  "B_eligible": {
+   "reports": 1154,
+   "pos": 177,
+   "makers": 9,
+   "pos_makers": 5,
+   "flag": 0.322
+  },
+  "B_multi_product_makers": {
+   "neither": [
+    0.241,
+    0.058,
+    0.416
+   ],
+   "other products": [
+    0.741,
+    0.693,
+    0.809
+   ],
+   "same product": [
+    0.957,
+    0.948,
+    0.968
+   ],
+   "both": [
+    0.929,
+    0.869,
+    0.955
+   ]
+  },
+  "B_all": {
+   "neither": [
+    0.36,
+    0.283,
+    0.471
+   ],
+   "other products": [
+    0.621,
+    0.542,
+    0.688
+   ],
+   "same product": [
+    0.917,
+    0.904,
+    0.934
+   ],
+   "both": [
+    0.875,
+    0.848,
+    0.9
+   ]
+  },
+  "B_share_not_swapped_max": 0.766,
+  "B_sizes_mean": [
+   1213,
+   775,
+   248
+  ]
+ },
+ "round3_budget_alarms_refits": {
+  "keyword recall": 0.417,
+  "lr auc pooled, within-fold rank": [
+   0.686,
+   0.815
+  ],
+  "lr mean of fold auc": 0.823,
+  "lr recall at keyword budget, pooled": 0.378,
+  "lr minus keyword recall, pooled": [
+   -0.039,
+   -0.367,
+   0.125
+  ],
+  "lr recall at keyword budget, rank": 0.401,
+  "lr minus keyword recall, rank": [
+   -0.017,
+   -0.175,
+   0.265
+  ],
+  "roberta auc pooled, within-fold rank": [
+   0.659,
+   0.709
+  ],
+  "roberta mean of fold auc": 0.694,
+  "roberta recall at keyword budget, pooled": 0.371,
+  "roberta minus keyword recall, pooled": [
+   -0.046,
+   -0.284,
+   0.062
+  ],
+  "roberta recall at keyword budget, rank": 0.323,
+  "roberta minus keyword recall, rank": [
+   -0.094,
+   -0.209,
+   0.158
+  ],
+  "companies": [
+   22,
+   28
+  ],
+  "company TF-IDF random": {
+   "auc": 0.941,
+   "2": 17.2,
+   "5": 18.4,
+   "7": 20.0,
+   "10": 21.4,
+   "auc_ci": [
+    0.875,
+    0.987
+   ]
+  },
+  "company TF-IDF new maker": {
+   "auc": 0.518,
+   "2": 6.0,
+   "5": 9.2,
+   "7": 10.0,
+   "10": 10.0,
+   "auc_ci": [
+    0.334,
+    0.692
+   ]
+  },
+  "company RoBERTa new maker": {
+   "auc": 0.73,
+   "2": 9.0,
+   "5": 11.8,
+   "7": 12.0,
+   "10": 15.8,
+   "auc_ci": [
+    0.578,
+    0.864
+   ]
+  },
+  "company number of reports": {
+   "auc": 0.697,
+   "2": 5.0,
+   "5": 8.0,
+   "7": 14.0,
+   "10": 16.0,
+   "auc_ci": [
+    0.543,
+    0.85
+   ]
+  },
+  "keyword any flag": [
+   9,
+   7
+  ],
+  "refit_80pct_makers": [
+   0.341,
+   0.106,
+   0.165,
+   0.564
+  ],
+  "time new maker, all / without largest": [
+   [
+    66,
+    22,
+    0.4
+   ],
+   [
+    44,
+    3,
+    0.0
+   ]
+  ],
+  "time new maker ci": [
+   0.4,
+   0.0,
+   0.568
+  ],
+  "mean over companies: recall new maker, recall random, flagged share without positives": [
+   0.117,
+   0.599,
+   0.04
+  ]
+ },
+ "round4_bootstrap_with_refit": {
+  "n": 220,
+  "f1": [
+   0.0,
+   0.23,
+   0.62
+  ],
+  "mean": 0.246,
+  "flag": [
+   0.23,
+   0.42,
+   0.72
+  ],
+  "diff": [
+   -0.53,
+   -0.19,
+   0.16
+  ],
+  "share_below_flag": 0.85
+ },
+ "round4_time_split_strict": {
+  "train_all": 1588,
+  "train_by_followup": {
+   "late": 97,
+   "early": 438,
+   "none": 1053
+  },
+  "all records": {
+   "n_train": 1588,
+   "all": [
+    0.754,
+    0.925
+   ],
+   "known": [
+    0.884,
+    0.976
+   ],
+   "new device known maker": [
+    1.0,
+    1.0
+   ],
+   "new maker": [
+    0.4,
+    0.4
+   ]
+  },
+  "no follow-up dated after 2024": {
+   "n_train": 1491,
+   "all": [
+    0.684,
+    0.87
+   ],
+   "known": [
+    0.579,
+    0.891
+   ],
+   "new device known maker": [
+    1.0,
+    1.0
+   ],
+   "new maker": [
+    0.588,
+    0.588
+   ]
+  },
+  "no follow-up at all": {
+   "n_train": 1053,
+   "all": [
+    0.641,
+    0.843
+   ],
+   "known": [
+    0.497,
+    0.864
+   ],
+   "new device known maker": [
+    0.864,
+    0.864
+   ],
+   "new maker": [
+    0.667,
+    0.667
+   ]
+  }
+ },
+ "round5_swap_coverage_and_alarms": {
+  "test reports with maker in training after swap": 0.99,
+  "with device in training": 0.97,
+  "share of training replaced (min, max)": [
+   0.058,
+   0.203
+  ],
+  "found at 2 false alarms, TF-IDF random": 17.0,
+  "found at 2 false alarms, TF-IDF new maker": 4.8,
+  "found at 2 false alarms, RoBERTa new maker": 6.8
+ },
+ "round6_swap_within_shared_product_code": {
+  "f1": {
+   "neither": [
+    0.252,
+    0.123,
+    0.667
+   ],
+   "other products": [
+    0.341,
+    0.0,
+    0.576
+   ],
+   "same product": [
+    0.847,
+    0.667,
+    0.943
+   ]
+  },
+  "reports_pos_makers_posmakers": [
+   805,
+   28,
+   7,
+   3
+  ]
+ },
+ "round7_wider_cohort_same_product_codes": {
+  "downloaded": 29178,
+  "not_on_ai_list": 28002,
+  "n": 23745,
+  "pos": 2359,
+  "devices": 2317,
+  "makers": 306,
+  "pos_makers": 83,
+  "pos_devices": 301,
+  "codes": 42,
+  "years": [
+   1998,
+   2026
+  ],
+  "top_maker_share": 0.18,
+  "one_sided_devices": 2147,
+  "random": {
+   "cap": [
+    0.806,
+    0.731,
+    0.86
+   ],
+   "all": 0.825
+  },
+  "lookup": {
+   "cap": 0.615,
+   "all": 0.616
+  },
+  "device": {
+   "cap": [
+    0.729,
+    0.625,
+    0.798
+   ],
+   "all": 0.677
+  },
+  "vendor": {
+   "cap": [
+    0.505,
+    0.368,
+    0.665
+   ],
+   "all": 0.402
+  },
+  "flag": {
+   "cap": 0.191,
+   "all": 0.181
+  },
+  "vendor_minus_flag": [
+   0.314,
+   0.182,
+   0.467
+  ],
+  "random_minus_vendor": [
+   0.301,
+   0.151,
+   0.417
+  ],
+  "random_minus_device": [
+   0.078,
+   0.046,
+   0.125
+  ]
+ },
+ "round7_clinical_bert": {
+  "model": "emilyalsentzer/Bio_ClinicalBERT, all layers tuned, 512 tokens, 3 epochs, one seed",
+  "n": 2487,
+  "cut_at_512_share": 0.255,
+  "random": {
+   "f1_capped": [
+    0.937,
+    0.849,
+    0.97
+   ],
+   "f1_uncapped": 0.979,
+   "precision_capped": 0.947,
+   "recall_capped": 0.928,
+   "auc_capped": 0.984
+  },
+  "device": {
+   "f1_capped": [
+    0.602,
+    0.218,
+    0.81
+   ],
+   "f1_uncapped": 0.679,
+   "precision_capped": 0.684,
+   "recall_capped": 0.538,
+   "auc_capped": 0.864
+  },
+  "vendor": {
+   "f1_capped": [
+    0.487,
+    0.215,
+    0.65
+   ],
+   "f1_uncapped": 0.551,
+   "precision_capped": 0.506,
+   "recall_capped": 0.47,
+   "auc_capped": 0.722
+  },
+  "vendor_minus_flag_all": [
+   0.042,
+   -0.18,
+   0.209
+  ],
+  "flag_all_capped": 0.445,
+  "companies_with_positive": 22,
+  "companies_with_a_flagged_positive_vendor": 13,
+  "companies_with_a_flagged_positive_random": 19,
+  "companies_without_positive": 28,
+  "false_alarm_companies_vendor": 9
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "projected share, any report of name and company": [
+  13.1,
+  10.2,
+  17.9
+ ],
+ "projected share, with a report after the decision": [
+  10.6,
+  8.5,
+  14.7
+ ],
+ "eligible_365": {
+  "crude": [
+   48,
+   475,
+   23,
+   544,
+   2.39,
+   1.48,
+   3.87,
+   1.49,
+   5.09
+  ],
+  "window": [
+   13,
+   475,
+   18,
+   544,
+   0.83,
+   0.41,
+   1.67,
+   0.4,
+   2.08
+  ]
+ },
+ "eligible_730": {
+  "crude": [
+   48,
+   475,
+   9,
+   220,
+   2.47,
+   1.23,
+   4.94,
+   1.38,
+   6.54
+  ],
+  "window": [
+   26,
+   475,
+   8,
+   220,
+   1.51,
+   0.69,
+   3.27,
+   0.69,
+   4.12
+  ]
+ },
+ "radiology_365": {
+  "crude": [
+   32,
+   342,
+   14,
+   419,
+   2.8,
+   1.52,
+   5.16,
+   1.5,
+   12.25
+  ],
+  "window": [
+   8,
+   342,
+   11,
+   419,
+   0.89,
+   0.36,
+   2.19,
+   0.34,
+   5.42
+  ]
+ },
+ "other_365": {
+  "crude": [
+   16,
+   133,
+   9,
+   125,
+   1.67,
+   0.77,
+   3.64,
+   0.81,
+   3.89
+  ],
+  "window": [
+   5,
+   133,
+   7,
+   125,
+   0.67,
+   0.22,
+   2.06,
+   0.12,
+   1.85
+  ]
+ },
+ "radiology_crude_all": [
+  32
+ ],
+ "at_risk": {
+  "before_2022": [
+   475,
+   462,
+   449,
+   443,
+   438
+  ],
+  "2022_2023": [
+   388,
+   370,
+   360,
+   340,
+   140
+  ],
+  "2024_2026": [
+   842,
+   526,
+   212,
+   0,
+   0
+  ],
+  "2019_2021": [
+   323,
+   316,
+   307,
+   302,
+   298
+  ]
+ },
+ "reports_by_year_2024on": {
+  "2024": 652,
+  "2025": 505,
+  "2026": 487
+ },
+ "scope_last_revision": 23,
+ "scope_original_release": [
+  3,
+  [
+   "Xeleris V Processing and Review Systems",
+   "Vivid E80, Vivid E90, Vivid E95",
+   "Venue"
+  ]
+ ],
+ "family_no_siblings": [
+  64,
+  1175
+ ],
+ "nonai_matched_cohort": {
+  "ai_510k_devices": 1647,
+  "matched": 809,
+  "same_year": 643,
+  "codes": 107,
+  "nonai_with_report": 104,
+  "nonai_share": 12.9,
+  "ai_with_report_matched": 95,
+  "ai_share_matched": 11.7,
+  "nonai_reports": 9250,
+  "ai_reports_matched": 2008,
+  "nonai_top6_share": 91.4,
+  "ai_top6_share_matched": 70.4,
+  "nonai_12m": [
+   36,
+   712
+  ],
+  "ai_12m": [
+   40,
+   699
+  ],
+  "nonai_vendor_in_advisories_same_groups": 204,
+  "nonai_vendor_in_any_advisory_group": 218,
+  "nonai_family": 17,
+  "nonai_in_scope": 5,
+  "ai_matched_family": 83,
+  "ai_matched_in_scope": 23,
+  "ai_matched_vendor": 244
+ },
+ "nonai_matched_cohort_paired": {
+  "all_time": {
+   "n": 809,
+   "ai": 95,
+   "non": 104,
+   "both": 18,
+   "ai_only": 77,
+   "non_only": 86,
+   "diff_pp": -1.1,
+   "ci": [
+    -6.8,
+    3.3
+   ]
+  },
+  "12m_both_complete": {
+   "n": 683,
+   "ai": 39,
+   "non": 33,
+   "both": 1,
+   "ai_only": 38,
+   "non_only": 32,
+   "diff_pp": 0.9,
+   "ci": [
+    -3.1,
+    4.9
+   ]
+  },
+  "same_year_only": {
+   "n": 643,
+   "ai": 79,
+   "non": 84,
+   "both": 16,
+   "ai_only": 63,
+   "non_only": 68,
+   "diff_pp": -0.8,
+   "ci": [
+    -6.6,
+    4.1
+   ]
+  }
+ }
+}

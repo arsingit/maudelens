@@ -16,10 +16,10 @@ An interactive copy of the recorded results is in [`demo/index.html`](demo/index
 - 451 reports describe an algorithm problem in their text but carry no software or algorithm problem code from FDA's own coding.
 - No report describes a security event. The one keyword match was the product name CyberKnife.
 - CISA's affected-product sections name the product family of 86 listed devices, including four of the six with the most MAUDE reports. No affected version could be confirmed for a listed submission.
-- Older devices have a report more often, but with the same 12 months of follow-up the difference disappears.
+- Older devices have a report more often so far. Within the same 12 months of follow-up the comparison is too imprecise to show a difference.
 - Text classifiers that find wrong-result reports score F1 0.94 with random folds, 0.52 on new devices and 0.38 on new manufacturers. A lookup that never reads the text scores 0.91 with random folds.
 
-The analysis files behind these numbers are in [`supplement/`](supplement/).
+The analysis files behind these numbers are in [`supplement/`](supplement/), and the scripts that produced them are in [`analysis/`](analysis/).
 
 The target is the problem code filed with each report; no hand or AI labels are used. See [`docs/deviation_log.md`](docs/deviation_log.md).
 
@@ -45,7 +45,7 @@ A device without a report is a device without a filed report. MAUDE is a passive
 
 ## Getting the tool
 
-The source is kept in a private repository. For research access, open an issue or contact the author.
+The source of the tool is kept in a private repository. For research access, open an issue or contact the author. The analysis code of the two papers is public in [`analysis/`](analysis/).
 
 ## Data
 

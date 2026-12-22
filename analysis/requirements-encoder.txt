@@ -1,0 +1,11 @@
+# Second environment, only for p1_encoder.py and p1_encoder_tune.py (Python 3.12)
+torch==2.16.0
+spacy==3.8.21
+spacy-curated-transformers==0.3.1
+curated-transformers==0.1.1
+curated-tokenizers==0.0.10
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+# plus the spaCy model en_core_web_trf 3.8.0:
+# https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl

@@ -1,0 +1,810 @@
+ai,k,code,year,ai_year,device,company,date,n_reports,vr,level,dec,fr,lag,fu
+K260785,K250947,QIH,2025,2026,VistaSoft 4.0 and VisionX 4.0,Durr Dental SE,2025-08-27,0,durr,,2025-08-27,,,469
+K232915,K243199,POS,2025,2024,NightWatch+ US,Livassured BV,2025-07-12,0,livassured,,2025-07-12,,,515
+K233998,K242556,LLZ,2024,2024,JLK-CTP,"JLK, Inc.",2024-10-16,0,jlk,,2024-10-16,,,784
+K213960,K222387,LNH,2022,2022,"Vantage Galan 3T, MRT-3020, V8.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2022-08-31,0,canon,,2022-08-31,,,1561
+K243481,K242914,OLO,2025,2025,Op.n(TM) Navigation,Ecential Robotics,2025-03-07,1,ecential,,2025-03-07,2026-08-12,523.0,642
+K223726,K223447,JAK,2023,2023,OmniTom Elite,"Neurologica Corporation, A Subsidiary of Samsung",2023-06-01,0,neurologica,,2023-06-01,,,1287
+K233662,K242847,KPR,2024,2024,EXSYS DEXi (EXSYS DEXi-D401S-FRM); EXSYS DEXi (EXSYS DEXi-A401S-FRM); EXSYS DEXi (EXSYS DEXi-D402S-FRM); EXSYS DEXi (EXSYS DEXi-A402S-FRM); EXSYS DEXi (EXSYS DEXi-D401P-FRM); EXSYS DEXi (EXSYS DEXi-A401P-FRM); EXSYS DEXi (EXSYS DEXi-D402P-FRM); EXSYS DEXi (EXSYS DEXi-A402P-FRM); EXSYS DEXi (EXSYS DEXi-D503T-FRM); EXSYS DEXi (EXSYS DEXi-A503T-FRM); EXSYS DEXi (EXSYS DEXi-D401S-FRA); EXSYS DEXi (EXSYS DEXi-D402S-FRA); EXSYS DEXi (EXSYS DEXi-D401P-FRA); EXSYS DEXi (EXSYS DEXi-D402P-FRA);,DRTECH Corporation,2024-10-23,0,drtech,,2024-10-23,,,777
+K203469,K202789,MUJ,2021,2021,Monaco Rtp System,Elekta Solutions AB,2021-02-23,4,elekta,,2021-02-23,2021-10-08,227.0,2115
+K230772,K233634,LLZ,2023,2023,TeleScan,Bb Imaging,2023-12-12,0,bb,,2023-12-12,,,1093
+K233698,K241295,JAK,2024,2024,SOMATOM On.site,"Siemens Medical Solutions USA, Inc.",2024-09-03,1,siemens,,2024-09-03,2026-02-13,528.0,827
+K223442,K221785,LNH,2022,2022,TCL3 Motion Tracking System,Tracinnovations A/S,2022-08-29,0,tracinnovations,,2022-08-29,,,1563
+K182344,K191392,DQK,2019,2019,AcQMap High Resolution Imaging and Mapping System,"Acutus Medical, Inc.",2019-09-06,0,acutus,,2019-09-06,,,2651
+K242800,K240115,IYN,2024,2024,"Resona I8W, Resona I8, Resona I8 Exp, Resona I8S, Resona I8T, Resona IY,Resona I8 Easi, Eagus I8 Easi, Nuewa I8W, Nuewa I8, Nuewa I8 Exp, NuewaI8S, Nuewa I8T, Imagyn I8, Imagyn I8S, Imagyn I8T,  Imagyn I8 Exp, Nuewa IY Diagnostic Ultrasound System","Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2024-04-22,0,mindray,,2024-04-22,,,961
+K222406,K240786,QIH,2024,2023,AutoChamber,HeartLung Corporation,2024-10-10,0,heartlung,,2024-10-10,,,790
+K260844,K253597,IYN,2026,2026,Aplio beyond and Aplio me Software V2.0 Diagnostic Ultrasound System,Canon Medical Systems Corporation,2026-01-20,0,canon,,2026-01-20,,,323
+K223073,K222398,DRG,2023,2023,Care Team Portal,"Vivify Health, Inc.",2023-02-06,0,vivify,,2023-02-06,,,1402
+K221727,K220450,JAK,2022,2022,syngo.CT Applications,"Siemens Medical Solutions USA, Inc.",2022-03-07,0,siemens,,2022-03-07,,,1738
+K221599,K220242,IYN,2022,2022,"TEX20/TEX20 Pro/TEX20S/TEX20T/TEX20 Exp/TEX20 Elite, TEX10/ TEX10 Pro/TEX10S/TEX10T/TEX10 Exp/TEX10 Elite/TE X/TE X Lite Diagnostic Ultrasound System","Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2022-03-25,0,mindray,,2022-03-25,,,1720
+K234047,K241625,OLO,2024,2024,Anatase Navi Disposable Instrument,Remex Medical Corp.,2024-07-05,0,remex,,2024-07-05,,,887
+K180589,K173395,JAA,2018,2018,"MECALL CLISIS SYSTEMS, Discovery RF180",General Medical Merate S.P.A,2018-05-21,3,ge,,2018-05-21,2023-06-29,1865.0,3124
+K241971,K231930,IYN,2024,2024,Digital Ultrasonic Diagnostic Imaging System (Model: F6),"Guangdong Youkey Medical Co., Ltd.",2024-03-22,0,guangdong,,2024-03-22,,,992
+K213165,K212720,LLZ,2022,2022,nordicDSC,Nordicneurolab AS,2022-03-03,0,nordicneurolab,,2022-03-03,,,1742
+K232661,K230016,LLZ,2023,2023,Cercare Medical Neurosuite,Cercare Medical A/S,2023-07-14,0,cercare,,2023-07-14,,,1244
+K250999,K242681,IYN,2025,2025,NUSONO Handheld Ultrasound Scanner (NUSONO-C35); NUSONO Handheld Ultrasound Scanner (NUSONO-L75); NUSONO Handheld Ultrasound Scanner (NUSONO-P25),"Nurodata, Inc.",2025-02-20,0,nurodata,,2025-02-20,,,657
+K210426,K211300,IYN,2021,2021,X-CUBE 90,"Alpinion Medical Systems Co., Ltd.",2021-08-09,0,alpinion,,2021-08-09,,,1948
+K233755,K243435,DQK,2024,2024,Magnetic Localization Patch Kit (AFR-00021),"Medtronic, Inc.",2024-12-05,0,medtronic,,2024-12-05,,,734
+K243651,K241808,LLZ,2025,2025,ApolloHipX (THR.SS.0001),Corin U.S.A. Limited,2025-01-07,0,corin,,2025-01-07,,,701
+K160088,K161839,OWB,2016,2016,2D Quantitative Analysis,Philips Medical Systems Nederland B.V.,2016-07-29,0,philips,,2016-07-29,,,3785
+K230807,K232206,JAK,2023,2023,SOMATOM Pro.Pulse,"Siemens Medical Solutions USA, Inc.",2023-12-06,0,siemens,,2023-12-06,,,1099
+K202238,K192851,LNH,2020,2020,OASIS MRI System,Hitachi Healthcare Americas,2020-02-21,4,hitachi,,2020-02-21,2022-04-12,781.0,2483
+K223623,K230196,LLZ,2023,2023,syngo.via View&GO VA40A,Siemens Healthcare GmbH,2023-02-13,0,siemens,,2023-02-13,,,1395
+K161834,K161738,NBW,2016,2016,FORA ADVANCED GD40 and FORA ADVANCED GD40 pro Blood Glucose and ß-Ketone Monitoring Systems,Taidoc Technology Corporation,2016-11-10,1,taidoc,,2016-11-10,2019-08-06,999.0,3681
+K230223,K232155,JAK,2023,2023,syngo.CT Dual Energy,"Siemens Medical Solutions USA, Inc.",2023-11-30,0,siemens,,2023-11-30,,,1105
+K203582,K210682,LLZ,2021,2021,SOTA Cloud Imaging,"Sota Precision Optics, Inc. Dba Sota Imaging",2021-05-04,0,sota,,2021-05-04,,,2045
+K260852,K251937,LNH,2026,2026,nordicAudio (1.0),Nordicneurolab AS,2026-03-20,0,nordicneurolab,,2026-03-20,,,264
+K173420,K192508,LLZ,2019,2017,Medsynapse Ris Pacs & Medsynapse VNA,"Medsynaptic Private, Ltd.",2019-11-22,0,medsynaptic,,2019-11-22,,,2574
+K240238,K242258,LNH,2024,2024,MROpen Evo (03-2000-00); MROpen Evo (03-4000-00),Asg Superconductors S.P.A.,2024-11-26,0,asg,,2024-11-26,,,743
+K243209,K240822,LLZ,2024,2024,Image Management V15,Philips Medical Systems Technologies,2024-04-24,0,philips,,2024-04-24,,,959
+K163622,K191959,LLZ,2019,2017,QuantX Breast MRI Biopsy Guidance Plugin,Qlarity Imaging,2019-11-08,0,qlarity,,2019-11-08,,,2588
+K222458,K221984,LLZ,2023,2023,InterView XP; InterView FUSION,"Mediso Medical Imaging Systems, Lttd.",2023-03-29,0,mediso,,2023-03-29,,,1351
+K250255,K252530,SBF,2025,2025,OptiVu Shoulder,"Mr Surgical Solutions, LLC",2025-09-10,0,mr,,2025-09-10,,,455
+K242825,K252239,LNH,2025,2025,InVision 3T Recharge Operating Suite,"Imris Imaging, Inc.",2025-08-06,0,imris,,2025-08-06,,,490
+K250233,K243438,DXH,2025,2026,MEMO Patch M (MPT-E08R-UNC01),"Huinno Co., Ltd.",2025-12-05,0,huinno,,2025-12-05,,,369
+K231190,K232336,IYN,2023,2023,ES Series V2,E-Scopics,2023-09-26,0,scopics,,2023-09-26,,,1170
+K181892,K192912,LLZ,2019,2018,AutoMIStar,"Apollo Medical Imaging Technology Pty. , Ltd.",2019-12-31,0,apollo,,2019-12-31,,,2535
+K231898,K231385,LLZ,2023,2023,Rology Teleradiology Platform (v.1.22.1103),"Rology, Inc.",2023-09-20,0,rology,,2023-09-20,,,1176
+K242094,K250058,OLZ,2025,2024,NEAT 001,"Brain Electrophysiology Laboratory Company, LLC",2025-04-10,0,brain,,2025-04-10,,,608
+K213760,K220822,KGI,2022,2022,3D-SHAPER,3D-Shaper Medical S.L,2022-12-09,0,3d,,2022-12-09,,,1461
+K233826,K240111,IYN,2024,2024,Venue,GE Medical Systems Ultrasound and Primary Care Diagnostics,2024-06-10,0,ge,family,2024-06-10,,,912
+K252945,K260816,OBJ,2026,2026,OptiCross Coronary Imaging Catheter (H749518110); OptiCross 6 Coronary Imaging Catheter (H7495181160); OptiCross HD Coronary Imaging Catheter (H74939352040); OptiCross 6 HD Coronary Imaging Catheter (H74939354080); OptiCross Coronary Imaging Catheter (Bagless) (H749518130); OptiCross 6 Coronary Imaging Catheter (Bagless) (H7495181360); OptiCross HD Coronary Imaging Catheter (Bagless) (H74939352050); OptiCross 6 HD Coronary Imaging Catheter (Bagless) (H74939354090),Boston Scientific,2026-04-08,0,bostonscientific,,2026-04-08,,,245
+K242362,K241524,LLZ,2024,2024,Elucid PlaqueIQ,"Elucid Bioimaging, Inc.",2024-09-12,0,elucid,,2024-09-12,,,818
+K203696,K210072,LLZ,2021,2021,HOLOSCOPE-i,"Real View Imaging , Ltd.",2021-05-14,0,real,,2021-05-14,,,2035
+K192004,K200141,MWI,2020,2020,Oxi-W System,"Ld Technology, LLC",2020-04-27,0,ld,,2020-04-27,,,2417
+K173574,K192040,LLZ,2019,2018,AVIEW Modeler,"Coreline Soft Co., Ltd.",2019-12-20,0,coreline,,2019-12-20,,,2546
+K261412,K260748,IYN,2026,2026,ES-Series,E-Scopics,2026-06-09,0,scopics,,2026-06-09,,,183
+K213794,K220466,DQD,2022,2022,ibiomedi Electronic Stethoscope ES-2020,Sound Land Corp.,2022-11-03,0,sound,,2022-11-03,,,1497
+K251110,K243178,IYN,2025,2025,Digital Color Doppler Ultrasound Imaging System (Apogee C1); Digital Color Doppler Ultrasound Imaging System (Apogee C2); Digital Color Doppler Ultrasound Imaging System (Apogee C3); Digital Color Doppler Ultrasound Imaging System (Apogee C5); Digital Color Doppler Ultrasound Imaging System (Apogee K1); Digital Color Doppler Ultrasound Imaging System (Apogee K2); Digital Color Doppler Ultrasound Imaging System (Apogee K3); Digital Color Doppler Ultrasound Imaging System (Apogee K5); Di,"Shantou Institute of Ultrasonic Instruments Co., Ltd.",2025-03-31,0,shantou,,2025-03-31,,,618
+K231587,K221619,LNH,2023,2023,ECHELON Oval V6.2 MRI System,Fujifilm Healthcare Corporation,2023-01-26,3,fujifilm,,2023-01-26,2024-03-08,407.0,1413
+K201841,K212310,QEA,2021,2020,EyeBOX (Model EBX-4),"Oculogica, Inc.",2021-12-22,0,oculogica,,2021-12-22,,,1813
+K252628,K260949,MNR,2026,2026,Disposable Belts for Polysomnography (CNSAC),CNSAC Medshop GmbH,2026-09-24,0,cnsac,,2026-09-24,,,76
+K261225,K253450,JAK,2026,2026,BodyTom Elite (NL4000),"NeuroLogica Corp., a Samsung Company",2026-07-28,0,neurologica,,2026-07-28,,,134
+K253366,K261132,IYN,2026,2026,Healium Intelliscan LX192LC,Healium Intelliscan Corporation,2026-05-05,0,healium,,2026-05-05,,,218
+K193178,K201807,KPS,2020,2020,ANCORIS,Miegmbh,2020-08-27,0,miegmbh,,2020-08-27,,,2295
+K201012,K192879,IYN,2020,2020,Acclarix AX8 Diagnostic Ultrasound System / Acclarix LX9 Series Diagnostic Ultrasound System,"Edan Instruments, Inc.",2020-05-21,0,edan,,2020-05-21,,,2393
+K191550,K200016,JAK,2020,2020,"uCT 530, uCT 550","Shanghai United Imaging Healthcare Co., Ltd.",2020-02-25,0,unitedimaging,,2020-02-25,,,2479
+K211841,K220582,MUJ,2022,2022,ClearCalc Model RADCA V2,"Radformation, Inc.",2022-08-22,0,radformation,,2022-08-22,,,1570
+K181861,K172935,POS,2018,2018,Embrace,Empatica S.r.l.,2018-01-26,1,empatica,,2018-01-26,2024-03-29,2254.0,3239
+K240408,K241589,OMB,2025,2024,Ceribell Seizure Detection Software,"Ceribell, Inc.",2025-04-09,0,ceribell,,2025-04-09,,,609
+K253489,K242006,LNH,2025,2025,SureWave Elastography (Q7000225),"Quality Electrodynamics, LLC",2025-02-12,0,quality,,2025-02-12,,,665
+K242240,K241694,LLZ,2025,2025,ZeTTA PACS,"Tae Young Soft Co., Ltd.",2025-01-31,0,tae,,2025-01-31,,,677
+K200714,K202292,LLZ,2020,2020,UDE,"Ebm Technologies, Inc.",2020-10-05,0,ebm,,2020-10-05,,,2256
+K233992,K242813,QHE,2024,2024,"Materialise Shoulder System, Materialise Shoulder Guide and Models, SurgiCase Shoulder Planner",Materialise NV,2024-10-18,0,materialise,,2024-10-18,,,782
+K180432,K180805,DQK,2018,2018,Pure EP,Biosig Technologies,2018-08-08,0,biosig,,2018-08-08,,,3045
+K193109,K201607,MUJ,2020,2020,Eclipse Treatment Planning System v16.1,"Varian Medical Systems, Inc.",2020-07-10,1,siemens,,2020-07-10,2020-11-17,130.0,2343
+K220986,K220814,JAK,2022,2022,"NAEOTOM Alpha, Scan&GO Software","Siemens Medical Solutions USA, Inc.",2022-07-12,5,siemens,,2022-07-12,2022-07-28,16.0,1611
+K241166,K251061,JAK,2025,2025,NAEOTOM Alpha.Peak/NAEOTOM Alpha; NAEOTOM Alpha.Pro; NAEOTOM Alpha.Prime,"Siemens Medical Solutions USA, Inc.",2025-07-28,1,siemens,,2025-07-28,2026-06-22,329.0,499
+K253836,K253026,JAK,2026,2026,Respiratory Gating for Scanners (2.1),"Varian Medical Systems, Inc.",2026-06-04,0,siemens,,2026-06-04,,,188
+K243628,K251820,IYN,2025,2025,ViewMateTM Ultrasound System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-09-12,0,mindray,,2025-09-12,,,453
+K251651,K253448,IYN,2025,2025,Sonosite MT Ultrasound System,"FUJIFILM Sonosite, Inc.",2025-11-03,0,fujifilm,,2025-11-03,,,401
+K172959,K180734,MWI,2018,2018,SmartLinx Vitals Plus Patient Monitoring System,Capsule Technologie,2018-08-08,0,capsule,,2018-08-08,,,3045
+K253269,K251004,OXO,2025,2025,"Dual-Mode Mobile C-Arm (Geelin500A, Geelin500M)","Hefei Chimed Intelligent Machine Co., Ltd.",2025-11-06,0,hefei,,2025-11-06,,,398
+K240555,K221614,PHZ,2023,2024,TytoCare Lung Sounds Analyzer,"Tyto Care , Ltd.",2023-02-24,0,tyto,,2023-02-24,,,1384
+K251682,K251808,LNH,2025,2025,Achieva; Intera; Ingenia 1.5T; Ingenia 3.0T; Ingenia 1.5T CX; Ingenia 3.0T CX; Ingenia Elition S; Ingenia Elition X; Ingenia Ambition S; Ingenia Ambition X; and MR 5300 MR Systems,Philips Medical Systems Nederland B.V.,2025-07-11,0,philips,,2025-07-11,,,516
+K232500,K223017,IYN,2023,2023,"Aplio i900/i800/i700 Diagnostic Ultrasound System, Software V7.0",Canon Medical Systems Corporation,2023-03-31,0,canon,,2023-03-31,,,1349
+K192109,K183412,LLZ,2019,2019,mediCAD Web,Medicad Hectec GmbH,2019-10-31,0,medicad,,2019-10-31,,,2596
+K242388,K243114,POV,2025,2025,SQA-iOw Sperm Quality Analyzer,"Medical Electronic Systems , Ltd.",2025-05-02,0,electronic,,2025-05-02,,,586
+K213737,K221501,LLZ,2022,2022,syngo.via View&GO,Siemens Healthcare GmbH,2022-10-14,0,siemens,,2022-10-14,,,1517
+K192377,K200940,IYE,2020,2020,BeamSite,"Doseoptics, LLC",2020-12-11,0,doseoptics,,2020-12-11,,,2189
+K252304,K260207,MUJ,2026,2026,Multimodality Simulation Workspace (MM Sim) (v1.0.0),Philips Medical Systems Nederland B.V.,2026-05-27,0,philips,,2026-05-27,,,196
+K192455,K193403,LLZ,2019,2019,UroNav System,Invivo Corporation,2019-12-27,0,invivo,,2019-12-27,,,2539
+K203514,K211591,JAK,2021,2021,"NAEOTOM Alpha, Scan&GO","Siemens Medical Solutions USA, Inc.",2021-09-30,1,siemens,,2021-09-30,2023-08-10,679.0,1896
+K253173,K261125,JAK,2026,2026,BodyTom 64 (NL4100); OmniTom Elite (NL5000),"Samsung HME America, Inc., dba NeuroLogica Corp.",2026-09-22,0,samsung,,2026-09-22,,,78
+K171056,K171361,MWI,2018,2018,BETTERCARE PLATFORM - ADVANCED WEB CLIENT,Better Care S.L.,2018-02-05,0,better,,2018-02-05,,,3229
+K163253,K193149,LLZ,2019,2017,True 3D Viewer Software,"Echopixel, Inc.",2019-12-27,0,echopixel,,2019-12-27,,,2539
+K212274,K213787,MUJ,2022,2022,Monaco RTP System,Elekta Solutions AB,2022-05-17,5,elekta,,2022-05-17,2023-09-07,478.0,1667
+K253148,K252383,MNR,2025,2026,Somfit D,Compumedics Limited,2025-08-28,4,compumedics,,2025-08-28,2026-04-24,239.0,468
+K220590,K212040,LLZ,2022,2022,RI.HIP MODELER,"Blue Belt Technologies, Inc.",2022-03-11,0,blue,,2022-03-11,,,1734
+K243523,K251645,JAK,2025,2025,"Self-Propelled CT Scan Base Kit, CGBA-035A; Alphenix, INFX-8000C/B, INFX-8000C/S, V9.6 with Calculated DAP",Canon Medical Systems Corporation,2025-09-26,0,canon,,2025-09-26,,,439
+K242129,K253733,DQK,2025,2025,STAR Apollo Mapping System,"Rhythm AI, Ltd.",2025-12-19,0,rhythm,,2025-12-19,,,355
+K213583,K212271,LNH,2022,2022,smart-sync,Northh Medical GmbH,2022-02-04,0,northh,,2022-02-04,,,1769
+K200852,K200274,LLZ,2020,2020,CariCloud,Caristo Diagnostics,2020-05-21,0,caristo,,2020-05-21,,,2393
+K253288,K254027,IYN,2026,2026,Digital Color Doppler Ultrasound System  (Marvo 95/Marvo 95 Elite/Marvo 90/Marvo 90 CV/Marvo 90 Pro/Marvo 90 Exp/Marvo 90 Elite/Marvo Expert/Marvo 85/Marvo 85 Pro/Marvo 85 Exp/Marvo 85 Elite/Marvo Senior/Marvo 75 Elite/Marvo 75i/Fenix 95/Fenix 95 Elite/Fenix 90/Fenix 90 Elite/Fenix Expert/Fenix 85/Fenix 85 Elite/Fenix Senior/Fenix 75 Elite/Fenix 75i/Endo 80/Endo 90),Sonoscape Medical Corp.,2026-08-24,0,sonoscape,,2026-08-24,,,107
+K253779,K254277,LNH,2026,2026,Embrace Neonatal MRI System,"Aspect Imaging, Ltd.",2026-03-13,0,aspect,,2026-03-13,,,271
+K220961,K220664,JAK,2022,2022,NewTom 7G,Cefla S.C.,2022-05-06,0,cefla,,2022-05-06,,,1678
+K242511,K233697,IYN,2024,2024,SonoMax Series Digital Color Doppler Ultrasound System,"CHISON Medical Technologies Co., Ltd.",2024-08-09,0,chison,,2024-08-09,,,852
+K220783,K213438,MUJ,2022,2022,"3D Bolus Software Application, 3D Brachy Software Application, Patient-Matched 3D Printed Radiation Therapy Accessory",Adaptiiv,2022-01-19,0,adaptiiv,,2022-01-19,,,1785
+K251455,K251250,IYN,2025,2025,ViewMate Multi Ultrasound System (VMM-ICE-01); ViewMate Multi Ultrasound System (VMM-ICE-02),"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-09-05,0,mindray,,2025-09-05,,,460
+K253379,K261932,HAW,2026,2026,Leksell® Vantage Stereotactic System,Elekta Solutions AB,2026-08-05,1,elekta,,2026-08-05,2026-11-06,93.0,126
+K193248,K193241,KPS,2020,2020,Emission Computed Tomography System,"Shanghai United Imaging Healthcare Co., Ltd.",2020-01-26,1,unitedimaging,,2020-01-26,2024-08-18,1666.0,2509
+K252589,K260098,MHX,2026,2026,ePM Series Patient Monitor (ePM 10/ePM 10A/ePM 10C/Guardian plus/ ePM 12/ePM 12A/ePM 12C / ePM 15/ePM 15A/ePM 15C /ePM 10M/ ePM 10MA/ ePM 10MC/ePM 12M/ ePM 12MA/ ePM 12MC/ePM 15M/ ePM 15MA/ ePM 15MC),"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2026-05-20,0,mindray,,2026-05-20,,,203
+K211966,K213684,LLZ,2022,2022,SurgiCase Viewer,Materialise NV,2022-06-15,0,materialise,,2022-06-15,,,1638
+K233977,K232302,IYO,2024,2024,Pocket III,Quantel Medical,2024-04-26,0,quantel,,2024-04-26,,,957
+K254042,K243092,MNR,2025,2026,AcuPebble Ox (200),Acurable Limited,2025-03-19,0,acurable,,2025-03-19,,,630
+K251370,K251671,KPS,2025,2025,Biograph Vision PET/CT Systems; Biograph mCT PET/CT Systems,"Siemens Medical Solutions USA, Inc.",2025-07-03,0,siemens,,2025-07-03,,,524
+K173749,K173617,LNH,2018,2018,MAGNETOM Vida with Compressed Sensing GRASP-VIBE,"Siemens Medical Solutions USA, Inc.",2018-03-30,0,siemens,,2018-03-30,,,3176
+K201745,K203216,JAK,2020,2020,The Multimodality Advanced Vessel Analysis,Philips Medical Systems Nederland B.V.,2020-11-25,0,philips,,2020-11-25,,,2205
+K201301,K182062,JOY,2018,2020,"Sysmex UD-10, Fully Automated Urine Particle Digital Imaging Device","Sysmex America, Inc.",2018-10-30,0,sysmex,,2018-10-30,,,2962
+K242594,K243502,IYN,2025,2025,EVIS EUS ENDOSCOPIC ULTRASOUND CENTER OLYMPUS EU-ME3  (OLYMPUS EU-ME3),Olympus Medical Systems Corporation,2025-01-17,1,olympus,,2025-01-17,2025-08-22,217.0,691
+K240290,K232589,LLZ,2024,2024,Horos MD,"Icat Solutions, Ltd.",2024-01-03,0,icat,,2024-01-03,,,1071
+K242480,K242351,HAW,2024,2024,Zeta Cranial Navigation System (ZNS131-US),"Zeta Surgical, Inc.",2024-10-04,0,zeta,,2024-10-04,,,796
+K181771,K181025,GWN,2018,2018,I-Portal Neuro Otologic Test Center; I-Portal Video Nystagmography System; I-Portal Video Oculography Eye Tracking System,"Neuro Kinetics, Inc.",2018-07-24,0,neuro,,2018-07-24,,,3060
+K223552,K231976,HAW,2023,2023,"StealthStation Cranial Software, v3.1.5 (9735585)","Medtronic Navigation, Inc.",2023-10-19,0,medtronic,,2023-10-19,,,1147
+K250959,K251601,IYN,2025,2025,Hepatus 7/Hepatus 6/Hepatus 5/Hepatus 7S/Hepatus 6S/Hepatus 5S/Hepatus7T/Hepatus 6T/Hepatus 5T/Fibrous 7/Fibrous 6/Fibrous 5 Diagnostic UltrasoundSystem,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-12-03,0,mindray,,2025-12-03,,,371
+K162830,K192743,LLZ,2019,2017,VisionX 2.4,Durr Dental SE,2019-10-31,0,durr,,2019-10-31,,,2596
+K191125,K200178,LLZ,2020,2020,Ez3D-i /E3,"Ewoosoft Co., Ltd.",2020-02-25,0,ewoosoft,,2020-02-25,,,2479
+K201615,K192852,LNH,2020,2020,MRI ECG Patient Cable,"Ivy Biomedical Systems, Inc.",2020-03-28,0,ivy,,2020-03-28,,,2447
+K243449,K243391,QKQ,2025,2025,AISight Dx,"PathAI, Inc.",2025-06-26,0,pathai,,2025-06-26,,,531
+K193176,K200024,LNH,2020,2020,uMR 570,"Shanghai United Imaging Healthcare Co., Ltd.",2020-04-20,0,unitedimaging,,2020-04-20,,,2424
+K241633,K240890,QME,2024,2024,PanopticAI Vital Signs,PanopticAI technologies Limited,2024-12-23,0,panopticai,,2024-12-23,,,716
+K212704,K203645,IYN,2021,2021,"Aixplorer MACH30/ SUPERSONIC MACH30, Aixplorer MACH20/ SUPERSONIC MACH20, SUPERSONIC MACH40",Supersonic Imagine,2021-06-29,1,supersonic,,2021-06-29,2021-09-02,65.0,1989
+K180343,K183602,POV,2019,2018,SwimCount Sperm Quality Test,Motilitycount Aps,2019-06-27,0,motilitycount,,2019-06-27,,,2722
+K171936,K162503,DSH,2017,2017,"Stealth System, Stealth Sensor, Stealth Smart Cable, StealthView Software","Cardiac Insight, Inc.",2017-03-24,1,cardiac,,2017-03-24,2023-12-14,2456.0,3547
+K240062,K233638,OLO,2024,2024,VERZA High Speed Drills,"Globus Medical, Inc.",2024-02-09,0,globus,,2024-02-09,,,1034
+K182513,K190302,OZE,2019,2019,"CDC Human Influenza Virus Real-time RT-PCR Diagnostic Panel, Influenza A/B Typing Kit, CDC Human Influenza Virus Real-time RT-PCR Diagnostic Panel, Influenza A Subtyping Kit, CDC Human Influenza Virus Real-time RT-PCR, Influenza B Lineage Genotyping Kit, CDC Human Influenza Virus Real-time RT-PCR, Influenza A/HS Subtyping Kit",Centers for Disease Control and Prevention,2019-03-27,0,centers,,2019-03-27,,,2814
+K210438,K202742,IYN,2021,2021,"Dolphin/IQ, Dolphin/4D and Dolphin/MAX with Dolphin/XF robot accessory","Viasonix , Ltd.",2021-01-25,0,viasonix,,2021-01-25,,,2144
+K191370,K201476,QCC,2020,2019,DreaMed Advisor Pro,"DreaMed Diabetes, Ltd.",2020-08-28,0,dreamed,,2020-08-28,,,2294
+K183202,K192686,JAK,2019,2019,"Revolution Maxima, Revolution Ace","Ge Hangwei Medical Systems Co., Ltd.",2019-10-24,6,ge,family,2019-10-24,2022-06-07,957.0,2603
+K231966,K223832,IYN,2023,2023,"Vivid S60N, Vivid S70N",Ge Medical System Ultrasound and Primary Care Diagnostics,2023-02-16,1,ge,in scope,2023-02-16,2024-08-18,549.0,1392
+K252089,K261694,DQD,2026,2026,CORE 300 Digital Stethoscope,"Eko Health, Inc.",2026-07-23,0,eko,,2026-07-23,,,139
+K260190,K253221,IYO,2026,2026,"Liver fat ultrasound quantitative system, The FattaLab (FL-CC M1, FL-CC M1_Pro)",Eieling Technology (Shenzhen) Limited,2026-02-06,0,eieling,,2026-02-06,,,306
+K252076,K252915,DQD,2026,2026,AiSteth®,"Ai Health Highway India Pvt., Ltd.",2026-05-22,0,highway,,2026-05-22,,,201
+K210071,K202056,LLZ,2021,2021,Kinepict Medical Imaging Tool 4.0,"Kinepict Health, Ltd.",2021-09-10,0,kinepict,,2021-09-10,,,1916
+K223502,K232100,LLZ,2023,2023,Efai Pacs Picture Archiving and Communication System Pro,"Ever Fortune.Ai, Co., Ltd.",2023-08-08,0,ever,,2023-08-08,,,1219
+K241009,K241882,HGM,2025,2025,"Fetal & Maternal Monitor (F15A, F15A Air)","Edan Instruments, Inc.",2025-08-27,0,edan,,2025-08-27,,,469
+K233112,K223735,IYN,2023,2023,"ACUSON Sequoia Diagnostic Ultrasound System, ACUSON Sequoia Select Diagnostic Ultrasound System","Siemens Medical Solutions USA, Inc.",2023-02-06,2,siemens,,2023-02-06,2024-03-29,417.0,1402
+K232535,K230758,LNH,2023,2023,uMR 570,"Shanghai United Imaging Healthcare Co., Ltd.",2023-05-18,0,unitedimaging,,2023-05-18,,,1301
+K201103,K193498,LLZ,2020,2020,Infinitt RT PACS,"Infinitt Healthcare Co., Ltd.",2020-02-13,0,infinitt,family,2020-02-13,,,2491
+K220151,K203279,LNH,2022,2022,Veuron-Brain-mN1,"Heuron Co., Ltd.",2022-07-12,0,heuron,,2022-07-12,,,1611
+K250096,K243848,QBC,2025,2025,Cala kIQ,"Cala Health, Inc.",2025-01-16,1,cala,,2025-01-16,2026-04-01,440.0,692
+K202501,K201948,LLZ,2020,2020,AcroDTI Visualizer,"Acroviz, Inc.",2020-09-09,0,acroviz,,2020-09-09,,,2282
+K253023,K253963,OUO,2026,2026,Cubresa BrainPET,"Cubresa, Inc.",2026-07-17,0,cubresa,,2026-07-17,,,145
+K252217,K250970,JAK,2025,2025,Marie,Leo Cancer Care,2025-07-25,0,leo,,2025-07-25,,,502
+K183204,K192427,JAK,2019,2019,Ablation Confirmation,"Neuwave Medical, Inc.",2019-10-03,0,neuwave,,2019-10-03,,,2624
+K230355,K230972,LNH,2023,2023,Ingenia Elition and MR 7700 MR Systems,Philips Medical Systems Nederland B.V.,2023-04-28,0,philips,,2023-04-28,,,1321
+K212442,K203623,OWB,2021,2021,StentBoost Mobile,Philips India Limited,2021-04-05,0,philips,,2021-04-05,,,2074
+K213305,K212233,LNH,2021,2021,"RTHawk, HeartVista Cardiac Package","Heartvista, Inc.",2021-10-05,0,heartvista,,2021-10-05,,,1891
+K243657,K243698,HAW,2025,2025,"Alignment System Cranial, with Alignment Software Cranial with LITT; Cirq Alignment Software Cranial Biopsy; Cirq Alignment Software Cranial sEEG; VarioGuide Alignment Software Cranial; Cirq Alignment Software Cranial LITT",Brainlab AG,2025-01-28,7,brainlab,,2025-01-28,2025-01-17,-11.0,680
+K223622,K232804,QME,2024,2023,FibriCheck,Qompium NV,2024-06-07,0,qompium,,2024-06-07,,,915
+K201039,K193021,LNH,2020,2020,"Vantage Orian 1.5T, MRT-1550, V6.0",Canon Medical Systems Corporation,2020-06-03,0,canon,,2020-06-03,,,2380
+K242737,K241766,MWI,2025,2025,"QMAPP®  (Hemo, Hemo Lite, PCM, GO, Hybrid)",Fysicon BV,2025-08-27,0,fysicon,,2025-08-27,,,469
+K250379,K241925,LNH,2024,2025,VitruvianScan (v1.0),"Perspectum, Ltd.",2024-10-02,0,perspectum,,2024-10-02,,,798
+K252972,K252164,DQK,2026,2026,NorthStar Mapping System,Imricor Medical Systems,2026-01-28,0,imricor,,2026-01-28,,,315
+K163138,K172970,IYN,2017,2016,M7/M7T/M7 Premium/M7 Expert/M7 Super Diagnostic Ultrasound,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2017-10-25,0,mindray,,2017-10-25,,,3332
+K230370,K230130,JAK,2023,2023,Micromate Navi+,Isys Medizintechnik GmbH,2023-10-10,0,isys,,2023-10-10,,,1156
+K220619,K222198,IYN,2022,2022,Exo Iris  (El2001),"Exo Imaging, Inc.",2022-11-09,0,exo,,2022-11-09,,,1491
+K181823,K183266,DQK,2019,2019,EP-TRACER System,Schwarzer Cardiotek GmbH,2019-03-01,0,schwarzer,,2019-03-01,,,2840
+K203323,K212673,LNH,2021,2021,MR 5300,Philips Medical Systems Nederland B.V.,2021-11-19,0,philips,,2021-11-19,,,1846
+K232045,K231574,JAK,2023,2023,Scenaria View 4.2,FUJIFILM Healthcare Americas Corporation,2023-10-12,0,fujifilm,,2023-10-12,,,1154
+K243229,K244008,JAK,2025,2025,Spectral CT,"Philips Medical Systems Technologies , Ltd.",2025-05-16,0,philips,,2025-05-16,,,572
+K192051,K203249,LLZ,2020,2020,Nucleus.io,"Nucleushealth, LLC",2020-12-04,1,nucleushealth,,2020-12-04,2023-11-22,1083.0,2196
+K253413,K261331,LNH,2026,2026,I-Genius (100019400),"Esaote, S.p.A.",2026-07-31,0,esaote,,2026-07-31,,,131
+K170568,K170954,DPS,2017,2017,Portable ECG Monitor,"Contec Medical Systems Co.,Ltd",2017-05-30,0,contec,,2017-05-30,,,3480
+K211597,K202785,IYN,2021,2021,"Resona R9,Resona R9 Exp,Resona R9 Pro,Resona R9S, Nuewa R9,Nuewa R9 Exp,Nuewa R9 Pro,Nuewa R9S,Resona 7,Resona 7CV,Resona 7EXP,Resona 7S, Resona 7OB,Resona 7PRO,Imagyn 7,Resona Y Diagnostic Ultrasound System","Shenzhen Mindray Bio-Meidcal Electronics Co., Ltd.",2021-04-08,0,mindray,,2021-04-08,,,2071
+K213357,K220795,DXH,2022,2022,QT ECG,"QT Medical, Inc.",2022-09-26,0,qt,,2022-09-26,,,1535
+K251639,K241525,SBF,2025,2025,ExcelsiusXR,"Globus Medical, Inc.",2025-07-08,0,globus,,2025-07-08,,,519
+K241331,K241133,LNH,2024,2024,Magnifico Open (100009900); Magnifico MSK ( 100009910),"Esaote, S.p.A.",2024-06-26,0,esaote,,2024-06-26,,,896
+K241676,K232095,PRE,2023,2025,SeptiCyte RAPID,"Immunexpress, Inc.",2023-12-15,0,immunexpress,,2023-12-15,,,1090
+K202441,K203703,MQB,2021,2021,I-Q View,"First Source, Inc.",2021-03-24,0,first,,2021-03-24,,,2086
+K170540,K192348,LLZ,2019,2018,SICAT Implant V2.0,Sicat GmbH & Co. KG,2019-12-04,1,sicat,,2019-12-04,2020-07-28,237.0,2562
+K192415,K201669,DXH,2020,2020,SimpleSENSE,"Nanowear, Inc.",2020-11-06,0,nanowear,,2020-11-06,,,2224
+K223458,K232680,LNH,2023,2023,fMRI Hardware System,Nordicneurolab AS,2023-12-13,0,nordicneurolab,,2023-12-13,,,1092
+K233955,K243299,IYN,2024,2024,ACUSON Redwood Diagnostic Ultrasound System,"Siemens Medical Solutions USA, Inc.",2024-11-15,0,siemens,,2024-11-15,,,754
+K251532,K251880,LLZ,2025,2025,Archy Dental Imaging,"Archy Dental, Inc.",2025-11-21,0,archy,,2025-11-21,,,383
+K192279,K192038,LLZ,2019,2019,Emprint Visualization Application,"Covidien, LLC",2019-12-02,0,medtronic,,2019-12-02,,,2564
+K231396,K242599,LLZ,2024,2024,aprevo® Digital Planning,"Carlsmed, Inc.",2024-12-20,0,carlsmed,,2024-12-20,,,719
+K211867,K203681,MUJ,2021,2021,"RT Elements, Cranial SRS w/ Cones, Multiple Brain Mets SRS, Cranial SRS, Spine SRS, RT QA, Dose Review",Brainlab AG,2021-04-09,0,brainlab,,2021-04-09,,,2070
+K081140,K100217,MHX,2010,2008,"LUCON M-SERIES PATIENT MONITOR, MODELS M20 AND M30","Mediana Co., Ltd.",2010-06-08,0,mediana,,2010-06-08,,,6028
+K254013,K260716,LLZ,2026,2026,Neowise,Cefla S.C.,2026-05-04,0,cefla,,2026-05-04,,,219
+K211764,K210173,KPS,2021,2021,StarGuide,GE Healthcare,2021-03-29,0,ge,,2021-03-29,,,2081
+K240369,K233583,JAK,2024,2024,FCT iSTREAM Phase 1,FUJIFILM Healthcare Americas Corporation,2024-04-26,0,fujifilm,,2024-04-26,,,957
+K231617,K232981,LNH,2023,2023,Synq Software Version 1.3,"Synaptive Medical, Inc.",2023-10-11,0,synaptive,,2023-10-11,,,1155
+K250686,K241819,LLZ,2025,2025,CephNinja,"Cyncronus, LLC",2025-01-23,0,cyncronus,,2025-01-23,,,685
+K251963,K250030,IYN,2025,2025,Flash Ultrasound System 5100 Point of Care,"Philips Ultrasound, LLC",2025-04-28,0,philips,,2025-04-28,,,590
+K253520,K252249,JAK,2026,2026,Extremity CT Imaging System,"Mars Bioimaging , Ltd.",2026-03-13,0,mars,,2026-03-13,,,271
+K243253,K251268,IYN,2025,2025,"Diagnostic Ultrasound System (Nano C5, Nano C5 EXP, Nano L12, and Nano L12 EXP)","Edan Instruments, Inc.",2025-12-23,0,edan,,2025-12-23,,,351
+K253459,K250684,NQQ,2025,2026,OPUSWAVE Dual Sensor Imaging System,Terumo Cardiovascular Systems Thi Plant,2025-07-02,0,terumo,,2025-07-02,,,525
+K260265,K261758,LNH,2026,2026,Embrace Vision Neonatal MRI System,"Aspect Imaging, Ltd.",2026-09-16,0,aspect,,2026-09-16,,,84
+K213717,K213516,LNH,2022,2022,"Ingenia 3.0T, Ingenia 3.0T CX, Ingenia Elition and MR 7700 with Distributed Multi Nudclei",Philips Medical Systems Nederland B.V.,2022-03-03,1,philips,,2022-03-03,2025-03-19,1112.0,1742
+K193290,K200078,LLZ,2020,2020,VARO Plan,"3D Industrial Imaging Co., Ltd.",2020-04-10,0,3d,,2020-04-10,,,2434
+K222755,K213805,LNH,2023,2023,MAGNETOM Vida,"Siemens Medical Solutions USA, Inc.",2023-02-24,0,siemens,,2023-02-24,,,1384
+K192304,K191544,LLZ,2019,2019,Synapse 3D Blood Flow Analysis,Fujifilm Corporation,2019-10-18,0,fujifilm,,2019-10-18,,,2609
+K231459,K232361,LNH,2023,2023,Promaxo MRI System II,"Promaxo, Inc.",2023-09-05,0,promaxo,,2023-09-05,,,1191
+K190898,K182389,GKZ,2019,2019,Sysmex XN-L Automated Hematology Analyzer,"Sysmex America, Inc.",2019-01-25,2,sysmex,,2019-01-25,2019-02-14,20.0,2875
+K223771,K223570,IYN,2023,2023,SonoAir Series Digital Color Doppler Ultrasound System,"CHISON Medical Technologies Co., Ltd.",2023-03-31,0,chison,,2023-03-31,,,1349
+K252503,K254205,OWB,2026,2026,Zenition 30,Philips Medical Systems Nederland B.V.,2026-08-07,0,philips,,2026-08-07,,,124
+K192388,K193257,IYN,2020,2020,ACUSON Sequoia Diagnostic Ultrasound System,"Siemens Medical Solutions USA, Inc.",2020-01-31,0,siemens,,2020-01-31,,,2504
+K223311,K213649,JAK,2022,2022,BodyTom 64,Neurologica Corporation,2022-04-29,9,neurologica,,2022-04-29,2025-01-11,988.0,1685
+K240744,K232644,LNH,2024,2024,neuro42 MRI System,"Neuro42, Inc.",2024-02-08,0,neuro42,,2024-02-08,,,1035
+K223734,K231862,PGW,2023,2023,TruDi® Navigation System V3 (FG-2000-00),"Acclarent, Inc.",2023-07-21,26,acclarent,,2023-07-21,2025-05-29,678.0,1237
+K210543,K210680,DQK,2021,2021,AcQMap High Resolution Imaging and Mapping System,"Acutus Medical, Inc.",2021-08-05,0,acutus,,2021-08-05,,,1952
+K233692,K241051,IYN,2024,2024,Vave Wireless Ultrasound System,"Vave Health, Inc.",2024-08-30,0,vave,,2024-08-30,,,831
+K253595,K253949,IYN,2026,2026,"SonoPort Series Digital Color Doppler Ultrasound System (SonoPort 1, SonoPort 1 Exp, SonoPort 1 Pro, SonoPort 1 Elite, SonoPort 1 Plus, SonoPort 2, SonoPort 2 Exp, SonoPort 2 Pro, SonoPort 2 Elite, SonoPort 2 Plus, SonoPort 3, SonoPort 3 Exp, SonoPort 3 Pro, SonoPort 3 Elite, SonoPort 3 Plus, SonoPort 4, SonoPort 4 Exp, SonoPort 4 Pro, SonoPort 4 Elite, SonoPort 4 Plus, SonoPort 5, SonoPort 5 Exp, SonoPort 5 Pro, SonoPort 5 Elite, SonoPort 5 Plus, SonoPort 6, SonoPort 6 Exp, SonoPort 6","CHISON Medical Technologies Co., Ltd.",2026-05-22,0,chison,,2026-05-22,,,201
+K243769,K232147,QHA,2024,2025,CAAS Workstation,Pie Medical Imaging BV,2024-04-09,0,pie,,2024-04-09,,,974
+K183274,K183063,LNH,2019,2019,"Ingenia, Ingenia CX, Ingenia Elition, and Ingenia Ambition MR Systems",Philips Medical Systems Nederland B.V.,2019-02-14,5,philips,,2019-02-14,2020-10-05,599.0,2855
+K250984,K233312,QZB,2024,2025,SOLOASSIST IID / DEXTER ENDOSCOPE ARM (212499); ARTip solo (202426) + ARTip solo voice (202445); SOLOASSIST II (141364) + VOICE CONTROL (171894,Aktormed GmbH,2024-08-08,0,aktormed,,2024-08-08,,,853
+K233673,K242524,LNH,2024,2024,SyMRI,Syntheticmr AB (Publ.),2024-12-06,0,syntheticmr,,2024-12-06,,,733
+K183019,K183676,LLZ,2019,2019,DentiqAir,"3D Industrial Imaging Co., Ltd.",2019-12-19,0,3d,,2019-12-19,,,2547
+K182181,K180421,OMB,2018,2018,Natus NeuroWorks,Natus Medical Incorporated Dba Excel-Tech Ltd. (Xltek),2018-03-14,0,natus,,2018-03-14,,,3192
+K212654,K221081,IZL,2022,2022,"iQFlex M Mobile X-ray System, iQFlex MD Mobile X-ray System","First Source, Inc.",2022-06-13,0,first,,2022-06-13,,,1640
+K251082,K241952,PZP,2024,2025,AQUABEAM Robotic System (AB2000),Procept Biorobotics,2024-09-30,0,procept,,2024-09-30,,,800
+K192130,K190162,LLZ,2019,2019,SmartCeph,"Ortho2, LLC",2019-10-17,0,ortho2,,2019-10-17,,,2610
+K240993,K242446,OMB,2025,2024,Persyst 15 EEG Review and Analysis Software (Persyst 15 (P15)),Persyst Development Corporation,2025-01-22,0,persyst,,2025-01-22,,,686
+K251106,K250110,IYN,2025,2025,Diagnostic Ultrasound System (MX6); Diagnostic Ultrasound System (MX6S); Diagnostic Ultrasound System (MX6T); Diagnostic Ultrasound System (MX6 Exp); Diagnostic Ultrasound System (MX6 Pro); Diagnostic Ultrasound System (MX6 Super); Diagnostic Ultrasound System (MXG); Diagnostic Ultrasound System (Emerus MX6); Diagnostic Ultrasound System (Emerus MX6 Exp); Diagnostic Ultrasound System (Anesus MX6); Diagnostic Ultrasound System (Anesus MX6 Exp); Diagnostic Ultrasound System (Crius MX6);,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-05-16,0,mindray,,2025-05-16,,,572
+K232035,K233266,DPS,2024,2024,MEDIBLU ECG SYSTEM,"Mediblu Medical, LLC",2024-06-12,0,mediblu,,2024-06-12,,,910
+K251399,K240608,LNH,2024,2025,MAGNETOM Viato.Mobile,"Siemens Medical Solutions USA, Inc.",2024-03-29,0,siemens,,2024-03-29,,,985
+K133649,K133590,JAK,2014,2014,SOMATOM PERSPECTIVE,"Siemens Medical Solutions USA, Inc.",2014-04-30,1,siemens,,2014-04-30,2025-09-17,4158.0,4606
+K231764,K233597,IYN,2023,2023,Sonosite LX Ultrasound System,"FUJIFILM Sonosite, Inc.",2023-12-06,0,fujifilm,,2023-12-06,,,1099
+K161201,K143196,OEB,2015,2016,syngo.CT Lung CAD,Siemens AG Medical Solutions,2015-05-12,1,siemens,,2015-05-12,2022-07-08,2614.0,4229
+K211828,K201231,JAK,2021,2021,CTxx85 CT Scanner,Analogic Corporation,2021-02-02,0,analogic,,2021-02-02,,,2136
+K243547,K253862,LNH,2026,2025,APERTO Lucent MRI System,Fujifilm Corporation,2026-04-06,0,fujifilm,,2026-04-06,,,247
+K260597,K252815,LHN,2026,2026,ProBeam 360 Proton Therapy System v3.0,"Varian Medical Systems, Inc.",2026-04-23,0,siemens,,2026-04-23,,,230
+K243681,K243632,LLZ,2025,2025,uWS-Angio Basic,"Shanghai United Imaging Healthcare Co., Ltd.",2025-05-12,0,unitedimaging,,2025-05-12,,,576
+K250738,K242499,KPR,2025,2025,"Digital Radiography X-ray System (SONTU100-RAD (E) , SONTU300-Mars (E))","Shenzhen Sontu Medical Imaging Equipment Co., Ltd.",2025-01-06,0,sontu,,2025-01-06,,,702
+K180161,K191014,LLZ,2020,2018,Elements Viewer,Brainlab AG,2020-01-23,0,brainlab,,2020-01-23,,,2512
+K253310,K250791,IYN,2025,2025,ASUS Ultrasound Imaging System (LU800 series),"Asustek Computer, Inc.",2025-12-04,0,asustek,,2025-12-04,,,370
+K233438,K250851,OLZ,2025,2024,Hypnos (369054-200),"Cadwell Industries, Inc.",2025-12-14,0,cadwell,,2025-12-14,,,360
+K244027,K250460,MNR,2025,2025,WatchPAT400 (WP400),"Itamar Medical , Ltd.",2025-09-05,0,itamar,,2025-09-05,,,460
+K250932,K243842,DQK,2025,2025,Intra-Operative Positioning System (IOPS®),"Centerline Biomedical, Inc.",2025-03-06,1,centerline,,2025-03-06,2025-11-07,246.0,643
+K243376,K243328,OWB,2025,2025,Ziehm Vision RFD,Ziehm Imaging GmbH,2025-01-15,0,ziehm,,2025-01-15,,,693
+K182564,K190767,LLZ,2020,2018,AnatomicAligner,The Methodist Hospital Research Institute D/B/A Houston,2020-03-16,0,methodist,,2020-03-16,,,2459
+K253808,K254250,LNH,2026,2026,"MagicScan-1.5, GreenMR Serenity 1.5T","Xingaoyi Medical Equipment Co.,Ltd",2026-08-17,0,xingaoyi,,2026-08-17,,,114
+K240465,K233230,OWB,2024,2024,See Factor CT3,"Epica International, Inc.",2024-06-21,0,epica,,2024-06-21,,,901
+K183489,K192656,LLZ,2020,2019,Optimized Positioning System (OPS) Insight,Corin USA,2020-05-01,52,corin,,2020-05-01,2020-06-02,32.0,2413
+K240980,K234153,IYN,2024,2024,EdgeLife Handheld Wireless Ultrasound System (E8200); EdgeLife Handheld Wireless Ultrasound System (E8220),"Edgelife Technologies, LLC",2024-09-18,0,edgelife,,2024-09-18,,,812
+K261835,K261272,IYN,2026,2026,ePascal S/ ePascal SOR/ ePascal S5/ ePascal SA/ ePascal SE/ ePascal 80Elite/ ePascal 80/ MOZI-X1/ MOZI-X12/ DF-41E Diagnostic ultrasound system,"Esonic Technology (Wuhan) Co., Ltd.",2026-07-23,0,esonic,,2026-07-23,,,139
+K232616,K230309,DQK,2023,2023,Intra-Operative Positioning System (IOPS®) (MC-1); IOPS Simple Curve Catheter (SCC-1) and IOPS Reverse Curve Catheter (RCC-1); IOPS Guidewire (ATW-2); IOPS Tracking Pad (TP-1); IOPS Guidewire Handle (SSH-1),"Centerline Biomedical, Inc.",2023-06-21,0,centerline,,2023-06-21,,,1267
+K251822,K233629,LNH,2024,2025,APERTO Lucent MRI System,FUJIFILM Healthcare Americas Corporation,2024-05-10,0,fujifilm,,2024-05-10,,,943
+K233687,K241607,LNH,2024,2024,MyoStrain (6.0),"Myocardial Solutions, Inc.",2024-08-26,0,myocardial,,2024-08-26,,,835
+K253596,K250928,JAK,2025,2026,OmniTom Elite with PCD,Neurologica Corporation,2025-09-08,4,neurologica,,2025-09-08,2026-02-27,172.0,457
+K250246,K240157,LNH,2024,2025,InVision 1.5 Surgical Theatre,"Deerfield Imaging, Inc.",2024-02-15,1,deerfield,,2024-02-15,2026-06-16,852.0,1028
+K223830,K231941,IYN,2023,2023,ARIETTA x10,FUJIFILM Healthcare Americas Corporation,2023-11-20,0,fujifilm,,2023-11-20,,,1115
+K233195,K233439,IYN,2024,2024,HD60 Series Ultrasound Diagnostic System,"Qingdao Hisense Medical Equipment Co., Ltd.",2024-02-21,0,qingdao,,2024-02-21,,,1022
+K252504,K262292,MYE,2026,2025,Gastric Alimetry,"Alimetry , Ltd.",2026-09-04,0,alimetry,,2026-09-04,,,96
+K181352,K191403,DQA,2019,2019,Pulse Oximeter,"Nonin Medical, Inc.",2019-12-20,0,nonin,,2019-12-20,,,2546
+K172356,K171309,IYO,2017,2017,BR-FHUS Navigation 1.0,"Taihao Medical, Inc.",2017-09-29,0,taihao,,2017-09-29,,,3358
+K251368,K242321,IYN,2025,2025,Kosmos,"EchoNous, Inc.",2025-04-25,1,echonous,,2025-04-25,2026-07-15,446.0,593
+K241390,K252070,OMB,2025,2024,Ceribell Infant Seizure Detection Software,"Ceribell, Inc.",2025-11-21,0,ceribell,,2025-11-21,,,383
+K213096,K213715,JAK,2021,2021,"Revolution Apex, Revolution Apex Elite, Revolution Apex Plus, Revolution Apex Select,Revolution CT; Revolution CT ES; Revolution CT with Apex edition; Revolution CT ES with Apex edition","Ge Medical Systems, LLC",2021-12-17,0,ge,family,2021-12-17,,,1818
+K232412,K233767,JAK,2024,2024,OmniTom Elite,Neurologica Corporation,2024-06-10,0,neurologica,,2024-06-10,,,912
+K260673,K261288,IYN,2026,2026,Handheld Ultrasound Scanner,"IMGFAX CO., LTD.",2026-07-30,0,imgfax,,2026-07-30,,,132
+K251167,K242019,KPR,2025,2025,GXR-Series Diagnostic X-Ray System,DRGEM Corporation,2025-01-07,0,drgem,,2025-01-07,,,701
+K213307,K222661,MQB,2022,2022,Digital Radiography CXDI-CS01,"Canon, Inc.",2022-09-27,0,canon,,2022-09-27,,,1534
+K232482,K223203,LNH,2023,2023,1.5T 24E Posterior Array,"Shenzhen RF Tech Co., Ltd.",2023-03-02,0,rf,,2023-03-02,,,1378
+K181247,K203156,LLZ,2020,2018,DTX Studio Clinic,Nobel Biocare AB,2020-11-20,0,nobel,,2020-11-20,,,2210
+K213642,K222191,IYN,2022,2022,"Aixplorer MACH30 / SUPERSONIC MACH30, Aixplorer MACH20 / SUPERSONIC , MACH20, SUPERSONIC MACH40",Supersonic Imagine,2022-10-28,0,supersonic,,2022-10-28,,,1503
+K222803,K230557,MUJ,2023,2023,Eclipse Treatment Planning System (v18.0),"Varian Medical Systems, Inc.",2023-05-26,0,siemens,,2023-05-26,,,1293
+K240944,K233733,LNH,2024,2024,SyMRI,Syntheticmr AB (Publ.),2024-03-26,0,syntheticmr,,2024-03-26,,,988
+K211443,K222069,LLZ,2022,2022,Ez3D-i/E3,"Ewoosoft Co., Ltd.",2022-09-06,0,ewoosoft,,2022-09-06,,,1555
+K241029,K232895,IYO,2024,2024,B-Ultrasound Diagnostic System,"Contec Medical Systems Co.,Ltd",2024-05-03,0,contec,,2024-05-03,,,950
+K223028,K231482,JAK,2023,2023,"uCT ATLAS Astound with uWS-CT-Dual Energy Analysis, uCT ATLAS with uWS-CT-Dual Energy Analysis","Shanghai United Imaging Healthcare Co., Ltd.",2023-11-29,0,unitedimaging,,2023-11-29,,,1106
+K233618,K233987,LEL,2024,2024,VERABAND,"Arbor Medical Innovations, LLC",2024-06-17,1,arbor,,2024-06-17,2025-10-15,485.0,905
+K220786,K223094,DQK,2022,2022,"EnSite X EP System TactiFlex Ablation Catheter, Sensor Enabled, Software Upgrade; EnSite X EP System TactiFlex Ablation Catheter, Sensor Enabled, Software License",ABBOTT MEDICAL,2022-12-27,0,abbott,,2022-12-27,,,1443
+K241582,K240676,IYN,2024,2024,ULTIMUS Series Ultrasound Diagnostic System,"Vinno Technology (Suzhou) Co.,Ltd",2024-12-16,0,vinno,,2024-12-16,,,723
+K253463,K262006,DQK,2026,2026,EnSite X EP System,Abbott Medical,2026-07-15,0,abbott,,2026-07-15,,,147
+K233243,K232102,HAW,2023,2023,ClearPoint Array System (Version 1.2),"ClearPoint Neuro, Inc.",2023-09-15,0,clearpoint,,2023-09-15,,,1181
+K251558,K260802,QHE,2026,2026,"Materialise Shoulder System, Materialise Shoulder Guide and Models, SurgiCase Shoulder Planner",Materialise NV,2026-06-09,0,materialise,,2026-06-09,,,183
+K231677,K233579,IYO,2024,2024,SC1 Handheld Ultrasound Imaging system (Model: SC1),"Fcu Co., Ltd.",2024-06-26,0,fcu,,2024-06-26,,,896
+K253992,K254128,PHX,2026,2026,InSet Reverse Total Shoulder System,"Shoulder Innovations, Inc.",2026-04-13,1,shoulder,,2026-04-13,2026-06-08,56.0,240
+K243851,K261736,PBH,2026,2025,MAGENTA BLAST,"Future Fertility, Inc.",2026-09-18,0,future,,2026-09-18,,,82
+K260050,K242224,MNR,2025,2026,Happy Health Home Sleep Test,"Happy Health, Inc.",2025-06-18,0,happy,,2025-06-18,,,539
+K222389,K223733,DQK,2023,2023,CARTO® 3 EP Navigation System with CARTOSOUND 4D Version 7.4,"Biosense Webster, Inc.",2023-02-16,0,jnj,,2023-02-16,,,1392
+K242020,K233394,IYN,2024,2024,Gem Flow Now (GEM2770-FN),Synovis Micro Companies Alliance,2024-01-28,0,synovis,,2024-01-28,,,1046
+K233864,K231424,MWJ,2024,2024,HeartBeam AIMIGo(TM) System,"Heartbeam, Inc.",2024-12-13,0,heartbeam,,2024-12-13,,,726
+K210001,K202679,KPS,2021,2021,Optional Screen Display for HeartSee Cardiac P.E.T. Processing Software - HeartSee version 3,Mcgovern Medical School,2021-04-12,0,mcgovern,,2021-04-12,,,2067
+K223514,K223758,JAK,2023,2023,Epione,Quantum Surgical Sas,2023-05-03,20,quantum,,2023-05-03,2023-12-08,219.0,1316
+K250749,K252429,DQK,2025,2025,Vektor Computational ECG Mapping System (vMap®),"Vektor Medical, Inc.",2025-12-04,0,vektor,,2025-12-04,,,370
+K173327,K181024,JIL,2018,2018,"DUS 2GP Reagent Strips, DUS 5 Reagent Strips, DUS 10 Reagent Strips","DFI Co., Ltd.",2018-05-23,0,dfi,,2018-05-23,,,3122
+K250569,K243305,DPS,2025,2025,Masimo W1,Masimo Corporation,2025-04-03,0,masimo,,2025-04-03,,,615
+K251506,K243515,POS,2025,2025,EpiWatch Monitoring System,"Epiwatch, Inc.",2025-03-07,0,epiwatch,,2025-03-07,,,642
+K232381,K232186,IYN,2023,2023,LOGIQ e,"Ge Medical Systems Ultrasound and Primary Care Diagnostic,",2023-11-03,0,ge,in scope,2023-11-03,,,1132
+K200851,K190120,IYN,2020,2020,"VINNO 8, VINNO 6, VINNO 5","Vinno Technology (Suzhou) Co.,Ltd",2020-01-23,0,vinno,,2020-01-23,,,2512
+K252433,K252709,IYN,2026,2026,Wireless Probe Type Ultrasound Scanner,"Xuzhou Yongkang Electronic Science Technology Co., Ltd.",2026-04-02,0,xuzhou,,2026-04-02,,,251
+K190868,K192917,LLZ,2020,2019,ViewPoint 6,Ge Medical Systems Ultrasound And,2020-01-06,0,ge,,2020-01-06,,,2529
+K213436,K212021,IYN,2021,2021,"6430 MyLabX75, 6430 MyLab XPro75","Esaote, S.p.A.",2021-09-16,0,esaote,,2021-09-16,,,1910
+K211881,K203766,MUJ,2021,2021,4D Integrated Treatment Console,"Varian Medical Systems, Inc.",2021-02-12,0,siemens,,2021-02-12,,,2126
+K242488,K251650,JAA,2025,2025,Insight Enhanced DRF (EN-1002-01),"Imaging Engineering, LLC",2025-09-16,0,engineering,,2025-09-16,,,449
+K192828,K200498,JAK,2020,2020,SCENARIA View,Hitachi Healthcare Americas,2020-07-17,0,hitachi,,2020-07-17,,,2336
+K233749,K232227,JAK,2024,2024,ABLATE-IQ,"Neuwave Medical, Inc.",2024-04-04,0,neuwave,,2024-04-04,,,979
+K173810,K173957,IYN,2018,2018,ACUSON NX3 Diagnostic Ultrasound System; ACUSON NX3 ELITE Diagnostic Ultrasound System,"Siemens Medical Solutions USA, Inc.",2018-02-01,0,siemens,,2018-02-01,,,3233
+K211846,K212004,KPS,2021,2021,"MyoSPECT, MyoSpect ES",GE Healthcare,2021-08-27,0,ge,,2021-08-27,,,1930
+K211379,K211034,MUJ,2021,2021,Corvus Radiation Therapy Planning System,Best Nomos,2021-05-06,0,best,,2021-05-06,,,2043
+K183370,K181919,MWI,2019,2019,Patient Monitor,"Guangdong Biolight Meditech Co., Ltd.",2019-04-05,0,guangdong,,2019-04-05,,,2805
+K180038,K182077,OLO,2018,2018,Mazor X System (Mazor X Stealth Edition),"Mazor Robotics , Ltd.",2018-11-02,523,mazor,,2018-11-02,2020-01-13,437.0,2959
+K211279,K202793,LLZ,2021,2021,Cercare Medical Neurosuite,Cercare Medical Aps,2021-05-17,0,cercare,,2021-05-17,,,2032
+K203258,K201501,OEB,2021,2021,Veolity,MeVis Medical Solutions AG,2021-02-23,0,mevis,,2021-02-23,,,2115
+K260746,K253499,LNH,2026,2026,Ascent3T Neonatal Magnetic Resonance Imaging System,"Eyas Medical Imaging, Inc.",2026-01-26,0,eyas,,2026-01-26,,,317
+K260104,K261510,QHE,2026,2026,Signature ONE System,Orthosoft Inc. (d/b/a) Zimmer CAS,2026-06-04,0,orthosoft,,2026-06-04,,,188
+K221962,K221856,MXD,2022,2022,"BIOMONITOR IIIm, BIOMONITOR III","Biotronik, Inc.",2022-07-27,0,biotronik,,2022-07-27,,,1596
+K223630,K231328,MXD,2023,2023,LUX-Dx II (M302); LUX-Dx II+ (M312),Boston Scientific Corp,2023-08-19,618,bostonscientific,,2023-08-19,2024-01-29,163.0,1208
+K232712,K232569,KPS,2023,2023,CAREMIBRAIN,"General Equipment For Medical Imaging, S.A.",2023-09-21,0,ge,,2023-09-21,,,1175
+K243672,K242411,JAK,2025,2025,Brainomix 360 e-Lung,Brainomix Limited,2025-02-19,0,brainomix,,2025-02-19,,,658
+K233543,K242478,KPR,2024,2024,"GF85 (models GF85-3P, GF85-SP)","Samsung Electronics Co., Ltd.",2024-09-19,0,samsung,,2024-09-19,,,811
+K250443,K231133,LNH,2024,2025,neo315,Neoscan Solution GmbH,2024-07-22,0,neoscan,,2024-07-22,,,870
+K243884,K252068,OWB,2025,2025,MC2 Portable X-ray System,Oxos Medical,2025-12-22,0,oxos,,2025-12-22,,,352
+K223287,K222787,IYO,2023,2023,"Sunkingdom Ophthalmic Ultrasound Examination Instrument SK-3000A, SK-3000B, SK-3000C, SK-2000AP, SK-2000A, SK-2000P","Chongqing Sunkingdom Medical Instrument Co., Ltd.",2023-01-09,0,chongqing,,2023-01-09,,,1430
+K231157,K221612,OEB,2022,2023,ClearRead CT,"Riverain Technologies, Inc.",2022-12-05,0,riverain,,2022-12-05,,,1465
+K231772,K222928,IYN,2023,2023,"Resona R9/ Resona R9 Exp/ Resona R9 Pro/ Resona R9S/ Nuewa R9/ Nuewa R9 Exp Diagnostic Ultrasound Sysem, Nuewa R9 Pro/ Nuewa R9S/ Resona 7/ Resona 7CV/Resona 7EXP/Resona 7S/ Resona 70B Diagnostic Ultrasound System, Resona 7PRO/Imagyn 7/ Resona Y/Resona R9W/Resona R7W Nuewa R9W/Nuewa R7W Diagnostic Ultrasound System","Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2023-02-07,0,mindray,,2023-02-07,,,1401
+K232760,K232030,LNH,2023,2023,Ingenia Elition R5.7.1 SP4 MR Systems,Philips Medical Systems Nederland B.V.,2023-08-02,0,philips,,2023-08-02,,,1225
+K223439,K232346,LNH,2023,2023,Digital Expert Access with Remote Scanning,GE Healthcare,2023-10-27,0,ge,,2023-10-27,,,1139
+K201232,K201477,LLZ,2020,2020,syngo.via View&GO,Siemens Healthcare GmbH,2020-07-01,0,siemens,,2020-07-01,,,2352
+K220975,K220993,IYN,2022,2022,Ultrasound System SONIMAGE MX1,"Konica Minolta, Inc.",2022-06-23,0,konica,,2022-06-23,,,1630
+K223180,K231503,LLZ,2023,2023,CUPTIMIZE Advanced,"DePuy Orthopaedics, Inc.",2023-08-22,2,jnj,,2023-08-22,2024-07-16,329.0,1205
+K241949,K250024,IYN,2025,2025,TE Air Diagnostic Ultrasound System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-05-30,0,mindray,,2025-05-30,,,558
+K251221,K252593,MXD,2025,2025,LUX-Dx II Insertable Cardiac Monitor (M302); LUX-Dx II+ Insertable Cardiac Monitor (M312),Boston Scientific Corporation,2025-09-12,0,bostonscientific,,2025-09-12,,,453
+K230575,K230955,LLZ,2023,2023,syngo Application Software,"Siemens Medical Solutions USA, Inc.",2023-12-20,0,siemens,,2023-12-20,,,1085
+K220437,K231498,LLZ,2023,2023,TraumaCad Neo,"Brainlab , Ltd.",2023-11-20,0,brainlab,,2023-11-20,,,1115
+K251494,K261494,DQD,2026,2025,Smart Wireless Stethoscope (STEMO310);Smart Wireless Stethoscope (STEMO710);Smart Wireless Stethoscope (STEMO720);Smart Wireless Stethoscope (STEMO730),"Shanghai Hulu Devices Co., Ltd.",2026-07-31,0,hulu,,2026-07-31,,,131
+K253898,K254021,IYO,2026,2026,Accuro XV,"Rivanna Medical, Inc.",2026-04-09,0,rivanna,,2026-04-09,,,244
+K260488,K260227,KPR,2026,2026,EXSYS DEXi (EXSYS DEXi-S40S); EXSYS DEXi (EXSYS DEXi-S40P); EXSYS DEXi (EXSYS DEXi-S40T); EXSYS DEXi (EXSYS DEXi-S50H,DRTECH Corporation,2026-09-08,0,drtech,,2026-09-08,,,92
+K260723,K253211,PZP,2026,2026,AQUABEAM Robotic System,Procept Biorobotics,2026-06-23,0,procept,,2026-06-23,,,169
+K160016,K160023,DQD,2016,2016,Electronic Stethoscope DS301,"Imediplus, Inc.",2016-09-30,0,imediplus,,2016-09-30,,,3722
+K193518,K200979,IYN,2020,2020,DP-50/DP-50T/DP-50Expert/DP-50S/DP-50Pro Digital Ultrasonic Diagnostic Imaging System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2020-05-28,0,mindray,,2020-05-28,,,2386
+K251316,K251943,OLO,2025,2025,Spineology Navigation Instruments,"Spineology, Inc.",2025-12-04,0,spineology,,2025-12-04,,,370
+K193097,K202030,LNH,2020,2020,OASIS MRI System,Hitachi Healthcare Americas,2020-10-21,3,hitachi,,2020-10-21,2023-11-22,1127.0,2240
+K243687,K250078,QME,2025,2025,Informed Vital Core Application (IVC App) (v2.0.0.2.0.0),"Mindset Medical, Inc.",2025-05-30,0,mindset,,2025-05-30,,,558
+K191083,K183154,GXY,2019,2019,SM Electrodes,Hong Qiangxing (Shenzhen) Electronics Limited,2019-03-26,0,hong,,2019-03-26,,,2815
+K261211,K254099,IYN,2026,2026,EVO Q30 Diagnostic Ultrasound System; EVO Q20 Diagnostic Ultrasound System; EVO Q10 Diagnostic Ultrasound System; EVO XQ30 Diagnostic Ultrasound System; EVO XQ20 Diagnostic Ultrasound System; EVO XQ10 Diagnostic Ultrasound System; EVO QH30 Diagnostic Ultrasound System; EVO QH20 Diagnostic Ultrasound System; EVO QH10 Diagnostic Ultrasound System,"Samsung Medison Co., Ltd.",2026-03-27,0,samsung,,2026-03-27,,,257
+K190815,K183241,PIW,2019,2019,BrainScope TBI (Model: Ahead 400),"Brainscope Company, Inc.",2019-02-19,0,brainscope,,2019-02-19,,,2850
+K213689,K221190,IYN,2022,2022,ACUSON Juniper Diagnostic Ultrasound System and ACUSON Juniper Select Diagnostic Ultrasound System,"Siemens Medical Solutions USA, Inc.",2022-08-16,0,siemens,,2022-08-16,,,1576
+K212336,K203535,OWB,2021,2021,Trinias,Shimadzu Corporation Medical Systems,2021-04-28,0,shimadzu,,2021-04-28,,,2051
+K251276,K242573,LNH,2024,2025,NIDO Baby Magnetic Resonance Imaging System,"Jiangsu Lici Medical Device Co., Ltd.",2024-12-23,0,jiangsu,,2024-12-23,,,716
+K221680,K222975,LLZ,2023,2023,Advantis Platform,Advantis Medical Imaging Single Member P.C.,2023-03-01,0,advantis,,2023-03-01,,,1379
+K183646,K203224,QAQ,2021,2019,"Acumen Hypotension Prediction Index, HemoSphere Advanced Monitoring Platform","Edwards Lifesciences, LLC",2021-07-30,2,edwards,,2021-07-30,2022-01-31,185.0,1958
+K203169,K193277,JAK,2020,2020,SOMATOM On.site and On.scene,"Siemens Medical Solutions USA, Inc.",2020-07-22,1,siemens,,2020-07-22,2021-01-25,187.0,2331
+K203103,K203290,LLZ,2021,2021,Bonelogic,"Disior, Ltd.",2021-02-05,0,disior,,2021-02-05,,,2133
+K213603,K223079,LNH,2022,2022,Stage,"Spintech, Inc.",2022-10-28,0,spintech,,2022-10-28,,,1503
+K213713,K212889,JAK,2022,2022,Syngo.CT Dual Energy,"Siemens Medical Solutions USA, Inc.",2022-03-28,0,siemens,,2022-03-28,,,1717
+K222819,K223261,JAK,2023,2023,Open Rib,"Canon Medical Informatics, Inc.",2023-07-13,0,canon,,2023-07-13,,,1245
+K223724,K223279,MUJ,2023,2023,RT Elements (4.0),Brainlab AG,2023-03-14,0,brainlab,,2023-03-14,,,1366
+K221219,K213465,JAK,2022,2022,CardioGraphe,"Arineta , Ltd.",2022-12-02,0,arineta,,2022-12-02,,,1468
+K232479,K232400,MUJ,2023,2023,VariSeed (v10),Varian Medical Systems,2023-09-08,0,siemens,,2023-09-08,,,1188
+K250064,K252863,MUJ,2025,2025,ClearCalc Model RADCA V2.6,"Radformation, Inc.",2025-12-19,0,radformation,,2025-12-19,,,355
+K240704,K233841,IYN,2024,2024,HD80 Series Ultrasound Diagnostic System,"Qingdao Hisense Medical Equipment Co., Ltd.",2024-05-16,0,qingdao,,2024-05-16,,,937
+K191493,K192630,LLZ,2020,2019,uWS-MI,"Shanghai United Imaging Healthcare Co., Ltd.",2020-06-11,0,unitedimaging,,2020-06-11,,,2372
+K160401,K170874,DQD,2017,2016,"Eko Model E5 System (EME5), Eko DUO","Eko Devices, Inc.",2017-05-19,0,eko,,2017-05-19,,,3491
+K200980,K201995,IYO,2020,2020,CUBEScan BioCon-1100,"Mcube Technology Co., Ltd.",2020-08-19,0,mcube,,2020-08-19,,,2303
+K252188,K260733,IYE,2026,2026,MRIA Radiation Therapy Information System (MRIA),"Manteia Technologies Co., Ltd.",2026-08-26,0,manteia,,2026-08-26,,,105
+K243617,K242811,JAK,2025,2025,BodyTom 64,"Neurologica Corporation, A Subsidiary of Samsung",2025-03-14,3,neurologica,,2025-03-14,2025-09-02,172.0,635
+K253648,K240571,LNH,2024,2026,OASIS MRI System,Fujifilm Healthcare Corporation,2024-04-12,0,fujifilm,,2024-04-12,,,971
+K250635,K223809,QQI,2023,2025,PrecisionTAVI (v1.1),Dasi Simulations,2023-05-30,0,dasi,,2023-05-30,,,1289
+K234068,K241318,MUJ,2024,2024,Nova Surface Applicator (ADPT-ONDEM-3DPRT-BRA),"Adaptiiv Medical Technologies, Inc.",2024-08-30,0,adaptiiv,,2024-08-30,,,831
+K203448,K203411,JAK,2021,2021,syngo.CT Skull Unfolding,"Siemens Medical Solutions USA, Inc.",2021-07-22,0,siemens,,2021-07-22,,,1966
+K192763,K183291,JAK,2019,2019,Supria True64 Whole-Body X-Ray CT System,Hitachi Healthcare Americas,2019-02-01,0,hitachi,,2019-02-01,,,2868
+K173444,K193042,LLZ,2020,2018,Optimized Positioning System (OPS) ReView,Corin USA,2020-06-26,0,corin,,2020-06-26,,,2357
+K203182,K211429,LLZ,2021,2021,NAVIPLAN - CT Planning Software for Total Hip Replacement,Naviswiss AG,2021-10-05,0,naviswiss,,2021-10-05,,,1891
+K261229,K251805,JAK,2025,2026,syngo.CT Dual Energy,"Siemens Medical Solutions USA, Inc.",2025-10-15,0,siemens,,2025-10-15,,,420
+K210611,K210415,LNH,2021,2021,"QSM software, QSMetric","Medimagemetric, LLC",2021-07-22,0,medimagemetric,,2021-07-22,,,1966
+K161068,K181179,PIW,2018,2016,BrainScope One,"Brainscope Company, Inc.",2018-05-18,0,brainscope,,2018-05-18,,,3127
+K191278,K200822,LLZ,2020,2019,Braid,Braid.Health,2020-08-13,0,braid,,2020-08-13,,,2309
+K222361,K211645,JAK,2022,2022,Epione,Quantum Surgical Sas,2022-02-24,0,quantum,,2022-02-24,,,1749
+K220446,K211665,IYN,2022,2022,"SONON Ultrasound Imaging System, Model: SONON300C","Healcerion Co., Ltd.",2022-05-16,0,healcerion,,2022-05-16,,,1668
+K260078,K243240,JAK,2025,2026,Vitrea CT VScore,"Canon Medical Informatics, Inc.",2025-04-10,0,canon,,2025-04-10,,,608
+K251218,K251591,DQK,2026,2026,Holter ECG and ABP system (HolterABP),"Edan Instruments, Inc.",2026-02-09,0,edan,,2026-02-09,,,303
+K220851,K222754,IYN,2022,2022,ViewMate Multi Ultrasound System,"Shenzhen Mindray Bio-Meidcal Electronics Co., Ltd.",2022-11-09,0,mindray,,2022-11-09,,,1491
+K190013,K193654,MRZ,2020,2019,BlueStar Rx,"Welldoc, Inc.",2020-04-07,0,welldoc,,2020-04-07,,,2437
+K231779,K222450,OMB,2023,2024,LVIS NeuroMatch,LVIS Corporation,2023-06-09,0,lvis,,2023-06-09,,,1279
+K242830,K241628,POV,2024,2025,YO Home Sperm Test,"Medical Electronic Systems , Ltd.",2024-11-29,0,electronic,,2024-11-29,,,740
+K242822,K252109,MUJ,2025,2025,RayStation (2024A SP3),RaySearch Laboratories AB (PUBL),2025-12-22,1,raysearch,,2025-12-22,2026-09-22,274.0,352
+K223864,K223577,HAW,2023,2023,Localite TMS Navigator TS,Localite GmbH,2023-04-17,0,localite,,2023-04-17,,,1332
+K200036,K191738,DPS,2020,2020,"PageWriter TC20 Cardiograph, PageWriter TC30 Cardiograph, PageWriter TC50 Cardiograph, PageWriter TC70 Cardiograph",Philips Medical Systems,2020-09-29,0,philips,,2020-09-29,,,2262
+K183268,K190578,JAK,2019,2019,"SOMATOM Force, SOMATOM Definition Flash, SOMATOM Drive, SOMATOM Definition Edge, SOMATOM Definition AS Open, SOMATOM Edge Plus, SOMATOM Definition AS/AS+, SOMATOM Confidence","Siemens Medical Solutions USA, Inc.",2019-06-27,120,siemens,,2019-06-27,2019-07-24,27.0,2722
+K240850,K240684,IYN,2024,2024,"Resona I9, Resona I9 Exp, Resona I9S, Resona I9T, Resona I9 Easi, Resona I9 Nasa, Resona IV, Imagyn I9, Imagyn I9S, Imagyn I9 Easi, Nuewa I9, Nuewa I9S, Nuewa I9T, Nuewa I9 Exp, Nuewa I9 Easi, Anesus I9, Anesus I9 Easi, Eagus I9, Resona I9W, Recho I9, Recho I9 Pro, Recho I9 Exp, Recho I9S, Recho I9T Diagnostic Ultrasound System","Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2024-06-17,0,mindray,,2024-06-17,,,905
+K182384,K183555,JFY,2019,2019,GEM Premier ChemSTAT,Instrumentation Laboratory CO,2019-02-16,0,instrumentation,,2019-02-16,,,2853
+K243937,K243479,IYO,2025,2025,EchoGuide (Version 1),"Sonavex, Inc.",2025-04-23,0,sonavex,,2025-04-23,,,595
+K223490,K213891,LLZ,2023,2023,RealNow,"Yiwei Medical Technology Co., Ltd.",2023-02-24,0,yiwei,,2023-02-24,,,1384
+K250882,K243220,MNR,2025,2025,Onera STS 2 (ONERA STS 2),Onera B.V.,2025-07-03,0,onera,,2025-07-03,,,524
+K230850,K203421,OOG,2021,2023,Triathlon AS-1,"Conformis, Inc.",2021-04-19,0,conformis,,2021-04-19,,,2060
+K212456,K210843,LNH,2021,2021,STAGE,"Spintech, Inc.",2021-06-29,0,spintech,,2021-06-29,,,1989
+K231355,K231667,MNR,2024,2024,Withings Sleep Rx,Withings,2024-09-06,0,withings,,2024-09-06,,,824
+K163665,K163696,MNR,2017,2017,SleepImage System,"Mycardio, LLC Dba Sleepimage.",2017-10-13,0,mycardio,,2017-10-13,,,3344
+K221772,K213519,GYD,2022,2023,Rune Labs Tremor Transducer System,"Rune Labs, Inc.",2022-06-10,0,rune,,2022-06-10,,,1643
+K252074,K251830,IYN,2025,2025,Sonosite LX Ultrasound System,"FUJIFILM Sonosite, Inc.",2025-07-10,0,fujifilm,,2025-07-10,,,517
+K240795,K243236,QDA,2025,2025,WHOOP ECG (electrocardiogram) Feature (1.0),"Whoop., Inc.",2025-04-04,0,whoop,,2025-04-04,,,614
+K231281,K223804,JAK,2023,2023,PercuNav Image Fusion and Interventional Navigation System,"Philips Ultrasound, LLC",2023-01-18,0,philips,,2023-01-18,,,1421
+K243702,K242519,IYN,2025,2025,Lumify Diagnostic Ultrasound System,Philips Ultrasound,2025-05-15,0,philips,,2025-05-15,,,573
+K160338,K163507,PBZ,2017,2016,Triton Sponge System,"Gauss Surgical, Inc.,",2017-04-25,138,gauss,,2017-04-25,2022-09-16,1970.0,3515
+K220624,K222320,LLZ,2022,2022,MedDream,Softneta Uab,2022-12-06,0,softneta,,2022-12-06,,,1464
+K183046,K183161,JAK,2019,2019,SnapShot Freeze 2,"Ge Medical Systems, LLC",2019-02-13,0,ge,,2019-02-13,,,2856
+K210034,K202142,OLZ,2020,2021,Sleepware G3,"Respironics, Inc.",2020-10-29,0,respironics,,2020-10-29,,,2232
+K150102,K151361,MNR,2015,2015,Nox RIP Belts & Cables,Nox Medical Ehf,2015-11-06,1,nox,,2015-11-06,2020-07-15,1713.0,4051
+K211118,K212367,LNH,2021,2021,IMRIS iMRI 3T V,"Deerfield Imaging, Inc.",2021-08-23,6,deerfield,,2021-08-23,2023-06-20,666.0,1934
+K251931,K253264,QTZ,2026,2025,myAblation Guide (VC10A),Siemens Healthcare GmbH,2026-06-16,0,siemens,,2026-06-16,,,176
+K241596,K231762,KPS,2024,2024,uEXPLORER,"Shanghai United Imaging Healthcare Co., Ltd.",2024-01-18,0,unitedimaging,,2024-01-18,,,1056
+K212067,K203699,JAK,2021,2021,syngo. CT Extended Functionalities,"Siemens Medical Solutions USA, Inc.",2021-04-30,0,siemens,,2021-04-30,,,2049
+K223516,K230579,DQK,2023,2023,Smart Wedge algorithm,"Edwards Lifesciences, LLC",2023-08-18,0,edwards,,2023-08-18,,,1209
+K243812,K252238,DQK,2025,2025,CoroFlow Cardiovascular System,Coroventis Research AB,2025-10-24,0,coroventis,,2025-10-24,,,411
+K233788,K240906,IYN,2024,2024,TE Air Diagnostic Ultrasound System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2024-07-23,0,mindray,,2024-07-23,,,869
+K220589,K220018,LNH,2022,2022,MR Elastography; MZEK-001A,Canon Medical Systems Corporation,2022-03-03,0,canon,,2022-03-03,,,1742
+K241200,K250822,JAK,2025,2025,SOMATOM go.Now; SOMATOM go.Up; SOMATOM go.All; SOMATOM go.Top; SOMATOM go.Sim; SOMATOM go.Open Pro; SOMATOM Pro.Pulse,"Siemens Medical Solutions USA, Inc.",2025-07-03,8,siemens,,2025-07-03,2026-03-13,253.0,524
+K241585,K240827,KPS,2024,2024,SET-5002,Shimadzu Corporation Medical Systems Division,2024-05-24,0,shimadzu,,2024-05-24,,,929
+K150817,K132663,NBW,2015,2015,I-QARE DS-W BLOOD GLUCOSE MONITORING SYSTEM,"Alliance International Co., Ltd.",2015-04-20,1,alliance,,2015-04-20,2025-01-02,3545.0,4251
+K220882,K213009,IYN,2022,2022,Transcranial Doppler Ultrasound System,"Shenzhen Delica Medical Equipment Co., Ltd.",2022-07-08,0,delica,,2022-07-08,,,1615
+K262548,K253049,IYN,2026,2026,"Resona A10S, Resona A20 Pro, Resona A20T, Resona A20S, Resona A20W, Resona A20, Resona A20 Exp, Resona A20 Premium, Resona A20 Elite, Resona A20 Plus, Resona A Elite, Resona A MV, Eagus A20W, Eagus A20 Diagnostic Ultrasound System","Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2026-02-11,0,mindray,,2026-02-11,,,301
+K213944,K221116,JAK,2022,2022,XACT ACE Robotic System,"Xact Robotics, Ltd.",2022-05-13,0,xact,,2022-05-13,,,1671
+K231965,K230066,IYN,2023,2023,Carnation series Diagnostic Ultrasound System,"Shenzhen Wisonic Medical Technology Co. , Ltd.",2023-09-15,0,wisonic,,2023-09-15,,,1181
+K172507,K172196,DSB,2017,2017,ECOM Cardiac Output Monitoring System,"Ecom Medical, Inc.",2017-09-19,0,ecom,,2017-09-19,,,3368
+K223387,K223917,IYN,2023,2023,"VINNO E20, VINNO E10,VINNO E10P,VINNO E10E, VINNO X1,VINNO X1E,VINNO X1P, VINNO X2,VINNO X2E,VINNO X2P","Vinno Technology (Suzhou) Co.,Ltd",2023-06-17,0,vinno,,2023-06-17,,,1271
+K253381,K261205,OLO,2026,2026,SPINEART Navigation Instrument System,Spineart SA,2026-07-29,0,spineart,,2026-07-29,,,133
+K252978,K254085,DQK,2026,2026,CARTO 3 EP Navigation System V9.0 with PIU Plus,"Biosense Webster, Inc.",2026-01-18,0,jnj,,2026-01-18,,,325
+K193289,K192590,JAK,2020,2020,CURA 778,"Fmi Medical Systems, Inc.",2020-03-05,0,fmi,,2020-03-05,,,2470
+K232799,K242378,MUJ,2024,2024,Eclipse Treatment Planning System (18.1),Varian Medical Systems,2024-12-11,0,siemens,,2024-12-11,,,728
+K203042,K201898,JAK,2020,2020,Clear Guide SCENERGY,Clear Guide Medical,2020-07-31,0,clear,,2020-07-31,,,2322
+K211655,K203765,LLZ,2021,2021,"ZIRKONZAHN.Implant-Planner, ZIRKONZAHN.Implant-Planner Practice, CAD/CAM STL Converter, CAD/CAM Z-Tray",Zirkonzahn Srl,2021-07-20,0,zirkonzahn,,2021-07-20,,,1968
+K223639,K222938,QTZ,2023,2023,Ablation-fit,R.A.W. S.R.L,2023-09-12,0,,,2023-09-12,,,1184
+K230552,K223091,LLZ,2023,2023,CT Perfusion V1.0,Olea Medical,2023-06-09,0,olea,,2023-06-09,,,1279
+K240773,K240796,QTZ,2024,2024,myAblation Guide (VB80A),Siemens Healthcare GmbH,2024-08-06,0,siemens,,2024-08-06,,,855
+K210187,K201573,LLZ,2021,2021,Brain Perfusion (BP) application,Philips Medical Systems Nederland B.V.,2021-08-17,0,philips,,2021-08-17,,,1940
+K211945,K211488,IYN,2021,2021,LOGIQ E10,GE Healthcare,2021-09-10,0,ge,in scope,2021-09-10,,,1916
+K242123,K250040,LLZ,2025,2025,uWS-Angio,"Shanghai United Imaging Healthcare Co., Ltd.",2025-09-12,0,unitedimaging,,2025-09-12,,,453
+K213504,K213927,JAK,2022,2022,Respiratory Gating for Scanners v2.0,"Varian Medical Systems, Inc.",2022-01-14,0,siemens,,2022-01-14,,,1790
+K221393,K212419,LNH,2022,2022,"Magnifico Open, Magnifico MSK","Esaote, S.p.A.",2022-02-04,0,esaote,,2022-02-04,,,1769
+K190387,K190178,MUJ,2019,2019,Monaco RTP System,"Elekta, Inc.",2019-03-29,11,elekta,,2019-03-29,2020-02-19,327.0,2812
+K221106,K220003,LLZ,2022,2022,EzOrtho v1.3,"Ewoosoft Co., Ltd.",2022-02-23,0,ewoosoft,,2022-02-23,,,1750
+K182034,K202948,LLZ,2020,2018,EzOrtho,"Ewoosoft Co., Ltd.",2020-10-22,0,ewoosoft,,2020-10-22,,,2239
+K200743,K200339,IYN,2020,2020,HS40 Diagnostic Ultrasound System,"Samsung Medison Co., Ltd.",2020-04-07,0,samsung,,2020-04-07,,,2437
+K212074,K211791,LLZ,2021,2021,Ez3D-i/E3,"Ewoosoft Co., Ltd.",2021-08-20,0,ewoosoft,,2021-08-20,,,1937
+K261313,K263182,IYN,2026,2026,EVO X30 Diagnostic Ultrasound System; EVO X20 Diagnostic Ultrasound System; EVO X10 Diagnostic Ultrasound System; EVO XP30 Diagnostic Ultrasound System; EVO XP20 Diagnostic Ultrasound System; EVO XP10 Diagnostic Ultrasound System; EVO XC30 Diagnostic Ultrasound System; EVO XC20 Diagnostic Ultrasound System; EVO XC10 Diagnostic Ultrasound System,"Samsung Medison Co., Ltd.",2026-09-25,0,samsung,,2026-09-25,,,75
+K243348,K260781,GKZ,2026,2026,Yumizen H550,HORIBA ABX SAS,2026-09-14,0,horiba,,2026-09-14,,,86
+K223539,K223922,OLZ,2023,2023,SOMNUM (V.1.1.2.),"Honeynaps Co., Ltd.",2023-08-16,0,honeynaps,,2023-08-16,,,1211
+K251386,K230187,LNH,2023,2025,Terran NM-101,"Terran Biosciences, Inc.",2023-09-29,0,terran,,2023-09-29,,,1167
+K253256,K262654,GXY,2026,2026,"Dexus Prosthetic System (MSL2, MSR2)","Zhejiang Qiangnao Technology Co.,Ltd",2026-08-27,0,zhejiang,,2026-08-27,,,104
+K223325,K230600,KPS,2023,2023,VERITON CT 300 Series Digital SPECT/CT System (VERITON CT 316/364); VERITON CT 400 Series Digital SPECT/CT System (VERITON CT 416/464),"Spectrum Dynamics Medical, Ltd.",2023-04-28,0,spectrum,,2023-04-28,,,1321
+K251657,K242935,BZD,2025,2025,Respiration Data Management Software (PAP Link PC),"BMC Medical Co., Ltd.",2025-01-15,0,bmc,,2025-01-15,,,693
+K213971,K212372,QDB,2022,2022,Fitbit Irregular Rhythm Notifications,"Fitbit, Inc.",2022-04-08,0,fitbit,,2022-04-08,,,1706
+K241671,K243298,IYN,2025,2025,"Venus Ultimate-Dual, Venus Ultimate-Hepa, Venus Ultimate-Uro Diagnostic Ultrasound System","Carbon (Shenzhen) Medical Device Co., Ltd.",2025-04-03,0,carbon,,2025-04-03,,,615
+K250370,K243398,JAK,2025,2025,CT Scanner TSX-501R/1 V11.1,Canon Medical Systems Corporation,2025-06-20,0,canon,,2025-06-20,,,537
+K183322,K182093,DPS,2019,2019,ZOLL ECG Analysis Software,Zoll Manufacturing Corporation,2019-01-28,0,zoll,,2019-01-28,,,2872
+K202170,K201616,LNH,2020,2020,SyMRI,Syntheticmr AB,2020-07-28,0,syntheticmr,,2020-07-28,,,2325
+K230220,K230162,JAK,2023,2023,"uCT 760 with uWS-CT-Dual Energy Analysis, uCT 780 with uWS-CT-Dual Energy Analysis","Shanghai United Imaging Healthcare Co., Ltd.",2023-08-01,0,unitedimaging,,2023-08-01,,,1226
+K262257,K260601,OLO,2026,2026,REAL INTELLIGENCE CORI,"Blue Belt Technologies, Inc.",2026-03-26,2,blue,,2026-03-26,2026-11-09,228.0,258
+K233677,K241364,KPS,2024,2024,Hybrid Viewer (00859873006189),Hermes Medical Solutions AB,2024-11-08,0,hermes,,2024-11-08,,,761
+K231068,K252160,OMB,2025,2024,Persyst 15 EEG Review and Analysis Software (Persyst 15 (P15)),"Persyst Development, LLC",2025-10-31,1,persyst,,2025-10-31,2010-12-09,-5440.0,404
+K243667,K222259,LNH,2023,2025,NEONA 1.5T MRI System,Time Medical Limited,2023-02-21,0,time,,2023-02-21,,,1387
+K192962,K200179,LLZ,2020,2020,Collaboration Live,Philips Health Care,2020-02-18,0,philips,,2020-02-18,,,2486
+K241380,K234106,IYN,2024,2024,Venue Fit,GE Medical Systems Ultrasound and Primary Care Diagnostics,2024-06-10,0,ge,family,2024-06-10,,,912
+K260524,K261315,KPS,2026,2026,Symbia Pro.specta Q3 (11364751);Symbia Pro.specta X3 (11364752);Symbia Pro.specta X7 (11364753);Symbia Pro.specta VA40 Family,"Siemens Medical Solutions USA, Inc.",2026-05-21,0,siemens,,2026-05-21,,,202
+K212960,K220857,IYN,2022,2022,"X-CUBE 50, X-CUBE 60","Alpinion Medical Systems Co., Ltd.",2022-10-13,0,alpinion,,2022-10-13,,,1518
+K242188,K233875,JAK,2024,2024,Brainomix 360 e-Lung,Brainomix Limited,2024-05-13,0,brainomix,,2024-05-13,,,940
+K121617,K121144,DQD,2012,2012,ELECTRONIC STETHOSCOPE,Sharp Corporation,2012-09-26,0,sharp,,2012-09-26,,,5187
+K192574,K201722,LNH,2020,2020,Hyperfine Point-Of-Care Magnetic Resonance Imaging (POC MRI) Scanner System,"Hyperfine Research, Inc.",2020-08-11,0,hyperfine,,2020-08-11,,,2311
+K253516,K262735,MXD,2026,2025,LINQ II Insertable Cardiac Monitor (ICM) (LNQ22),"Medtronic, Inc.",2026-08-28,0,medtronic,,2026-08-28,,,103
+K230365,K231685,IYN,2023,2023,TE Air Diagnostic Ultrasound System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2023-10-26,0,mindray,,2023-10-26,,,1140
+K250440,K242992,MUJ,2025,2025,RayCare (2024A SP1),RaySearch Laboratories AB (PUBL),2025-04-17,2,raysearch,,2025-04-17,2026-05-19,397.0,601
+K233650,K234030,JAK,2024,2024,Clear Guide SCENERGY,Clear Guide Medical,2024-01-17,0,clear,,2024-01-17,,,1057
+K243446,K234067,OWB,2025,2025,ImagingRing m (Version 2.0); Loop-X (Version 2.0); Loop-X Mobile Imaging Robot (Version 2.0),Medphoton GmbH,2025-03-28,0,medphoton,,2025-03-28,,,621
+K223343,K223875,LNH,2023,2023,MOBINEURO Alita Intraoperative MRI System,Sino Canada Health Engineering Research Institute (Hefei),2023-03-20,0,sino,,2023-03-20,,,1360
+K191688,K192475,LLZ,2020,2019,NemoFAB,Software Nemotec S.L.,2020-04-23,0,nemotec,,2020-04-23,,,2421
+K212758,K222987,LLZ,2023,2023,Akunah REFLECT,"Akunah Pty, Ltd.",2023-05-10,0,akunah,,2023-05-10,,,1309
+K162855,K163460,MXD,2017,2017,Reveal LINQ Insertable Cardiac Monitor,"Medtronic, Inc.",2017-02-14,0,medtronic,,2017-02-14,,,3585
+K223757,K221870,LLZ,2023,2023,CarnaLife Holo,Medapp S.A.,2023-05-01,0,medapp,,2023-05-01,,,1318
+K173939,K193523,LLZ,2020,2018,ArthrexVIP Web Portal,"Arthrex, Inc.",2020-04-30,0,arthrex,,2020-04-30,,,2414
+K193294,K200899,LLZ,2020,2020,Quantib AI Node,Quantib B.V.,2020-06-15,0,quantib,,2020-06-15,,,2368
+K202990,K212887,LLZ,2021,2021,RTapp,"Segana, Inc.",2021-11-10,0,segana,,2021-11-10,,,1855
+K172983,K173478,JAK,2018,2018,OnSight 3D Extremity System,"Carestream Health, Inc.",2018-01-19,0,carestream,,2018-01-19,,,3246
+K232491,K240844,JAK,2024,2024,Spectral CT 7500 RT,"Philips Medical Systems Technologies , Ltd.",2024-10-18,0,philips,,2024-10-18,,,782
+K241665,K241898,KPS,2024,2024,Symbia SPECT and SPECT/CT Systems,Siemens Healthineers,2024-07-26,0,siemens,,2024-07-26,,,866
+K231560,K230152,LNH,2023,2023,uMR Omega,"Shanghai United Imaging Healthcare Co., Ltd.",2023-05-23,0,unitedimaging,,2023-05-23,,,1296
+K222360,K232392,JAK,2023,2023,CT Lung Ventilation Analysis Software (CT:V),4Dmedical Limited,2023-11-16,0,4dmedical,,2023-11-16,,,1119
+K230252,K230856,LLZ,2023,2023,BrainSpec Core Software,"Brainspec, Inc.",2023-11-14,0,brainspec,,2023-11-14,,,1121
+K220800,K220051,IYN,2022,2022,TE Air Diagnostic Ultrasound System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2022-03-04,0,mindray,,2022-03-04,,,1741
+K182310,K192098,LLZ,2020,2018,EzMobile,"Ewoosoft Co., Ltd.",2020-01-20,0,ewoosoft,,2020-01-20,,,2515
+K130831,K142677,PEX,2015,2013,MALDI Biotyper CA System,"Bruker Daltonics, Inc.",2015-03-27,0,bruker,,2015-03-27,,,4275
+K233657,K232022,JAK,2024,2024,CAS-One IR,Cascination AG,2024-03-13,0,cascination,,2024-03-13,,,1001
+K191179,K180232,GXY,2019,2019,DAEHAN Disposable CUP Electrodes,"Daehan Medical Systems Co., Ltd.",2019-04-03,0,daehan,,2019-04-03,,,2807
+K253726,K251992,OWB,2026,2026,ArmSure Fluoroscopic Positioning System,"Savfe Co. , Ltd.",2026-02-11,0,savfe,,2026-02-11,,,301
+K261861,K254237,LLZ,2026,2026,CCI PACS VIEWER (PACS-US-001),"CliniComp, Intl.",2026-04-23,0,clinicomp,,2026-04-23,,,230
+K241121,K241495,LLZ,2024,2024,Jazz Classic,Jazz Imaging,2024-11-21,0,jazz,,2024-11-21,,,748
+K260382,K260565,EOQ,2026,2026,SmartClip Delivery Catheter (ADR-1715),Elucent Medical,2026-05-14,0,elucent,,2026-05-14,,,209
+K192107,K192226,IYN,2019,2019,Lumify Diagnostic Ultrasound System,Philips Health Care,2019-09-06,1,philips,,2019-09-06,2025-10-16,2232.0,2651
+K253050,K260308,MUJ,2026,2026,TrueFit Bolus,"Adaptiiv Medical Technologies, Inc.",2026-02-19,0,adaptiiv,,2026-02-19,,,293
+K242447,K241288,OLV,2024,2025,Noxturnal Web,Nox Medical Ehf,2024-12-23,0,nox,,2024-12-23,,,716
+K214081,K231825,MUJ,2023,2022,Panther TPS,"Prowess, Inc.",2023-12-15,0,prowess,,2023-12-15,,,1090
+K193220,K200703,LLZ,2020,2020,JiveX,Visus Health IT GmbH,2020-04-14,0,visus,,2020-04-14,,,2430
+K232704,K233734,IYN,2023,2023,Interson USB Ultrasound System,Interson Corporation,2023-12-22,0,interson,,2023-12-22,,,1083
+K182456,K182040,DXH,2019,2019,Coala Heart Monitor,Coala Life AB,2019-02-08,0,coala,,2019-02-08,,,2861
+K253770,K250648,JAK,2025,2026,Philips iCT CT system,Philips Medical Systems Nederland B.V.,2025-06-27,0,philips,,2025-06-27,,,530
+K243743,K260998,OMB,2026,2025,Ceribell Neurology Review Software,"Ceribell, Inc.",2026-06-24,0,ceribell,,2026-06-24,,,168
+K191384,K182665,MUJ,2019,2019,Sensus TPS Workstation,"Sensus Healthcare, Inc.",2019-02-21,0,sensus,,2019-02-21,,,2848
+K260169,K241757,JAK,2025,2026,syngo.CT Dual Energy,"Siemens Medical Solutions USA, Inc.",2025-01-03,0,siemens,,2025-01-03,,,705
+K213693,K220335,LNH,2022,2022,"Vantage Fortian/Orian 1.5T, MRT-1550, V8.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2022-04-05,0,canon,,2022-04-05,,,1709
+K253370,K261081,IYN,2026,2026,"Pocket Ultrasound System (C10MTpro,C10MXpro,C10MSpro,C10MBpro,C10MRpro)","Beijing Konted Medical Technology Co.,Ltd",2026-07-23,0,konted,,2026-07-23,,,139
+K213409,K211557,DQK,2022,2022,EndoPATx,"Itamar Medical , Ltd.",2022-12-29,0,itamar,,2022-12-29,,,1441
+K250886,K250020,IYN,2025,2025,Diagnostic Ultrasound System (Recho R9W); Diagnostic Ultrasound System (Recho R9); Diagnostic Ultrasound System (Recho R9 Pro); Diagnostic Ultrasound System (Recho R9 Exp); Diagnostic Ultrasound System (Recho R9S); Diagnostic Ultrasound System (Recho R9T); Diagnostic Ultrasound System (Crius R9 CV); Diagnostic Ultrasound System (Anesus R9 CV); Diagnostic Ultrasound System (Recho R9 Super); Diagnostic Ultrasound System (Recho R9 Lumi); Diagnostic Ultrasound System (Recho R CV); Diagnost,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-05-19,0,mindray,,2025-05-19,,,569
+K252557,K250214,IYN,2025,2025,"Acclarix AX8 Series Diagnostic Ultrasound System (Model: Acclarix AX7, Acclarix AX8, Acclarix AX75, Acclarix AX78, Acclarix AX8 Exp, Acclarix AX8 Super), Acclarix AX9 Series Diagnostic Ultrasound Szystem (Model: Acclarix AX9 Basic, Acclarix AX9, Acclarix AX9 Exp, Acclarix AX9 Super, Acclarix AX85, Acclarix AX88)","Edan Instruments, Inc.",2025-02-20,0,edan,,2025-02-20,,,657
+K233728,K222968,LNH,2022,2024,"Vantage Fortian/Orian 1.5T, MRT-1550, V8.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2022-10-25,0,canon,,2022-10-25,,,1506
+K250662,K251484,JAK,2025,2025,CT:VQ,4Dmedical Limited,2025-08-28,0,4dmedical,,2025-08-28,,,468
+K192832,K203187,JAK,2020,2020,HiRise,"Curvebeam, LLC",2020-11-18,0,curvebeam,,2020-11-18,,,2212
+K223424,K230421,JAK,2023,2023,"SOMATOM Edge Plus, SOMATOM Confidence, SOMATOM Definition Edge, SOMATOM Definition AS/AS+, SOMATOM Definition AS Open, SOMATOM Drive, SOMATOM Force, SOMATOM Definition Flash","Siemens Medical Solutions USA, Inc.",2023-06-16,68,siemens,,2023-06-16,2023-06-20,4.0,1272
+K233625,K241153,PNN,2024,2024,Progressive Orthodontics App,"Progressive Aligners, Inc.",2024-10-11,0,progressive,,2024-10-11,,,789
+K230553,K230375,MXD,2023,2023,BIOMONITOR IV,"Biotronik, Inc.",2023-05-19,0,biotronik,,2023-05-19,,,1300
+K241292,K252418,KWS,2025,2025,Catalyst F1x Shoulder System,"Catalyst Orthoscience, Inc.",2025-11-06,0,catalyst,,2025-11-06,,,398
+K212383,K212813,OWB,2021,2021,Zenition 70,Philips Medical Systems Nederland B.V.,2021-10-01,1,philips,,2021-10-01,2024-02-26,878.0,1895
+K240631,K241201,IYN,2024,2024,TEX20/TEX20 Pro/TEX20S/TEX20T/TEX20 Exp/TEX20 Elite/TEX10/TEX10 Pro/TEX10S/TEX10T/TEX10 Exp/TEX10 Elite/TE X/TE X Lite/Anesus TEX20 Pro/Eagus TEX20/Eagus TEX20T/Eagus TEX21/Eagus TEX21T/Eros/TE X Plus/Anesus TEX10 Pro/TEX9U/TEX9M/Eagus TEX11/Eagus TEX11T/EagusTEX10/Eagus TEX10T/Eagus TEX/Ares Diagnostic Ultrasound System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2024-09-16,0,mindray,,2024-09-16,,,814
+K243955,K243509,QHE,2025,2025,Archer PSI System,3D-Side,2025-05-12,0,3d,,2025-05-12,,,576
+K152733,DEN130045,PJA,2014,2016,HEARTFLOW FFRCT,Heartflow,2014-11-26,0,heartflow,,2014-11-26,,,4396
+K251481,K250026,IYN,2025,2025,Shear Wave Quantificational Ultrasound Diagnostic System (FH9000/FH7000/FH6000/FH5000/FH3000/FH1000),"Wuxi Hisky Medical Technologies Co., Ltd.",2025-10-01,0,wuxi,,2025-10-01,,,434
+K183271,K182716,JAK,2019,2019,Brain Perfusion (BP) application,Philips Medical Systems Nederland B.V.,2019-05-29,0,philips,,2019-05-29,,,2751
+K252984,K261569,DRG,2026,2026,UbiqVue 2AYe Cardiac System (UX2253),"Lifesignals, Inc.",2026-07-09,0,lifesignals,,2026-07-09,,,153
+K242798,K243966,BZQ,2025,2025,FaceHeart Vitals Software Development Kit (FH vitals SDK-RR),Faceheart Corp.,2025-04-09,0,faceheart,,2025-04-09,,,609
+K252328,K251192,IYN,2025,2025,Diagnostic Ultrasound System (MX7); Diagnostic Ultrasound System (MX7T); Diagnostic Ultrasound System (Vaus7); Diagnostic Ultrasound System (Zeus); Diagnostic Ultrasound System (ME7); Diagnostic Ultrasound System (Anesus ME7); Diagnostic Ultrasound System (Anesus ME7T); Diagnostic Ultrasound System (MX7P); Diagnostic Ultrasound System (MX7W); Diagnostic Ultrasound System (MX8); Diagnostic Ultrasound System (MX8T); Diagnostic Ultrasound System (Vaus8); Diagnostic Ultrasound System (ME8),"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-08-22,0,mindray,,2025-08-22,,,474
+K252099,K261413,OWB,2026,2026,EXTRON 3;EXTRON 6,DRTECH Corporation,2026-08-19,0,drtech,,2026-08-19,,,112
+K241242,K221025,LNH,2022,2024,i_ Field 1.5T Superconducting Magnetic Resonance Imaging System,"Mri Division,Beijing Wandong Medical Technology Co., Ltd.",2022-07-01,0,mri,,2022-07-01,,,1622
+K242748,K250963,MUJ,2025,2025,PlanOne 1,"Cosylab Jsc, Control System Laboratory",2025-11-20,1,cosylab,,2025-11-20,2026-07-15,237.0,384
+K210807,K203677,LLZ,2021,2021,ViewPoint 6,"GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC",2021-01-15,0,ge,,2021-01-15,,,2154
+K232148,K253954,QRY,2026,2024,X-Guide Surgical Navigation System,"X-Nav Technologies, LLC",2026-08-28,0,nav,,2026-08-28,,,103
+K262311,K260589,IYN,2026,2026,ES-Series,E-Scopics,2026-04-29,0,scopics,,2026-04-29,,,224
+K223288,K230661,HAW,2023,2023,Zeta Cranial Navigation System,Zeta Surgical,2023-09-08,0,zeta,,2023-09-08,,,1188
+K251518,K243312,DQK,2025,2025,CER-S,Cardiocalm Srl,2025-02-20,0,cardiocalm,,2025-02-20,,,657
+K253576,K253186,DQK,2026,2026,HemoSphere Nano Monitor (HSNANO1),"Edwards Lifesciences, LLC",2026-02-24,0,edwards,,2026-02-24,,,288
+K252497,K242290,MNR,2025,2025,DormoTech NLab,"Dormotech Medical, Ltd.",2025-01-08,0,dormotech,,2025-01-08,,,700
+K230812,K230834,DPS,2023,2023,"CARDIPIA ECG / Model: CARDIPIA400H, CARDIPIA800H","Trismed Co., Ltd.",2023-11-21,0,trismed,,2023-11-21,,,1114
+K181916,K201337,NDC,2020,2019,InPen System,"Companion Medical, Inc.",2020-06-18,5592,companion,,2020-06-18,2023-03-28,1013.0,2365
+K231989,K231509,IYN,2023,2023,Aco Apache Ultrasound System,"Aco Healthcare Co., Ltd.",2023-10-24,0,aco,,2023-10-24,,,1142
+K193210,K202392,KPS,2020,2020,SIR-Spheres Microspheres Activity Calculator (SMAC),"Sirtex Medical US Holdings, Inc.",2020-10-23,0,sirtex,,2020-10-23,,,2238
+K202767,K211818,LNH,2021,2021,Swoop Point-of-Care Magnetic Resonance Imaging (POC MRI) Scanner System,"Hyperfine, Inc.",2021-07-07,0,hyperfine,,2021-07-07,,,1981
+K261427,K261305,KPS,2026,2026,MICSI-PET,"Microstructure Imaging, Inc.",2026-09-11,0,microstructure,,2026-09-11,,,89
+K251936,K222680,NCG,2023,2025,DeltaScan Monitor,Prolira B.V.,2023-02-02,0,prolira,,2023-02-02,,,1406
+K222579,K222950,MNR,2023,2023,AcuPebble OX100,Acurable Limited,2023-02-03,0,acurable,,2023-02-03,,,1405
+K202527,K211465,DQK,2021,2021,"HemoSphere Advanced Monitor, Viewfinder Remote, HemoSphere Advanced Monitoring Platform",Edwards Lfesciences,2021-07-08,4,edwards,,2021-07-08,2021-07-30,22.0,1980
+K182419,K200973,LLZ,2020,2018,Synapse 3D Cardiac Tools,Fujifilm Corporaton,2020-08-27,0,fujifilm,,2020-08-27,,,2295
+K212265,K211232,IYN,2021,2021,Apache Ultrasound System,"Aco Healthcare Co., Ltd.",2021-06-25,0,aco,,2021-06-25,,,1993
+K253720,K260595,IYN,2026,2026,Sonosite iLOOK Ultrasound System,"FUJIFILM Sonosite, Inc.",2026-03-10,0,fujifilm,,2026-03-10,,,274
+K181288,K171655,GKZ,2018,2018,cobas m 511 integrated hematology analyzer,"Roche Diagnostics Hematology, Inc.",2018-03-02,0,roche,,2018-03-02,,,3204
+K232835,K242874,JAK,2024,2024,Gating Reflector Block,"Varian Medical Systems, Inc.",2024-11-21,0,siemens,,2024-11-21,,,748
+K142918,K141929,NDC,2015,2015,ACCU-CHEK CONNECT DIABETES MANAGEMENT APP,Roche Diagnostics Corporation,2015-03-16,40,roche,,2015-03-16,2016-08-03,506.0,4286
+K211980,K220425,LNH,2022,2022,"MAGNETOM Vida, MAGNETOM Sola","Siemens Medical Solutions USA, Inc.",2022-03-11,4,siemens,,2022-03-11,2022-03-17,6.0,1734
+K210760,K213829,JAK,2022,2022,SCENARIA View,Fujifilm Healthcare Corporation,2022-05-23,0,fujifilm,,2022-05-23,,,1661
+K163694,K170973,DRG,2017,2017,VitalWatch Software User Interface,"Vitalconnect, Inc.",2017-06-02,0,vitalconnect,,2017-06-02,,,3477
+K242323,K261573,QZB,2026,2025,ENDOSCOPE HOLDER (182214),Aktormed GmbH,2026-07-20,0,aktormed,,2026-07-20,,,142
+K200828,K211840,GKZ,2022,2022,Sight OLO,"S.D. Sight Diagnostics , Ltd.",2022-05-09,0,sight,,2022-05-09,,,1675
+K220358,K213523,IYN,2022,2022,"X-CUBE i8, X-CUBE i9","Alpinion Medical Systems Co., Ltd.",2022-01-28,0,alpinion,,2022-01-28,,,1776
+K172122,K143310,OBH,2015,2017,MoisturemeterD,"Delfin Technologies, Ltd.",2015-11-19,0,delfin,,2015-11-19,,,4038
+K200750,K200350,LLZ,2020,2020,MyHip Planner & Verifier,Medacta International S.A.,2020-11-04,0,medacta,,2020-11-04,,,2226
+K173605,K202805,LLZ,2020,2018,Optimized Positioning System (OPS) Insight,Corin USA,2020-11-20,100,corin,,2020-11-20,2022-11-28,738.0,2210
+K242403,K233750,JAK,2024,2024,ECG-less Cardiac,"Ge Medical Systems, LLC",2024-04-02,0,ge,,2024-04-02,,,981
+K260167,K232136,JAK,2024,2026,syngo.CT Applications,"Siemens Medical Solutions USA, Inc.",2024-01-04,3,siemens,,2024-01-04,2026-08-21,960.0,1070
+K252054,K251737,SBF,2025,2025,NextAR(TM) Shoulder Platform,Medacta International S.A.,2025-09-04,0,medacta,,2025-09-04,,,461
+K260419,K252507,PNN,2026,2026,SmileInspector,"Amv Consulting, LLC",2026-01-07,0,amv,,2026-01-07,,,336
+K210085,K200626,JAK,2021,2021,VesselIQ Xpress,GE Medical Systems SCS,2021-02-16,0,ge,,2021-02-16,,,2122
+K250766,K241713,JAK,2024,2025,HiRise (1040-230),"Curvebeam, LLC",2024-07-12,0,curvebeam,,2024-07-12,,,880
+K230823,K230769,DQD,2023,2023,PrevisEA Device,"Entac Medical, Inc.",2023-05-19,0,entac,,2023-05-19,,,1300
+K250290,K252547,LLZ,2025,2025,TheraSphere 360 Y-90 Management Platform,Boston Scientific Corporation,2025-10-28,0,bostonscientific,,2025-10-28,,,407
+K234154,K213709,OUO,2022,2024,SIGNA PET/MR,"Ge Medical Systems, LLC",2022-01-20,0,ge,family,2022-01-20,,,1784
+K261668,K260111,IYN,2026,2026,Palmtop Ultrasound Diagnostic System (MT10P/MT10),"Mytech Intelligence (Shenzhen) Co., Ltd.",2026-05-14,0,mytech,,2026-05-14,,,209
+K261729,K253861,DQK,2026,2026,ACORYS MAPPING SYSTEM,Corify Care S.L,2026-04-13,0,corify,,2026-04-13,,,240
+K173542,K192888,LLZ,2020,2018,EzOrtho,"Ewoosoft Co., Ltd.",2020-03-13,0,ewoosoft,,2020-03-13,,,2462
+K211824,K201969,IYN,2021,2021,SonoEye P6/ SonoEye V6/ SonoEye G6 Digital Color Doppler Palm Ultrasound System,"CHISON Medical Technologies Co., Ltd.",2021-02-25,0,chison,,2021-02-25,,,2113
+K171122,K181112,PNN,2018,2018,Orchestrate 3D,Orchestrate 3D,2018-11-26,0,orchestrate,,2018-11-26,,,2935
+K254001,K243881,KPS,2025,2026,HeartSee Cardiac P.E.T. Processing Software For Myocardial Perfusion and Coronary Flow Reserve (CFR) Version 4,"Bracco Diagnostics, Inc.",2025-03-03,0,bracco,,2025-03-03,,,646
+K221463,K222054,LLZ,2022,2022,Denti.AI Auto-Chart,"Denti.Ai Technology, Inc.",2022-11-22,0,denti,,2022-11-22,,,1478
+K181574,K182281,IYO,2018,2018,Site~Rite 8 Ultrasound System with Cue Needle Tracking System and Pinpoint GT Needle Tech,C. R. Bard,2018-10-24,1228,bard,,2018-10-24,2019-05-16,204.0,2968
+K252148,K254028,IYN,2026,2026,"Digital Color Doppler Ultrasound System (Autra RS, Autra 90, Autra Senior, Autra CV, e-Autra, Autra 75, Autra 85W, Autra 65, Autra 55, Autra 65i, Autra 90 Elite, Autra 85 Elite, Autra 80 Elite, Autra 75 Elite, Autra 85 CV, Autra 80W, Autra 65 Elite, Autra 55 Elite, Autra 55i, Autra 90 CV, Autra 85, Autra 80, Autra 80 CV, Autra 75 Pro, Autra 75W, Autra 70 Elite, Autra 70, Autra T)",Sonoscape Medical Corp.,2026-05-15,0,sonoscape,,2026-05-15,,,208
+K243793,K243226,IYN,2025,2025,Ultrasound Imaging System (LU700 Series); Ultrasound Imaging System (128 Series); Ultrasound Imaging System (LX Series),"Leltek, Inc.",2025-05-08,0,leltek,,2025-05-08,,,580
+K223659,K223322,LLZ,2023,2023,Argus Cognitive ReVISION Software,"Argus Cognitive, Inc.",2023-07-24,0,argus,,2023-07-24,,,1234
+K253452,K253714,IYO,2026,2026,IntraSight Plus,Philips Image Guided Therapy Corporation,2026-02-24,1,philips,,2026-02-24,2026-06-25,121.0,288
+K193073,K200524,JAK,2020,2020,"SOMATOM X.cite, Scan&GO, SOMATOM go.Platform - go.Up, go.Now, go.Top, go.All, go. Sim, go. Open Pro, Scan&GO","Siemens Medical Solutions USA, Inc.",2020-04-01,10,siemens,,2020-04-01,2020-07-23,113.0,2443
+K231572,K231102,KPS,2023,2023,Symbia Pro.specta VA20A Family,"Siemens Medical Solutions USA, Inc.",2023-05-17,0,siemens,,2023-05-17,,,1302
+K242005,K232908,IYN,2024,2024,"Color Doppler Ultrasound Diagnostic System (CMS1700B), Color Doppler Ultrasound Diagnostic System (CMS1700C)","Contec Medical Systems Co.,Ltd",2024-05-02,0,contec,,2024-05-02,,,951
+K203617,K211168,JAK,2021,2021,Philips Incisive CT on Trailer,"Philips Healthcare (Suzhou) Co., Ltd.",2021-11-22,0,philips,,2021-11-22,,,1843
+K203783,K213215,LLZ,2022,2022,VSI HoloMedicine,Apoqlar GmbH,2022-11-25,0,apoqlar,,2022-11-25,,,1475
+K251322,K253457,IYN,2025,2025,ACUSON Juniper Diagnostic Ultrasound System; ACUSON Juniper Select Diagnostic Ultrasound System,"Siemens Medical Solutions USA, Inc.",2025-11-13,0,siemens,,2025-11-13,,,391
+K230264,K230561,LLZ,2023,2023,Syngo Carbon Space VA30A,Siemens Healthcare GmbH,2023-03-21,0,siemens,,2023-03-21,,,1359
+K232808,K233610,IYN,2024,2024,ACUSON P500 Ultrasound System; ACUSON P500 ICE Ultrasound System,"Siemens Medical Solutions USA, Inc.",2024-06-12,0,siemens,,2024-06-12,,,910
+K223504,K222002,OMB,2022,2023,Persyst 15 EEG Review and Analysis Software,Persyst Development Corporation,2022-12-30,0,persyst,,2022-12-30,,,1440
+K231570,K230044,LLZ,2023,2023,Pre-Sure,Lazarus 3D,2023-05-26,0,lazarus,,2023-05-26,,,1293
+K183704,K182396,DXH,2019,2019,"KardiaMobile, KardiaStation","AliveCor, Inc.",2019-04-12,3,alivecor,,2019-04-12,2019-09-06,147.0,2798
+K210822,K202094,DQK,2022,2022,Cardiovascular Suite 4.2.1,Quipu S.R.L,2022-01-11,0,quipu,,2022-01-11,,,1793
+K241440,K212875,JAK,2022,2024,Spectral CT on Rails,Philips Medical Systems Nederland B.V.,2022-05-13,0,philips,,2022-05-13,,,1671
+K191026,K200810,LLZ,2020,2019,IPS CaseDesigner,Nobel Biocare AB,2020-10-08,0,nobel,,2020-10-08,,,2253
+K251602,K250010,OWB,2025,2025,EXTRON 3; EXTRON 5; EXTRON 7,DRTECH Corporation,2025-06-10,0,drtech,,2025-06-10,,,547
+K233080,K211711,JAK,2022,2024,OmniTom Elite,"Neurologica Corporation, A Subsidiary of Samsung Electronics",2022-02-25,0,neurologica,,2022-02-25,,,1748
+K254255,K252463,DPS,2026,2026,"SE-1202 Series Electrocardiograph (Model: SE-1202, SE-1202E)","Edan Instruments, Inc.",2026-07-02,0,edan,,2026-07-02,,,160
+K192065,K192554,MUJ,2019,2019,decimal3D,".Decimal, LLC",2019-12-13,0,decimal,,2019-12-13,,,2553
+K252859,K261119,DQK,2026,2026,NorthStar Mapping System (MAP01 or MAP01-01),"Imricor Medical Systems, Inc.",2026-06-30,0,imricor,,2026-06-30,,,162
+K222070,K223409,OWB,2022,2022,Cios Select (VA21) Image Intensifier,"Siemens Medical Solutions USA, Inc.",2022-12-06,0,siemens,,2022-12-06,,,1464
+K220349,K221796,LLZ,2022,2022,Cyware 4H and Cysart 4H,Abys Medical,2022-12-30,0,abys,,2022-12-30,,,1440
+K242838,K251109,LLZ,2025,2025,SMARTDent,"Ray Co., Ltd.",2025-05-21,0,ray,,2025-05-21,,,567
+K262196,K253565,PNN,2026,2026,SureSmile Software,"Dentsply Sirona, Inc.",2026-03-04,0,dentsply,,2026-03-04,,,280
+K230112,K213759,JAK,2022,2023,"XACT Robotic System, ACE Model","Xact Robotics, Ltd.",2022-09-23,0,xact,,2022-09-23,,,1538
+K252204,K241479,PPW,2025,2025,Etiometry Platform (DAV 5.4 RAE 9.2),"Etiometry, Inc.",2025-02-12,0,etiometry,,2025-02-12,,,665
+K220034,K231353,LLZ,2023,2023,AccuCTP Pro,"ArteryFlow Technology Co., Ltd.",2023-09-14,0,arteryflow,,2023-09-14,,,1182
+K233562,K233320,MXD,2023,2023,LINQ II Insertable Cardiac Monitor (LNQ22),"Medtronic, Inc.",2023-10-31,0,medtronic,,2023-10-31,,,1135
+K212441,K220910,JAK,2022,2022,Medical image processing software,"Hangzhou Deepwise & League of PHD Technology Co., Ltd.",2022-08-11,0,deepwise,,2022-08-11,,,1581
+K223426,K202518,LNH,2021,2023,Promaxo MRI System,"Promaxo, Inc.",2021-03-03,0,promaxo,,2021-03-03,,,2107
+K173780,K201202,LLZ,2020,2018,MI View&GO,"Siemens Medical Solutions USA, Inc.",2020-06-02,0,siemens,,2020-06-02,,,2381
+K251355,K230303,QHA,2023,2025,AccuFFRangio Plus,"ArteryFlow Technology Co., Ltd.",2023-03-02,0,arteryflow,,2023-03-02,,,1378
+K210645,K211511,MUJ,2021,2021,decimal Bolus,".Decimal, LLC",2021-07-01,0,decimal,,2021-07-01,,,1987
+K201034,K202526,JAK,2020,2020,OmniTom Elite,"Neurologica Corporation, A Subsidiary of Samsung Electronics",2020-12-23,37,neurologica,,2020-12-23,2023-01-05,743.0,2177
+K183089,K200550,BZG,2020,2020,Vitalograph Model 2120 In2itive eDiary,"Vitalograph Ireland, Ltd.",2020-07-27,0,vitalograph,,2020-07-27,,,2326
+K202487,K192176,LLZ,2020,2020,IntelePACS,Intelerad Medical Systems Incorporated,2020-04-02,3,intelerad,,2020-04-02,2021-07-16,470.0,2442
+K233582,K233226,LLZ,2024,2024,FlexView Diagnostic (v1.1.20),"Radical Imaging, LLC",2024-01-17,0,radical,,2024-01-17,,,1057
+K181502,K181720,DQK,2018,2018,Epiphany Cardio Server Mobile,"Epiphany Healthcare, LLC",2018-07-30,0,epiphany,,2018-07-30,,,3054
+K183133,K200713,LLZ,2020,2019,EchoNavigator,Philips Medical Systems Nederland B.V.,2020-04-09,0,philips,,2020-04-09,,,2435
+K201369,K202256,LLZ,2020,2020,3Shape Implant Studio,3Shape Medical A/S,2020-09-09,0,3shape,,2020-09-09,,,2282
+K233731,K211180,JAK,2022,2024,Liver Suite,GE Medical Systems SCS,2022-05-02,0,ge,,2022-05-02,,,1682
+K201632,K200603,LLZ,2020,2020,AAA Model,"Philips Ultrasound, Inc.",2020-09-20,0,philips,,2020-09-20,,,2271
+K190593,K190205,DQK,2019,2019,"HemoSphere Advanced Monitor, HemoSphere Tissue Oximetry Module","Edwards Lifesciences, LLC",2019-08-29,0,edwards,,2019-08-29,,,2659
+K231833,K231576,KPS,2023,2023,cNeuro cPET,Combinostics OY,2023-09-14,0,combinostics,,2023-09-14,,,1182
+K192956,K200515,JAK,2020,2020,syngo.CT Cardiac Planning,"Siemens Medical Soultions USA, Inc.",2020-03-25,0,siemens,,2020-03-25,,,2450
+K252595,K233313,DQD,2024,2025,Keikku Electronic stethoscope,Lapsi Health Holding B.V.,2024-04-10,0,lapsi,,2024-04-10,,,973
+K133259,K140326,KPR,2014,2014,XGEO GF50,"Samsung Electronics Co., Ltd.",2014-05-29,0,samsung,,2014-05-29,,,4577
+K253091,K240671,MUJ,2024,2025,XBeam (v2),"Xstrahl, Ltd.",2024-12-04,0,xstrahl,,2024-12-04,,,735
+K231010,K232694,MHX,2024,2024,Central Monitoring System (MFM-CMS),"Edan Instruments, Inc.",2024-02-05,2,edan,,2024-02-05,2026-08-05,912.0,1038
+K182112,K180247,GXY,2018,2018,DAEHAN Adhesive Surface Electrodes,"Daehan Medical Systems Co., Ltd.",2018-11-01,0,daehan,,2018-11-01,,,2960
+K192531,K192462,LLZ,2020,2019,syngo.MR Applications,"Siemens Medical Solutions USA, Inc.",2020-01-31,0,siemens,,2020-01-31,,,2504
+K193287,K201928,LLZ,2020,2020,e-Ortho Shoulder Software,FH Industrie,2020-09-30,0,fh,,2020-09-30,,,2261
+K131044,K123148,DQD,2013,2013,PARACE MD EKOSCOPE IS100,"Parace, LLC",2013-11-19,0,parace,,2013-11-19,,,4768
+K220575,K210164,LNH,2021,2022,"Vantage Elan 1.5T, MRT-2020, V6.0",Canon Medical Systems Corporation,2021-03-10,1,canon,,2021-03-10,2023-03-22,742.0,2100
+K260123,K260398,IYN,2026,2026,LOGIQ e,GE Medical Systems Ultrasound and Primary Care Diagnostics,2026-05-26,0,ge,family,2026-05-26,,,197
+K191713,K191310,JAA,2019,2019,Insight Essentials DRF Digital Imaging System,"Imaging Engineering, LLC",2019-06-10,0,engineering,,2019-06-10,,,2739
+K250788,K250790,KPR,2025,2025,INNOVISION-DXII,"Dk Medical Systems Co., Ltd.",2025-08-01,0,dk,,2025-08-01,,,495
+K193282,K192496,LNH,2020,2020,"Magnetom Sola, Magnetom Altea and Magnetom Sola Fit","Siemens Medical Solutions USA, Inc.",2020-02-28,1,siemens,,2020-02-28,2020-10-22,237.0,2476
+K242583,K243603,DSH,2025,2025,AeviceMD,"Aevice Health Pte. , Ltd.",2025-05-05,0,aevice,,2025-05-05,,,583
+K142512,K152258,PLB,2016,2015,T3 Software,"Etiometry, Inc.",2016-03-31,0,etiometry,,2016-03-31,,,3905
+K231207,K223812,DQK,2023,2023,Sensis Vibe (VD15),"Siemens Medical Solutions USA, Inc.",2023-09-15,5,siemens,,2023-09-15,2025-05-20,613.0,1181
+K253564,K243605,KPS,2025,2026,Aurora,"Ge Medical Systems Israel, Functional Imaging",2025-01-17,0,ge,,2025-01-17,,,691
+K181685,K173471,IYN,2018,2018,DC-80/DC-80 PRO/DC-80 EXP/DC-80S/DC-85 Diagnostic,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2018-01-08,0,mindray,,2018-01-08,,,3257
+K120771,K112755,GKZ,2012,2013,ABACUS 5,"Diatron U.S., Inc.",2012-03-27,13,diatron,,2012-03-27,2017-05-08,1868.0,5370
+K240398,K253078,MUJ,2026,2025,ART.1-US,"Seetreat Pty, Ltd.",2026-05-14,0,seetreat,,2026-05-14,,,209
+K173588,K202519,LLZ,2020,2018,OrthoNext Platform System,Orthofix Srl,2020-10-27,0,orthofix,,2020-10-27,,,2234
+K223738,K230533,GXY,2023,2023,Motive Electrode,"Cymedica Orthopedics, Inc.",2023-03-22,1,cymedica,,2023-03-22,2024-03-12,356.0,1358
+K213668,K203372,LNH,2021,2022,SyMRI,Syntheticmr AB,2021-11-03,0,syntheticmr,,2021-11-03,,,1862
+K183012,K203058,LLZ,2020,2018,CloudVue,"International Medical Solutions, Inc.",2020-10-29,0,,,2020-10-29,,,2232
+K233545,K223407,IYN,2023,2023,Versana Essential,GE Medical Systems Ultrasound and Primary Care Diagnostics,2023-02-15,0,ge,in scope,2023-02-15,,,1393
+K171328,K200132,LLZ,2020,2018,Ashvins,Medicalcommunications GmbH,2020-02-18,0,medicalcommunications,,2020-02-18,,,2486
+K261852,K261060,OLO,2026,2026,Navigated LLIF Impactable Tracker,"Tyber Medical, LLC",2026-05-29,0,tyber,,2026-05-29,,,194
+K241197,K233943,DQK,2024,2024,Affera Mapping System (AFR-00003); Location Reference Patch Kit (AFR-00007); System Cart (AFR-00013),"Medtronic, Inc.",2024-03-08,26,medtronic,,2024-03-08,2025-05-28,446.0,1006
+K213999,K203720,JAK,2021,2022,MICROMATE,Isys Medizintechnik GmbH,2021-06-22,0,isys,,2021-06-22,,,1996
+K220766,K220196,DQD,2022,2022,Steth IO Spot,Stratoscientific,2022-03-24,0,stratoscientific,,2022-03-24,,,1721
+K231631,K211373,JAK,2021,2023,"SOMATOM go.Platform Scanners - SOMATOM go.Now, go.Up, go.All, go.Top, SOMATOM X. Platform Scanners - SOMATOM X.cite and SOMATOM X.ceed, Scan&GO Software","Siemens Medical Solutions USA, Inc.",2021-08-27,25,siemens,,2021-08-27,2021-10-25,59.0,1930
+K240406,K240053,IYN,2024,2024,Venue Go,GE Medical Systems Ultrasound and Primary Care Diagnostics,2024-06-10,0,ge,family,2024-06-10,,,912
+K232494,K203451,LNH,2021,2023,TCL3 Motion Tracking System,Tracinnovations Aps,2021-04-28,0,tracinnovations,,2021-04-28,,,2051
+K243349,K250356,DSI,2025,2026,MoMe ARC® Wireless Ambulatory ECG Monitoring and Detection System (32000),"Infobionic, Inc.",2025-07-29,0,infobionic,,2025-07-29,,,498
+K180799,K173021,IYN,2018,2018,Aixplorer & Aixplorer Ultimate Ultrasound Diagnostic Systems,Supersonic Imagine,2018-01-09,0,supersonic,,2018-01-09,,,3256
+K182901,K191777,JAK,2019,2019,"Revolution CT, Revolution CT ES, Revolution Apex, Revolution CT with Apex edition","Ge Medical Systems, LLC",2019-07-26,7,ge,family,2019-07-26,2021-01-10,534.0,2693
+K212005,K212565,LLZ,2022,2022,CoverScan v1,"Perspectum, Ltd.",2022-05-19,0,perspectum,,2022-05-19,,,1665
+K252002,K260750,MUJ,2026,2026,Virtual Cone (1.0),"Varian Medical Systems, Inc.",2026-07-08,0,siemens,,2026-07-08,,,154
+K182336,K172143,KPS,2018,2018,uMI 780 PET/CT System,"Shanghai United Imaging Healthcare Co., Ltd.",2018-04-13,0,unitedimaging,,2018-04-13,,,3162
+K251839,K241266,KPS,2025,2025,Imaging system of positron emission and X-ray computed tomography (DigitMI 930),"Raysolution Healthcare Co., Ltd.",2025-01-27,0,raysolution,,2025-01-27,,,681
+K183231,K191050,LNH,2019,2019,MAGNETOM Aera and MAGNETOM Skyra with Software syngo MR E11E with Ischemic Heart Disease (IHD) Workflow,"Siemens Medical Solutions USA, Inc.",2019-07-12,1,siemens,,2019-07-12,2020-12-18,525.0,2707
+K230208,K211037,LNH,2021,2023,"Vantage Galan 3T, MRT-3020, V6.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2021-05-17,0,canon,,2021-05-17,,,2032
+K242168,K241979,IYN,2024,2024,"Pocket Ultrasound System (C10, C10TX, C10RL, C10RLpro)","Beijing Konted Medical Technology Co.,Ltd",2024-08-22,0,konted,,2024-08-22,,,839
+K191262,K202335,LLZ,2020,2019,Ambra ProViewer,Dicom Grid Inc Dba Ambra Health,2020-09-04,0,dicom,,2020-09-04,,,2287
+K251169,K251853,IYN,2025,2025,"Consona N5, Consona N5 Pro, Consona N5 Super, Consona N5 Exp, Consona ER, Consona N5S, Consona EI, Consona EF, Consona N5 Elite, Consona N5 Ultra, Consona N3, Consona N3 Exp Diagnostic Ultrasound System","Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2025-11-07,0,mindray,,2025-11-07,,,397
+K232237,K202062,PHZ,2021,2023,wheezo WheezeRate Detector,Respiri Limited,2021-03-11,0,respiri,,2021-03-11,,,2099
+K173872,K180157,DXH,2018,2018,QT ECG,"QT Medical, Inc.",2018-05-04,0,qt,,2018-05-04,,,3141
+K201444,K193459,MUJ,2020,2020,Panther Stereotactic,"Prowess, Inc.",2020-04-27,0,prowess,,2020-04-27,,,2417
+K222728,K223233,MUJ,2023,2023,Monaco RTP System,Elekta Solutions AB,2023-02-23,5,elekta,,2023-02-23,2025-04-10,777.0,1385
+K201985,K201015,DQK,2020,2020,AcQMap High Resolution Imaging and Mapping System,"Acutus Medical, Inc.",2020-12-01,0,acutus,,2020-12-01,,,2199
+K250003,K241868,PZM,2025,2025,xR IVD,"Tempus AI, Inc.",2025-09-19,0,tempus,,2025-09-19,,,446
+K250186,K253377,MAX,2025,2025,Expandable Titanium PLIF/TLIF System,"Spectrum Spine, Inc.",2025-10-24,0,spectrum,,2025-10-24,,,411
+K183460,K193369,LLZ,2020,2019,Xelis Dental 2.0,"Infinitt Healthcare Co., Ltd.",2020-04-14,0,infinitt,,2020-04-14,,,2430
+K230084,K232988,IYN,2023,2023,Aplio flex and Aplio go Software V2.0 Diagnostic Ultrasound System,Canon Medical Systems Corporation,2023-11-21,0,canon,,2023-11-21,,,1114
+K230346,K232617,IYN,2023,2023,"ACUSON Maple Diagnostic Ultrasound System, ACUSON Maple Select Diagnostic Ultrasound System","Siemens Medical Solutions USA, Inc.",2023-09-26,0,siemens,,2023-09-26,,,1170
+K191585,K193261,LLZ,2020,2019,FlightPlan for Embolization,GE Medical Systems SCS,2020-01-24,0,ge,,2020-01-24,,,2511
+K243292,K242161,LLZ,2025,2025,Radlink GPS Pro Imaging,"Radlink, Inc.",2025-03-18,0,radlink,,2025-03-18,,,631
+K223212,K231731,KPS,2023,2023,Optional Screen Displays for HeartSee Cardiac P.E.T. Processing Software - HeartSee version 4,Mcgovern Medical School,2023-08-21,0,mcgovern,,2023-08-21,,,1206
+K243794,K242670,IYN,2025,2025,Lumify Diagnostic Ultrasound System,Philips Ultrasound,2025-05-08,0,philips,,2025-05-08,,,580
+K210999,K211114,LLZ,2021,2021,Will3D,Hdx Will Corp.,2021-12-15,0,hdx,,2021-12-15,,,1820
+K212662,K213972,DQK,2022,2022,"Mac-Lab Recording Systems AltiX, CardioLab Recording Systems AltiX, ComboLab Recording Systems AltiX, MLCL Client Software AltiX","Ge Healthcare Information Technologies, Inc.",2022-02-17,0,ge,,2022-02-17,,,1756
+K253716,K260846,IYN,2026,2026,Diagnostic Ultrasound System (MU9);Diagnostic Ultrasound System (MU9S);Diagnostic Ultrasound System (MU9T);Diagnostic Ultrasound System (MU9 Exp);Diagnostic Ultrasound System (MU9 Pro);Diagnostic Ultrasound System (MU9 Super);Diagnostic Ultrasound System (MU9P);Diagnostic Ultrasound System (MU9A);Diagnostic Ultrasound System (MU7);Diagnostic Ultrasound System (MU7S);Diagnostic Ultrasound System (MU7T);Diagnostic Ultrasound System (MU7 Exp);Diagnostic Ultrasound System (MU7 Pro);Diagnos,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2026-05-11,0,mindray,,2026-05-11,,,212
+K231642,K222683,LLZ,2023,2023,Fibroid Mapping Reviewer Application (FMRA),Nesa Medtech Private Limited,2023-07-17,0,nesa,,2023-07-17,,,1241
+K240516,K243132,IYN,2024,2024,Digital Color Doppler Ultrasound Imaging System (Readius L15); Digital Color Doppler Ultrasound Imaging System (Readius P8); Digital Color Doppler Ultrasound Imaging System (Readius V6); Digital Color Doppler Ultrasound Imaging System (Readius C6),"Shantou Institute of Ultrasonic Instruments Co., Ltd.",2024-12-10,0,shantou,,2024-12-10,,,729
+K203443,K210340,LNH,2021,2021,"Vantage Orian 1.5T, MRT-1550, V6.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2021-04-01,0,canon,,2021-04-01,,,2078
+K200833,K193177,MLO,2020,2020,CER-S,Cardiocalm,2020-08-26,0,cardiocalm,,2020-08-26,,,2296
+K210458,K201552,NQQ,2020,2021,ApolloVue S100 Image System,"Apollo Medical Optics, Ltd.",2020-09-02,0,apollo,,2020-09-02,,,2289
+K240926,K240839,LLZ,2024,2024,OpenRad Cloud,"Openrad Services Uk, Ltd.",2024-04-24,0,openrad,,2024-04-24,,,959
+K202414,K212321,LLZ,2021,2021,JiveX (Model Number / Release: 5.3),Visus Health IT GmbH,2021-09-23,1,visus,,2021-09-23,2025-02-19,1245.0,1903
+K240200,K231024,PZP,2023,2024,AquaBeam Robotic System,"Procept Biorobotics, Corporation",2023-08-30,0,procept,,2023-08-30,,,1197
+K192571,K192923,LLZ,2020,2019,Vitrea Software Package,Canon Medical Systems Corporation,2020-02-14,0,canon,,2020-02-14,,,2490
+K212230,K203743,LLZ,2021,2021,EXA,"Konica Minolta Healthcare Americas, Inc.",2021-12-10,0,konica,,2021-12-10,,,1825
+K202280,K201465,LLZ,2020,2020,SuRgical Planner (SRP) BrainStorm,"Surgical Theater, Inc.",2020-07-17,0,surgical,,2020-07-17,,,2336
+K250543,K253487,IYN,2025,2025,ACUSON Maple Diagnostic Ultrasound System; ACUSON Maple Select Diagnostic Ultrasound System,"Siemens Medical Solutions USA, Inc.",2025-11-17,0,siemens,,2025-11-17,,,387
+K213938,K212494,JAK,2021,2022,Lung Image Analysis,Pulmonx Corporation,2021-09-02,0,pulmonx,,2021-09-02,,,1924
+K214019,K203020,JAK,2021,2022,Spectral CT,Philips Medical Systems Nederland B.V.,2021-02-26,4,philips,,2021-02-26,2021-11-10,257.0,2112
+K192973,K192372,LLZ,2020,2020,ASCEND Image Viewer,Ascend Hit,2020-02-14,0,ascend,,2020-02-14,,,2490
+K251985,K252498,IYN,2025,2025,Digital Color Doppler Ultrasound System (X11 Exp/X11 Elite/X11 Pro/X11 Plus/X11 Super/X11 Senior/X11/E11/E11 Pro/E11 Plus/E11 Elite/X11T/X11U/X11R/X11i/X11s/E11T/E11i/E11s/XR1/XR2/ XR3/ER1/ER2/ER3/X10 Exp/X10 Elite/X10 Pro/X10 Plus/X10 Super/X10 Senior/X10/X10T/X10U/ X10R/X10i/X10s/E10/E10 Pro/E10 Plus/E10T/E10i/E10s/SU11A EXP/SU11A PRO/SU11A AD/ SU11A CU/SU11B EXP/SU11B PRO/SU11B AD/SU11B CU/SU11C EXP/SU11C PRO/SU11C AD/ SU11C CU),Sonoscape Medical Corp.,2025-12-05,0,sonoscape,,2025-12-05,,,369
+K181988,K183710,DQD,2019,2019,Vivio System,"Avicena, LLC",2019-10-04,0,avicena,,2019-10-04,,,2623
+K180867,K201365,LLZ,2020,2018,True 3D Viewer,"Echopixel, Inc.",2020-07-17,0,echopixel,,2020-07-17,,,2336
+K173821,K180393,JAK,2018,2018,AIRO Computed Tomography (CT) X-ray System,"Mobius Imaging, LLC",2018-03-15,5,mobius,,2018-03-15,2019-01-28,319.0,3191
+K190764,K192890,LLZ,2020,2019,SentEP,"Sentiar, Inc.",2020-09-18,0,sentiar,,2020-09-18,,,2273
+K252237,K260313,IYO,2026,2026,MD-6000S Bladder Scanner,"MEDA Co., Ltd.",2026-09-24,0,meda,,2026-09-24,,,76
+K252500,K253752,OWB,2026,2026,ARTIS genio floor; ARTIS icono.explore floor,"Siemens Medical Solutions USA, Inc.",2026-04-23,0,siemens,,2026-04-23,,,230
+K190334,K192322,MUD,2019,2019,T-Stat 2.0 Microvascular Tissue Oximeter,Spectros Corporation,2019-09-23,0,spectros,,2019-09-23,,,2634
+K240294,K233217,LLZ,2024,2024,Mimics Cardiac Planner,Materialise NV,2024-02-12,0,materialise,,2024-02-12,,,1031
+K253141,K252302,DQK,2025,2025,CARTO 3 EP Navigation System V8.1,"Biosense Webster, Inc.",2025-08-22,22,jnj,,2025-08-22,2026-04-09,230.0,474
+K251153,K251561,KPS,2025,2025,Biograph Trinion,"Siemens Medical Solutions USA, Inc.",2025-07-31,0,siemens,,2025-07-31,,,496
+K221733,K203553,LNH,2021,2022,"Vantage Galan 3T, MRT-3020, V7.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2021-02-02,0,canon,,2021-02-02,,,2136
+K253899,K254265,LLZ,2026,2026,Helion Viewer Suite,Videomed Srl ( a Baxter Healthcare Corp company),2026-05-27,0,baxter,,2026-05-27,,,196
+K240013,K222463,QUO,2022,2024,EchoGo Heart Failure,Ultromics Limited,2022-11-23,0,ultromics,,2022-11-23,,,1477
+K202718,K202847,LLZ,2021,2021,AccuBrain,Brainnow Medical Technology Limited,2021-01-15,0,brainnow,,2021-01-15,,,2154
+K250086,K251780,OLO,2025,2025,iGPS Navigation Instruments,"SI-BONE, Inc.",2025-09-15,0,si,,2025-09-15,,,450
+K260563,K252565,OLX,2026,2026,PreOp v3,Clouds of Care,2026-02-13,0,clouds,,2026-02-13,,,299
+K232140,K242373,OLO,2024,2024,Mako Shoulder Application (1.0),Mako Surgical Corp.,2024-11-07,1,mako,,2024-11-07,2026-05-05,544.0,762
+K220416,K220727,LLZ,2022,2022,inHEART MODELS,"Inheart, Sas",2022-05-10,0,inheart,,2022-05-10,,,1674
+K141922,K151952,NFJ,2015,2015,Synergy ODM,"Topcon Medical Systems, Inc.",2015-10-01,1,topcon,,2015-10-01,2022-11-28,2615.0,4087
+K230292,K221774,QDA,2023,2023,Garmin ECG App,"Garmin International, Inc.",2023-01-12,0,garmin,,2023-01-12,,,1427
+K220141,K241876,MUJ,2024,2022,Vitesse (5.0),Varian Medical Systems,2024-10-23,0,siemens,,2024-10-23,,,777
+K203578,K192922,NQQ,2020,2021,Gentuity HF-OCT Imaging System with Vis-Rx Micro-Imaging Catheter,"Gentuity, LLC",2020-02-20,18,gentuity,,2020-02-20,2026-05-22,2283.0,2484
+K141069,K130901,JAK,2014,2014,SOMATOM DEFINITION AS OPEN,"Siemens Medical Systems, Inc.",2014-01-02,0,siemens,,2014-01-02,,,4724
+K180599,K182857,IYN,2018,2018,"EPIQ Diagnostic Ultrasound System, EPIQ 5 Diagnostic Ultrasound System, EPIQ 7 Diagnostic Ultrasound System, Affiniti 30 Diagnostic Ultrasound System, Affiniti 50 Diagnostic Ultrasound System, Affiniti 70 Diagnostic Ultrasound System","Philips Ultrasound, Inc.",2018-11-09,5,philips,family,2018-11-09,2023-05-26,1659.0,2952
+K241546,K243703,LLZ,2025,2025,TechLive,"DeepHealth, Inc.",2025-06-05,0,deephealth,,2025-06-05,,,552
+K212100,K211886,IYN,2021,2021,Clivia series Diagnostic Ultrasound System,"Shenzhen Wisonic Medical Technology Co. , Ltd.",2021-12-02,0,wisonic,,2021-12-02,,,1833
+K192945,K183325,HAW,2019,2019,Modus Nav,"Synaptive Medical, Inc.",2019-07-14,0,synaptive,,2019-07-14,,,2705
+K181939,K201296,LLZ,2020,2018,i-Rapha Solution,"Irm, Inc.",2020-07-09,0,irm,,2020-07-09,,,2344
+K203280,K211633,LNH,2021,2021,"Vantage Orian 1.5T, MRT-1550, V7.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2021-07-22,0,canon,,2021-07-22,,,1966
+K232145,K222596,IYN,2023,2023,S90 Exp Series Digital Color Doppler Ultrasound System,Sonoscape Medical Corp.,2023-02-10,0,sonoscape,,2023-02-10,,,1398
+K193631,K203007,DQD,2020,2020,eKuore Pro Series,Chip Ideas Electronics S.L.,2020-10-30,0,chip,,2020-10-30,,,2231
+K220192,K203653,LNH,2021,2022,MRI PPG Patient Cable,"Ivy Biomedical Systems, Inc.",2021-03-02,0,ivy,,2021-03-02,,,2108
+K232526,K232910,JAA,2023,2023,CombiDiagnost R90,Philips Medical Systems Dmc GmbH,2023-10-19,0,philips,,2023-10-19,,,1147
+K211964,K211247,KPS,2021,2021,PET VCAR,GE Medical Systems SCS,2021-07-27,0,ge,,2021-07-27,,,1961
+K231748,K223422,KPS,2023,2023,Emory Cardiac Toolbox 4.3,Syntermed,2023-03-30,0,syntermed,,2023-03-30,,,1350
+K223247,K192650,LNH,2021,2022,i_Space 1.5T Superconducting Magnetic Resonance Imaging System,"Mri Division,Beijing Wandong Medical Technology Co., Ltd.",2021-01-29,0,mri,,2021-01-29,,,2140
+K250177,K250228,IYN,2025,2025,"eHertz Functional Series Diagnostic Ultrasound System (eHertz C, eHertz E,  eHertz R, eHertz S)","Esonic Technology (Wuhan) Co., Ltd.",2025-04-23,0,esonic,,2025-04-23,,,595
+K190017,K193116,LNH,2019,2019,MRopen EVO,Asg Superconductors S.P.A.,2019-12-20,0,asg,,2019-12-20,,,2546
+K220848,K213487,IYN,2022,2022,ACUSON P500 Ultrasound System,"Siemens Medical Solutions USA, Inc.",2022-02-11,0,siemens,,2022-02-11,,,1762
+K182790,K183369,DPS,2018,2018,COR12 ECG,Corscience GmbH & Co.,2018-12-28,0,corscience,,2018-12-28,,,2903
+K243538,K243186,KPS,2024,2024,Symbia Pro.specta Q3 (11364751); Symbia Pro.specta X3 (11364752); Symbia Pro.specta X7 (11364753); Symbia Pro.specta VA30A Family,"Siemens Medical Solutions USA, Inc.",2024-10-30,0,siemens,,2024-10-30,,,770
+K252284,K233609,DQD,2024,2025,CORE 500 Digital Stethoscope,"Eko Health, Inc.",2024-03-28,2,eko,,2024-03-28,2026-08-31,886.0,986
+K222593,K230540,LLZ,2023,2023,Patient Specific Planning Solution 3D Bone Models,Biomet Manufacturing Corp,2023-07-25,0,biomet,,2023-07-25,,,1233
+K172385,K171900,IYN,2017,2017,Acclarix AX4 Diagnostic Ultrasound System,"Edan Instruments, Inc.",2017-08-18,0,edan,,2017-08-18,,,3400
+K200708,K200138,IYN,2020,2020,Versana Premier,Ge Medical Systems Ultrasound And,2020-07-01,0,ge,family,2020-07-01,,,2352
+K182130,K202297,LLZ,2020,2018,Aline Ablation Intelligence,"Mirada Medical, Ltd.",2020-09-11,0,mirada,,2020-09-11,,,2280
+K250087,K242808,IYN,2025,2025,"Aplio i900/i800/i700 Diagnostic Ultrasound System, Software V8.5",Canon Medical Systems Corporation,2025-05-13,0,canon,,2025-05-13,,,575
+K220043,K220490,IYN,2022,2022,ImaCor Zura Handheld ZHH-010,"Imacor, Inc.",2022-04-08,0,imacor,,2022-04-08,,,1706
+K250660,K251893,OWB,2025,2025,SKAN C PULSAR,Skanray Technologies Limited,2025-12-16,0,skanray,,2025-12-16,,,358
+K253030,K251641,CCK,2026,2026,GF-310R Multigas Unit (GF-310R),Nihon Kohden Corporation,2026-08-12,0,nihon,,2026-08-12,,,119
+K232023,K230463,LDK,2023,2023,NSite Scoliosis Assessment App,"Nsite, Inc.",2023-11-15,0,nsite,,2023-11-15,,,1120
+K230179,K223920,IYN,2023,2023,"VINNO G50, VINNO G55, VINNO M50, VINNO E30, VINNO X5, VINNO X6, VINNO X7, VINNO M55, VINNO E35, VINNO X65, VINNO X55, VINNO X35, VINNO G55E, VINNO G55P, VINNO M55E, VINNO M55P, VINNO E35E, VINNO E35P","Vinno Technology (Suzhou) Co.,Ltd",2023-06-17,0,vinno,,2023-06-17,,,1271
+K252018,K241554,IYN,2024,2026,"Portable Digital Color Doppler Ultrasound System (SCN201D, SCN201L)",Telefield Medical Imaging (Shenzhen) Limited,2024-10-24,0,telefield,,2024-10-24,,,776
+K260667,K242231,IYN,2024,2026,"Resona A10S, Resona A20 Pro, Resona A20T, Resona A20S, Resona A20W, Resona A20, Resona A20 Exp, Resona A20 Premium, Resona A20 Elite, Resona A20 Plus, Resona A Elite, Resona A MV, Eagus A20W, Eagus A20 Diagnostic Ultrasound System","Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2024-11-08,0,mindray,,2024-11-08,,,761
+K253584,K252735,OWB,2026,2026,C-beam,"Pulmera, Inc.",2026-05-22,0,pulmera,,2026-05-22,,,201
+K243268,K242424,MNR,2024,2025,Bluebird Single-Use Respiratory Effort Belt,"Cadwell Industries, Inc.",2024-12-18,0,cadwell,,2024-12-18,,,721
+K230854,K213263,LLZ,2023,2023,OnyxCeph,Image Instruments GmbH,2023-01-04,0,image,,2023-01-04,,,1435
+K200569,K200608,MUJ,2020,2020,Eclipse Treatment Planning System v16.0,"Varian Medical Systems, Inc.",2020-04-03,0,siemens,,2020-04-03,,,2441
+K221923,K211983,LNH,2021,2022,AMRA Profiler,Amra Medical AB,2021-11-24,0,amra,,2021-11-24,,,1841
+K240285,K233501,MNR,2024,2024,LARGAN Health AI-Tech Sleep Apnea and Sleep Quality Examination System (ST-SLP03A),"Largan Medical Co., Ltd.",2024-07-26,0,largan,,2024-07-26,,,866
+K253694,K250561,PYT,2025,2026,Natural Cycles,Natural Cycles Nordic AB,2025-03-21,0,natural,,2025-03-21,,,628
+K252842,K263010,GWF,2026,2026,"ISIS Headboxes, ISIS Neurostimulator, ISIS Xpert Plus, ISIS Xpert, ISIS Xpress",inomed Medizintechnik GmbH,2026-09-24,0,inomed,,2026-09-24,,,76
+K080762,K101813,LNH,2010,2008,IMRX SYSTEM V1 AND IMRISNV/IMRISCARDIO,"Imris, Inc.",2010-10-05,0,imris,,2010-10-05,,,5909
+K252558,K240206,IYN,2024,2026,Venue Sprint,GE Medical Systems Ultrasound and Primary Care Diagnostics,2024-06-10,0,ge,family,2024-06-10,,,912
+K182616,K182261,NQQ,2018,2018,"NvisionVLE Imaging System, NvisionVLE Optical Probe","Ninepoint Medical, Inc.",2018-10-16,0,ninepoint,,2018-10-16,,,2976
+K243620,K242223,IYN,2024,2025,SuperSonic HepaVu,Supersonic Imagine,2024-09-20,0,supersonic,,2024-09-20,,,810
+K210484,K210608,MXD,2021,2021,LUX-Dx Insertable Cardiac Monitor,Boston Scientific Corporation,2021-05-25,1,bostonscientific,,2021-05-25,2024-11-04,1259.0,2024
+K201710,K192165,LLZ,2020,2020,Acteon Imaging Suite,De Gotzen S.R.L.,2020-02-11,0,de,,2020-02-11,,,2493
+K213725,K202213,JAK,2020,2022,syngo.CT Neuro Perfusion,"Siemens Medical Solutions USA, Inc.",2020-10-11,0,siemens,,2020-10-11,,,2250
+K223553,K233443,OLO,2023,2023,Vital Navigation System,"Zimvie Spine (Zimmer Biomet Spine, Inc.)",2023-11-16,0,zimvie,,2023-11-16,,,1119
+K202229,K203287,LLZ,2020,2020,"DBSWIN, VISTAEASY",Dürr Dental SE,2020-11-18,0,dürr,,2020-11-18,,,2212
+K243950,K250108,SBF,2025,2025,OptiVu Shoulder,"Mr Surgical Solutions, LLC",2025-07-09,0,mr,,2025-07-09,,,518
+K200990,K193454,JAK,2020,2020,IQon Spectral CT,Philips Medical Systems Nederland B.V.,2020-01-24,9,philips,,2020-01-24,2021-04-01,433.0,2511
+K251200,K254169,QME,2026,2026,SmartSpectra Vital Signs Monitor 1.0,"Presage Security, Inc. d/b/a Presage Technologies, Inc.",2026-06-18,0,presage,,2026-06-18,,,174
+K221147,K221568,IYN,2022,2022,KOLO Evolution XHD Series Ultrasound Diagnostic System,"Kolo Medical (Suzhou) Co., Ltd.",2022-09-12,0,kolo,,2022-09-12,,,1549
+K232416,K252580,LKM,2025,2024,iQ200 Series,"Beckman Coulter, Inc.",2025-09-10,0,beckman,,2025-09-10,,,455
+K180091,K200315,LLZ,2020,2018,Ziostation2,"Ziosoft, Inc.",2020-05-05,2,ziosoft,,2020-05-05,2026-01-30,2096.0,2409
+K193170,K190505,JAK,2019,2019,Low Dose Lung Screening Option,Canon Medical Systems Corporation,2019-06-05,0,canon,,2019-06-05,,,2744
+K202212,K212528,LLZ,2021,2021,Change Healthcare Cardiology,"Change Healthcare Israel , Ltd.",2021-10-18,1,change,,2021-10-18,2024-07-02,988.0,1878
+K241481,K242271,SBF,2024,2024,Caduceus S,"Taiwan Main Orthopaedic Biotechnology Co., Ltd.",2024-10-30,0,taiwan,,2024-10-30,,,770
+K212333,K222365,IYN,2022,2022,Leltek Ultrasound Imaging System (Model: LU700 Series),"Leltek, Inc.",2022-10-25,0,leltek,,2022-10-25,,,1506
+K241350,K250039,LLZ,2025,2025,HPACS,Healthhub,2025-10-03,0,healthhub,,2025-10-03,,,432
+K200497,K202233,IYN,2020,2020,Venue Go,GE Medical Systems Ultrasound and Primary Care Diagnostics,2020-11-18,5,ge,in scope,2020-11-18,2023-03-15,847.0,2212
+K202284,K193640,MUJ,2020,2021,ClearCalc,"Radformation, Inc.",2020-04-09,0,radformation,,2020-04-09,,,2435
+K220939,K212056,LNH,2021,2022,"Vantage Galan 3T, MRT-3020, V7.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2021-08-04,0,canon,,2021-08-04,,,1953
+K220068,K231889,IYO,2023,2023,"Endoscopic Ultrasonic Diagnostic Equipment /Disposable Sterile Endoscopic Ultrasonic Probe (USW-S1,USW140-S20MS)","Ultrasound Biotechnology (Shanghai) Co., Ltd.",2023-12-21,0,ultrasound,,2023-12-21,,,1084
+K191194,K181444,QER,2019,2019,CLARUS,"Carl Zeiss Meditec, Inc.",2019-01-10,0,carl,,2019-01-10,,,2890
+K201836,K201092,JAK,2020,2021,LSN,"Imaging Biometrics, LLC",2020-10-29,0,biometrics,,2020-10-29,,,2232
+K242444,K241161,IYN,2024,2024,Ultrasound Imaging System (LK128L); Ultrasound Imaging System (LK128LH); Ultrasound Imaging System (LK128C); Ultrasound Imaging System (LK128M); Ultrasound Imaging System (LK128PA); Ultrasound Imaging System (LK128E); Ultrasound Imaging System (LU700C); Ultrasound Imaging System (LU700L); Ultrasound Imaging System (LU710L); Ultrasound Imaging System (LU710LH); Ultrasound Imaging System (LU710C); Ultrasound Imaging System (LU710M); Ultrasound Imaging System (LU710PA); Ultrasound Imaging,"Leltek, Inc.",2024-09-11,0,leltek,,2024-09-11,,,819
+K201298,K202066,DQK,2020,2020,"EnSite X EP System, Advisor VL Circular Mapping Catheter, Sensor Enabled, Advisor FL Circular Mapping Catheter, Sensor Enabled, Advisor HD Grid High Density Mapping Catheter, Senor Enabled",ABBOTT MEDICAL,2020-11-25,355,abbott,,2020-11-25,2021-01-14,50.0,2205
+K163339,K152749,DPT,2016,2017,"moorLDI2-IR Infrared laser Doppler imager, moorLDI2-HIR High Resolution Infrared laser Doppler imager, moorLDI2-VR Visible Red laser Doppler imager","Moor Instruments, Ltd.",2016-05-12,0,moor,,2016-05-12,,,3863
+K192732,K193104,DSI,2020,2020,Unified Arrhythmia Diagnostic System PocketECG IV,Medicalgorithmics S.A.,2020-04-09,2,medicalgorithmics,,2020-04-09,2025-04-18,1835.0,2435
+K242062,K233660,LLZ,2024,2024,nCommand Lite System,Ionic Health,2024-03-18,0,ionic,,2024-03-18,,,996
+K250877,K250608,OLO,2025,2025,Mako Total Knee Application (3.0); Hybrid Tip Pointer,Mako Surgical Corp.,2025-04-25,0,mako,,2025-04-25,,,593
+K242523,K241432,IYN,2024,2024,MX7/MX7T/Vaus7/Zeus/ME7/Anesus ME7/Anesus ME7T/MX7P/MX7W/MX8/MX8T/Vaus8/ME8 Diagnostic Ultrasound System,"Shenzhen Mindray Bio-Medical Electronics Co., Ltd.",2024-09-12,0,mindray,,2024-09-12,,,818
+K203314,K212604,KPS,2021,2021,Symbia VA10A Family,"Siemens Medical Solutions USA, Inc.",2021-09-16,0,siemens,,2021-09-16,,,1910
+K193306,K200572,LLZ,2020,2020,Planmeca Romexis,Planmeca Oy,2020-12-02,0,planmeca,,2020-12-02,,,2198
+K180163,K173842,NAY,2018,2018,"da Vinci Xi Surgical System, da Vinci X Surgical System","Intuitive Surgical, Inc.",2018-04-23,0,intuitive,,2018-04-23,,,3152
+K233176,K223336,LLZ,2023,2023,"Vitrea Software Package, VSTP-002A",Canon Medical Systems Corporation,2023-01-09,0,canon,,2023-01-09,,,1430
+K193267,K201188,JAK,2020,2020,Clear Guide SCENERGY,Clear Guide Medical,2020-09-30,0,clear,,2020-09-30,,,2261
+K221148,K220295,IYN,2022,2022,ARIETTA 50,Fujifilm Healthcare Corporation,2022-04-29,1,fujifilm,,2022-04-29,2026-05-20,1482.0,1685
+K183593,K201352,LLZ,2020,2019,3D Auto LAA,Philips Health Care,2020-08-17,0,philips,,2020-08-17,,,2305
+K232923,K232031,IYE,2024,2024,LUNA 3D,Lap GmbH Laser Applikationen,2024-03-29,0,lap,,2024-03-29,,,985
+K222312,K233236,MUJ,2024,2023,Radiance V5,Gmv Soluciones Globales Internet S.A.U.,2024-05-17,0,gmv,,2024-05-17,,,936
+K212269,K203188,MQB,2021,2021,ADD,"H&abyz Co., Ltd.",2021-03-12,0,abyz,,2021-03-12,,,2098
+K183272,K200546,LLZ,2020,2019,ZeeroMED View,O3 Enterprise Srl,2020-05-05,0,o3,,2020-05-05,,,2409
+K203225,K201586,JAK,2020,2021,XACT Robotic System,"Xact Robotics, Ltd.",2020-07-09,0,xact,,2020-07-09,,,2344
+K193281,K201053,JAK,2020,2020,PercuNav Image Fusion and Interventional Navigation,"Philips Ultrasound, Inc.",2020-05-14,0,philips,,2020-05-14,,,2400
+K242295,K251022,KGI,2025,2025,3D-SHAPER,3D-Shaper Medical S.L,2025-09-05,0,3d,,2025-09-05,,,460
+K260680,K232285,IYN,2024,2026,U-Lite PRO,Sonoscanner Sarl,2024-01-11,0,sonoscanner,,2024-01-11,,,1063
+K223523,K211406,LNH,2021,2023,OASIS MRI System,Hitachi Healthcare Americas,2021-10-07,4,hitachi,,2021-10-07,2022-02-02,118.0,1889
+K220332,K203053,LNH,2020,2022,"Vantage Orian 1.5T, MRT-1550, V7.0 with AiCE Reconstruction Processing Unit for MR",Canon Medical Systems Corporation,2020-12-02,0,canon,,2020-12-02,,,2198
