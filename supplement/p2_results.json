@@ -1,0 +1,250 @@
+{
+ "main": {
+  "reports_received_before_decision": {
+   "reports": 2,
+   "devices": 1,
+   "min": -237
+  },
+  "events_dated_before_decision": {
+   "dated": 1840,
+   "reports": 55,
+   "devices": 18,
+   "devices_only_pre": 0
+  },
+  "sub_versions": {
+   "true": 854,
+   "false": 1726
+  },
+  "H4_rr": [
+   2.74,
+   1.77,
+   4.25
+  ],
+  "H4_rr_company_boot": [
+   1.64,
+   5.7
+  ],
+  "window": {
+   "365": {
+    "before_2022": [
+     13,
+     475,
+     2.7
+    ],
+    "2022_2023": [
+     18,
+     388,
+     4.6
+    ],
+    "2024_2026": [
+     18,
+     544,
+     3.3
+    ],
+    "2019_2021": [
+     7,
+     323,
+     2.2
+    ],
+    "rr_old_vs_new": [
+     0.83,
+     0.41,
+     1.67
+    ],
+    "rr_company_boot": [
+     0.38,
+     2.07
+    ],
+    "rr_2019_21_vs_new": [
+     0.65,
+     0.28,
+     1.55
+    ]
+   },
+   "730": {
+    "before_2022": [
+     26,
+     475,
+     5.5
+    ],
+    "2022_2023": [
+     28,
+     388,
+     7.2
+    ],
+    "2024_2026": [
+     8,
+     220,
+     3.6
+    ],
+    "2019_2021": [
+     16,
+     323,
+     5.0
+    ],
+    "rr_old_vs_new": [
+     1.51,
+     0.69,
+     3.27
+    ],
+    "rr_company_boot": [
+     0.7,
+     3.99
+    ],
+    "rr_2019_21_vs_new": [
+     1.36,
+     0.59,
+     3.13
+    ]
+   }
+  },
+  "km_365_730_1095_1460": {
+   "before_2022": [
+    2.7,
+    5.5,
+    6.7,
+    7.8
+   ],
+   "2022_2023": [
+    4.6,
+    7.2,
+    8.5,
+    9.8
+   ],
+   "2024_2026": [
+    3.4,
+    4.6,
+    5.1,
+    5.1
+   ],
+   "2019_2021": [
+    2.2,
+    5.0,
+    6.5,
+    7.7
+   ]
+  },
+  "calendar_first_reports": {
+   "2006": 1,
+   "2010": 1,
+   "2013": 2,
+   "2015": 1,
+   "2017": 4,
+   "2019": 6,
+   "2020": 3,
+   "2021": 4,
+   "2022": 13,
+   "2023": 21,
+   "2024": 19,
+   "2025": 20,
+   "2026": 21
+  }
+ },
+ "audits": {
+  "control": {
+   "coded_reports": 798,
+   "with_text": 733,
+   "fixed": 507,
+   "fixed_pct": 69.2,
+   "broad": 570,
+   "broad_pct": 77.8,
+   "by_code": {
+    "Computer System Security Problem": [
+     280,
+     58.9,
+     69.3
+    ],
+    "Unauthorized Access": [
+     453,
+     75.5,
+     83.0
+    ]
+   }
+  },
+  "broad_hits_target": 3,
+  "audit": {
+   "sample": 150,
+   "usable": 149,
+   "found_family": 10,
+   "pct": 6.7,
+   "ci": [
+    3.7,
+    11.9
+   ],
+   "with_reports_after_decision": 6,
+   "ci_after": [
+    1.9,
+    8.5
+   ],
+   "after_blank": 4
+  }
+ },
+ "cisa": {
+  "devices_family_or_better": 86,
+  "in_scope": 23,
+  "with_reports": 22,
+  "reports": 1189,
+  "in_scope_reports": 605,
+  "in_scope_with_reports": 8,
+  "by_adv": "advisory         level   \nICSMA-20-049-02  family      18\n                 in scope    22\nICSMA-20-177-01  family      21\nICSMA-20-343-01  family      23\n                 in scope     1\nICSMA-25-058-01  family       1\nICSMA-25-100-01  family       1",
+  "vendor_groups_197": 17,
+  "vendor_devices_197": 330,
+  "vendor_devices_with_report": 58,
+  "adv_from_shared_197": 100,
+  "same_vendor_pairs": 151,
+  "cross_pairs": 152,
+  "excl_9_new": {
+   "advisories": 197,
+   "late": 9
+  },
+  "top6_named": [
+   [
+    "Dario Blood Glucose Monitoring Syst",
+    553,
+    true,
+    [
+     "family"
+    ]
+   ],
+   [
+    "VITEK MS",
+    319,
+    false,
+    []
+   ],
+   [
+    "Voluson SWIFT; Voluson SWIFT+",
+    257,
+    true,
+    [
+     "in scope"
+    ]
+   ],
+   [
+    "Voluson S6, Voluson S8, Voluson S8t",
+    202,
+    true,
+    [
+     "in scope"
+    ]
+   ],
+   [
+    "HYDROS Robotic System; HYDROS TRUS ",
+    184,
+    false,
+    []
+   ],
+   [
+    "Voluson P6, Voluson P8",
+    137,
+    true,
+    [
+     "in scope"
+    ]
+   ]
+  ],
+  "strict_family_devices": 64,
+  "strict_reports": 1175,
+  "strict_with_reports": 15
+ }
+}

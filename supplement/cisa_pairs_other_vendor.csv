@@ -1,0 +1,282 @@
+advisory,adv_vendor,adv_product,submission,device,company,shared
+ICSMA-19-022-01,Dräger,Delta XL,K240036,PIUR tUS Infinity,PIUR Imaging GmbH,infinity
+ICSMA-19-022-01,Dräger,Kappa,K240036,PIUR tUS Infinity,PIUR Imaging GmbH,infinity
+ICSMA-19-022-01,Dräger,Infinity Delta,K240036,PIUR tUS Infinity,PIUR Imaging GmbH,infinity
+ICSMA-19-022-01,Dräger,Infinity Explorer C700,K261313,Vivid Explorer/Vivid Advanced/Vivid Focus,GE Medical Systems Ultrasound ,explorer
+ICSMA-19-022-01,Dräger,Infinity Explorer C700,K240036,PIUR tUS Infinity,PIUR Imaging GmbH,infinity
+ICSMA-19-311-02,Medtronic,Valleylab FX8 Energy Platform (VLFX8GEN) software,K253173,uCT 780 with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-02,Medtronic,Valleylab FX8 Energy Platform (VLFX8GEN) software,K243617,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis; uCT ATLAS with uWS,Shanghai United Imaging Health,energy
+ICSMA-19-311-02,Medtronic,Valleylab FX8 Energy Platform (VLFX8GEN) software,K223028,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-02,Medtronic,Valleylab FX8 Energy Platform (VLFX8GEN) software,K203448,uCT ATLAS with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-02,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN) software,K253173,uCT 780 with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-02,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN) software,K243617,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis; uCT ATLAS with uWS,Shanghai United Imaging Health,energy
+ICSMA-19-311-02,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN) software,K223028,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-02,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN) software,K203448,uCT ATLAS with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab LS10 Energy Platform (VLLS10GEN),K253173,uCT 780 with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab LS10 Energy Platform (VLLS10GEN),K243617,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis; uCT ATLAS with uWS,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab LS10 Energy Platform (VLLS10GEN),K223028,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab LS10 Energy Platform (VLLS10GEN),K203448,uCT ATLAS with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN),K253173,uCT 780 with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN),K243617,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis; uCT ATLAS with uWS,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN),K223028,uCT ATLAS Astound with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-311-01,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN),K203448,uCT ATLAS with uWS-CT-Dual Energy Analysis,Shanghai United Imaging Health,energy
+ICSMA-19-029-02,"Becton, Dickinson and Com",FACSLyric Research Use Only,K955841,SLEEP SYSTEM FOR CLINICS & RESEARCH,COMPUMEDICS PTD LTD.,research
+ICSMA-19-241-01,Change Healthcare,Change Healthcare Cardiology,K193178,Biograph Horizon,"Siemens Medical Solution USA, ",horizon
+ICSMA-19-241-01,Change Healthcare,Horizon Cardiology,K193178,Biograph Horizon,"Siemens Medical Solution USA, ",horizon
+ICSMA-19-241-01,Change Healthcare,McKesson Cardiology,K193178,Biograph Horizon,"Siemens Medical Solution USA, ",horizon
+ICSMA-19-274-01,"ENEA, Green Hills Softwar","VxWorks under CURRENT support (6.9.4.11, Vx7 SR540, Vx7 SR61",K260567,EW10-EC02 Endoscopy Support Program,Fujifilm Corporation,support
+ICSMA-19-274-01,"ENEA, Green Hills Softwar","VxWorks under CURRENT support (6.9.4.11, Vx7 SR540, Vx7 SR61",K230751,EW10-EC02 Endoscopy Support Program,FUJIFILM Corporation,support
+ICSMA-19-274-01,"ENEA, Green Hills Softwar","VxWorks under CURRENT support (6.9.4.11, Vx7 SR540, Vx7 SR61",K043341,BIOPLEX 2200 ANA SCREEN WITH MEDICAL DECISION SUPPORT SOFTWARE FOR USE,"BIO-RAD LABORATORIES, INC.",support
+ICSMA-19-113-01,Fujifilm,FCR XC-2,K251059,Syngo Carbon Clinicals (VA41),Siemens Healthineers AG,carbon
+ICSMA-19-113-01,Fujifilm,FCR XC-2,K240294,Syngo Carbon Enterprise Access (VA40A),Siemens Healthcare GmbH,carbon
+ICSMA-19-113-01,Fujifilm,FCR XC-2,K232856,Syngo Carbon Clinicals,Siemens Healthcare GmbH,carbon
+ICSMA-19-113-01,Fujifilm,FCR Capsula X,K251059,Syngo Carbon Clinicals (VA41),Siemens Healthineers AG,carbon
+ICSMA-19-113-01,Fujifilm,FCR Capsula X,K240294,Syngo Carbon Enterprise Access (VA40A),Siemens Healthcare GmbH,carbon
+ICSMA-19-113-01,Fujifilm,FCR Capsula X,K232856,Syngo Carbon Clinicals,Siemens Healthcare GmbH,carbon
+ICSMA-19-113-01,Fujifilm,FCR Carbon X,K251059,Syngo Carbon Clinicals (VA41),Siemens Healthineers AG,carbon
+ICSMA-19-113-01,Fujifilm,FCR Carbon X,K240294,Syngo Carbon Enterprise Access (VA40A),Siemens Healthcare GmbH,carbon
+ICSMA-19-113-01,Fujifilm,FCR Carbon X,K232856,Syngo Carbon Clinicals,Siemens Healthcare GmbH,carbon
+ICSMA-23-194-01,"Becton, Dickinson and Com",BD Alaris Point-of-Care Unit (PCU) Model 8015,K253984,Instrument Exit Point on Touch Surgery Aide,"Covidien, LLC",point
+ICSMA-23-194-01,"Becton, Dickinson and Com",BD Alaris Point-of-Care Unit (PCU) Model 8015,K212456,Swoop Point-of-Care Magnetic Resonance Imaging (POC MRI) Scanner Syste,"Hyperfine, Inc.",point
+ICSMA-23-117-01,Illumina,iScan Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,iSeq 100,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,MiniSeq Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,MiSeq Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,MiSeqDx Operating Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,NextSeq 500/550 Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,NextSeq 550Dx Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,NextSeq 550Dx Operating Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,NextSeq 1000/2000 Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,NovaSeq 6000 Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-117-01,Illumina,NovaSeq Control Software,K182419,Centricity Universal Viewer,GE Healthcare,universal
+ICSMA-23-061-01,Medtronic ,Micro Clinician,K212654,"Micro C Medical Imaging System, M01","OXOS Medical, Inc.",micro
+ICSMA-23-061-01,Medtronic ,InterStim X Clinician,K212654,"Micro C Medical Imaging System, M01","OXOS Medical, Inc.",micro
+ICSMA-23-047-01,"Becton, Dickinson and Com",Alaris Infusion Central software,K243038,Salix Central,Artrya Limited,central
+ICSMA-20-196-01,Capsule Technologies,Capsule Technologies SmartLinx Neuron 2,K250655,Deep Capsule® (Deep Capsule US),Digestaid - Artificial Intelli,capsule
+ICSMA-20-254-01,Philips,PerformanceBridge Focal Point,K253984,Instrument Exit Point on Touch Surgery Aide,"Covidien, LLC",point
+ICSMA-20-254-01,Philips,PerformanceBridge Focal Point,K212456,Swoop Point-of-Care Magnetic Resonance Imaging (POC MRI) Scanner Syste,"Hyperfine, Inc.",point
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite,K260852,MAGNETOM Flow.Elite;MAGNETOM Flow.Neo;MAGNETOM Flow.Rise;MAGNETOM Flow,Siemens Healthineers AG,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite,K253720,"uSONIQUE Nova, uSONIQUE Nova Elite, uSONIQUE Vita, uSONIQUE Vita Elite",Wuhan United Imaging Healthcar,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite,K253716,"uSONIQUE Genesis, uSONIQUE Genesis Pro, uSONIQUE Genesis Elite, uSONIQ",Wuhan United Imaging Healthcar,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite,K252838,MAGNETOM Sola; MAGNETOM Altea; MAGNETOM Sola Fit; MAGNETOM Viato.Mobil,Siemens Healthcare GmbH,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite,K212265,TEX20/TEX20 Pro/TEX20S/TEX20T/TEX20 Exp/TEX20 Elite Diagnostic Ultraso,Shenzhen Mindray Bio-Medical E,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite Select,K260852,MAGNETOM Flow.Elite;MAGNETOM Flow.Neo;MAGNETOM Flow.Rise;MAGNETOM Flow,Siemens Healthineers AG,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite Select,K253720,"uSONIQUE Nova, uSONIQUE Nova Elite, uSONIQUE Vita, uSONIQUE Vita Elite",Wuhan United Imaging Healthcar,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite Select,K253716,"uSONIQUE Genesis, uSONIQUE Genesis Pro, uSONIQUE Genesis Elite, uSONIQ",Wuhan United Imaging Healthcar,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite Select,K252838,MAGNETOM Sola; MAGNETOM Altea; MAGNETOM Sola Fit; MAGNETOM Viato.Mobil,Siemens Healthcare GmbH,elite
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite Select,K212265,TEX20/TEX20 Pro/TEX20S/TEX20T/TEX20 Exp/TEX20 Elite Diagnostic Ultraso,Shenzhen Mindray Bio-Medical E,elite
+ICSMA-20-343-01,GE Healthcare,Optima CT680 Expert,K260316,CMN Capillary Function with Oncology Virtual Expert,Cercare Medical A/S,expert
+ICSMA-20-343-01,GE Healthcare,PET Discovery IQ upgrade,K253459,OPTIS Mobile Next Imaging System (1014932); OPTIS Integrated Next Imag,ABBOTT MEDICAL,upgrade
+ICSMA-20-049-02,GE Healthcare,"Vivid products, not including EchoPAC",K253648,"Ingenia, Ingenia CX, Ingenia Elition S/X, Ingenia Ambition S/X, BlueSe",Philips Medical Systems Nederl,including
+ICSMA-20-049-02,GE Healthcare,"LOGIQ, not including LOGIQ 100 Pro",K253648,"Ingenia, Ingenia CX, Ingenia Elition S/X, Ingenia Ambition S/X, BlueSe",Philips Medical Systems Nederl,including
+ICSMA-20-049-02,GE Healthcare,"Voluson, not including ImageVault",K253648,"Ingenia, Ingenia CX, Ingenia Elition S/X, Ingenia Ambition S/X, BlueSe",Philips Medical Systems Nederl,including
+ICSMA-20-049-02,GE Healthcare,"Invenia ABUS Scan station, not including VScan product line",K253648,"Ingenia, Ingenia CX, Ingenia Elition S/X, Ingenia Ambition S/X, BlueSe",Philips Medical Systems Nederl,including
+ICSMA-20-049-02,GE Healthcare,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",K253648,"Ingenia, Ingenia CX, Ingenia Elition S/X, Ingenia Ambition S/X, BlueSe",Philips Medical Systems Nederl,including
+ICSMA-20-170-03,Baxter,Phoenix Hemodialysis Delivery System,DEN250007,Delivery Date AI,Ultrasound AI,delivery
+ICSMA-20-345-01,Medtronic,Smart Model 25000 Patient Reader,K241108,RemedyLogic AI MRI Lumbar Spine Reader,Remedy Logic Inc.,reader
+ICSMA-20-023-01,General Electric (GE),CARESCAPE Central Station (CSCS),K243038,Salix Central,Artrya Limited,central
+ICSMA-20-049-01,Spacelabs,Windows Vista,K251029,"Vista OS, Vista AI Scan, RTHawk","Vista AI, Inc.",vista
+ICSMA-18-156-01,Philips,Avalon Fetal/Maternal Monitors FM20/FM30/FM40/FM50,K252294,Fetal EchoScan (v1.2),Brightheart,fetal
+ICSMA-18-156-01,Philips,Avalon Fetal/Maternal Monitors FM20/FM30/FM40/FM50,K251071,Fetal EchoScan (v1.1),BrightHeart,fetal
+ICSMA-18-156-01,Philips,Avalon Fetal/Maternal Monitors FM20/FM30/FM40/FM50,K242342,Fetal EchoScan,BrightHeart,fetal
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MX (MX400-550),K252294,Fetal EchoScan (v1.2),Brightheart,fetal
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MX (MX400-550),K251071,Fetal EchoScan (v1.1),BrightHeart,fetal
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MX (MX400-550),K242342,Fetal EchoScan,BrightHeart,fetal
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MP Series (includingMP2/X2/MP30/,K252294,Fetal EchoScan (v1.2),Brightheart,fetal
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MP Series (includingMP2/X2/MP30/,K251071,Fetal EchoScan (v1.1),BrightHeart,fetal
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MP Series (includingMP2/X2/MP30/,K242342,Fetal EchoScan,BrightHeart,fetal
+ICSMA-18-025-01,Phillips,IntelliSpace Cardiovascular,K250288,TeraRecon Cardiovascular.Calcification.CT,"Terarecon,Inc.",cardiovascular
+ICSMA-18-025-01,Phillips,IntelliSpace Cardiovascular,K222360,AI-Rad Companion (Cardiovascular),Siemens Medical Solutions U.S.,cardiovascular
+ICSMA-18-025-01,Phillips,IntelliSpace Cardiovascular,K183268,AI-Rad Companion (Cardiovascular),"Siemens Medical Solutions USA,",cardiovascular
+ICSMA-18-226-01,Philips,IntelliSpace Cardiovascular,K250288,TeraRecon Cardiovascular.Calcification.CT,"Terarecon,Inc.",cardiovascular
+ICSMA-18-226-01,Philips,IntelliSpace Cardiovascular,K222360,AI-Rad Companion (Cardiovascular),Siemens Medical Solutions U.S.,cardiovascular
+ICSMA-18-226-01,Philips,IntelliSpace Cardiovascular,K183268,AI-Rad Companion (Cardiovascular),"Siemens Medical Solutions USA,",cardiovascular
+ICSMA-18-226-01,Philips,Xcelera,K250288,TeraRecon Cardiovascular.Calcification.CT,"Terarecon,Inc.",cardiovascular
+ICSMA-18-226-01,Philips,Xcelera,K222360,AI-Rad Companion (Cardiovascular),Siemens Medical Solutions U.S.,cardiovascular
+ICSMA-18-226-01,Philips,Xcelera,K183268,AI-Rad Companion (Cardiovascular),"Siemens Medical Solutions USA,",cardiovascular
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,K260851,Better Diagnostics Dental Assist (BDDA) Version 1.0,Better Diagnostics AI Corp.,diagnostics
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,K253984,Instrument Exit Point on Touch Surgery Aide,"Covidien, LLC",point
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,K241725,Better Diagnostics Caries Assist (BDCA) Version 1.0,Better Diagnostics AI Corp,diagnostics
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,DEN210035,Genius Digital Diagnostics System with the Genius Cervical AI algor,Hologic Inc.,diagnostics
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,K212456,Swoop Point-of-Care Magnetic Resonance Imaging (POC MRI) Scanner Syste,"Hyperfine, Inc.",point
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,K080896,PATHWORK DIAGNOSTICS TISSUE OF ORIGIN TEST,"PATHWORK DIAGNOSTICS, INC.",diagnostics
+ICSMA-18-240-01,Qualcomm Life,Allegro RomPager embedded web server,K250655,Deep Capsule® (Deep Capsule US),Digestaid - Artificial Intelli,capsule
+ICSMA-18-037-02,GE Healthcare,eNTEGRA 2.0/2.5 Processing and Review Workstation,K250440,RT Elements  (4.5); (Elements) Multiple Brain Mets SRS; (Elements) Cra,Brainlab AG,review
+ICSMA-18-037-02,GE Healthcare,eNTEGRA 2.0/2.5 Processing and Review Workstation,K182181,Persyst 14 EEG Review and Analysis Software,Persyst Development Corporatio,review
+ICSMA-18-107-01,Abbott Laboratories,Fortify Assura,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Fortify Assura,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Promote Quadra,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Promote Quadra,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Current,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Current,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Promote,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Promote,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Quadra Assura MP,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Quadra Assura MP,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Unify Quadra,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Unify Quadra,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Quadra Assura,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Quadra Assura,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Ellipse,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Ellipse,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Unify,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Unify,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Fortify,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Fortify,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Unify Assura,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-18-107-01,Abbott Laboratories,Unify Assura,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator
+ICSMA-18-037-01,Vyaire Medical,CareFusion Upgrade Utility used with Windows XP systems,K253459,OPTIS Mobile Next Imaging System (1014932); OPTIS Integrated Next Imag,ABBOTT MEDICAL,upgrade
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems 3500/3500xL Series Data Collection Softwa,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems 3730/3730xL Series Data Collection Softwa,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems SeqStudio Genetic Analyzer Data Collectio,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems SeqStudio Flex Series Instrument Software,K253984,Instrument Exit Point on Touch Surgery Aide,"Covidien, LLC",instrument
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems SeqStudio Flex Series Instrument Software,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems GeneMapper ID-X Software,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems 3130 Series Data Collection Software,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-216-01,Thermo Fisher,ABI PRISM 3100/3100-Avant Data Collection Software,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-216-01,Thermo Fisher,ABI PRISM 310 Data Collection Software,DEN160026,23andMe Personal Genome Service (PGS) Genetic Health Risk Test for Her,"23andMe, Inc.",genetic
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Lite),K250226,Clarius Median Nerve AI,Clarius Mobile Health Corp.,nerve
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Lite),K232787,ScanNav Anatomy Peripheral Nerve Block,Intelligent Ultrasound Limited,nerve
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Lite),DEN220024,ScanNav Anatomy Peripheral Nerve Block,	Intelligent Ultrasound Limite,nerve
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Fit),K250226,Clarius Median Nerve AI,Clarius Mobile Health Corp.,nerve
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Fit),K232787,ScanNav Anatomy Peripheral Nerve Block,Intelligent Ultrasound Limited,nerve
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Fit),DEN220024,ScanNav Anatomy Peripheral Nerve Block,	Intelligent Ultrasound Limite,nerve
+ICSMA-26-169-01,Apollo Pharmacy,Blood Glucose Monitoring System (Model No. APG-01 BT),K243144,X100/X100HT with Full Field Peripheral Blood Smear (PBS) Application,"Scopio Labs , Ltd.",blood
+ICSMA-26-169-01,Apollo Pharmacy,Blood Glucose Monitoring System (Model No. APG-01 BT),K220786,STAR Apollo Mapping System,"Rhythm Al, Ltd",apollo
+ICSMA-26-169-01,Apollo Pharmacy,Blood Glucose Monitoring System (Model No. APG-01 BT),K220013,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) ,Scopio Labs Ltd.,blood
+ICSMA-26-169-01,Apollo Pharmacy,Blood Glucose Monitoring System (Model No. APG-01 BT),K201301,X100 with Full Field Peripheral Blood Smear (PBS) Application,Scopio Labs LTD.,blood
+ICSMA-26-169-01,Apollo Pharmacy,Blood Glucose Monitoring System (Model No. APG-01 BT),K161834,One Drop Blood Glucose Monitoring System,"AgaMatrix, Inc.",blood glucose
+ICSMA-26-169-01,Apollo Pharmacy,Blood Glucose Monitoring System (Model No. APG-01 BT),K150817,Dario Blood Glucose Monitoring System,LabStyle Innovations Ltd.,blood glucose
+ICSMA-26-223-01,Quanovate Tech Inc. (oper,Mira Monitor Firmware,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",firmware
+ICSMA-26-335-01,Open Integration Engine,Open Integration Engine,K193294,AI-Rad Companion Engine,"Siemens Medical Solutions USA,",engine
+ICSMA-26-335-01,Open Integration Engine,Open Integration Engine,K183282,Biovitals Analytics Engine,Biofourmis Singapore Pte. Ltd,engine
+ICSMA-26-335-01,Open Integration Engine,Open Integration Engine,K183272,AI Rad Companion (Engine),"Siemens Medical Solutions USA,",engine
+ICSMA-26-335-01,Open Integration Engine,Open Integration Engine,K142512,Personalized Physiology Analytics Engine software,"VGBio, Inc (DBA PhysIQ)",engine
+ICSMA-24-352-01,"Becton, Dickinson and Com",BD BACTEC Blood Culture System,K243144,X100/X100HT with Full Field Peripheral Blood Smear (PBS) Application,"Scopio Labs , Ltd.",blood
+ICSMA-24-352-01,"Becton, Dickinson and Com",BD BACTEC Blood Culture System,K220013,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) ,Scopio Labs Ltd.,blood
+ICSMA-24-352-01,"Becton, Dickinson and Com",BD BACTEC Blood Culture System,K201301,X100 with Full Field Peripheral Blood Smear (PBS) Application,Scopio Labs LTD.,blood
+ICSMA-24-352-01,"Becton, Dickinson and Com",BD BACTEC Blood Culture System,K161834,One Drop Blood Glucose Monitoring System,"AgaMatrix, Inc.",blood
+ICSMA-24-352-01,"Becton, Dickinson and Com",BD BACTEC Blood Culture System,K150817,Dario Blood Glucose Monitoring System,LabStyle Innovations Ltd.,blood
+ICSMA-17-215-02,Siemens,Siemens SPECT/CT Systems Windows 7-Based,K254001,VERITON CT 300 Series Digital SPECT/CT System (VERITON CT 316/364); VE,"Spectrum Dynamics Medical, Ltd",spect
+ICSMA-17-215-02,Siemens,Siemens SPECT Workplaces/Symbia.net Windows 7-Based,K254001,VERITON CT 300 Series Digital SPECT/CT System (VERITON CT 316/364); VE,"Spectrum Dynamics Medical, Ltd",spect
+ICSMA-17-215-02,Siemens,Siemens SPECT Systems Windows 7-Based,K254001,VERITON CT 300 Series Digital SPECT/CT System (VERITON CT 316/364); VE,"Spectrum Dynamics Medical, Ltd",spect
+ICSMA-17-215-01,Siemens,Siemens SPECT Workplaces/Symbia.net Windows XP-Based,K254001,VERITON CT 300 Series Digital SPECT/CT System (VERITON CT 316/364); VE,"Spectrum Dynamics Medical, Ltd",spect
+ICSMA-17-215-01,Siemens,Siemens SPECT/CT Systems Windows XP-Based,K254001,VERITON CT 300 Series Digital SPECT/CT System (VERITON CT 316/364); VE,"Spectrum Dynamics Medical, Ltd",spect
+ICSMA-17-215-01,Siemens,Siemens SPECT Systems Windows XP-Based,K254001,VERITON CT 300 Series Digital SPECT/CT System (VERITON CT 316/364); VE,"Spectrum Dynamics Medical, Ltd",spect
+ICSMA-17-082-02,B. Braun,SpaceStation with SpaceCom module (integrated as part number,K253459,OPTIS Mobile Next Imaging System (1014932); OPTIS Integrated Next Imag,ABBOTT MEDICAL,integrated
+ICSMA-17-082-02,B. Braun,SpaceStation with SpaceCom module (integrated as part number,K210458,"OPTIS Mobile Next Imaging System, OPTIS Integrated Next Imaging System",Abbott Medical,integrated
+ICSMA-17-318-01,Philips,IntelliSpace Cardiovascular,K250288,TeraRecon Cardiovascular.Calcification.CT,"Terarecon,Inc.",cardiovascular
+ICSMA-17-318-01,Philips,IntelliSpace Cardiovascular,K222360,AI-Rad Companion (Cardiovascular),Siemens Medical Solutions U.S.,cardiovascular
+ICSMA-17-318-01,Philips,IntelliSpace Cardiovascular,K183268,AI-Rad Companion (Cardiovascular),"Siemens Medical Solutions USA,",cardiovascular
+ICSMA-17-318-01,Philips,Xcelera,K250288,TeraRecon Cardiovascular.Calcification.CT,"Terarecon,Inc.",cardiovascular
+ICSMA-17-318-01,Philips,Xcelera,K222360,AI-Rad Companion (Cardiovascular),Siemens Medical Solutions U.S.,cardiovascular
+ICSMA-17-318-01,Philips,Xcelera,K183268,AI-Rad Companion (Cardiovascular),"Siemens Medical Solutions USA,",cardiovascular
+ICSMA-17-292-01,Boston Scientific,ZOOM LATITUDE Programmer/Recorder/Monitor (PRM) - Model 3120,K163694,"Rooti Rx ECG Event Recorder, Rooti Link APP Software",Rooti Labs Ltd.,recorder
+ICSMA-17-332-01,Johnson & Johnson,Ethicon Endo-Surgery Generator Gen11,K253984,Instrument Exit Point on Touch Surgery Aide,"Covidien, LLC",surgery
+ICSMA-25-072-01,Philips,Intellispace Cardiovascular (ISCV),K250288,TeraRecon Cardiovascular.Calcification.CT,"Terarecon,Inc.",cardiovascular
+ICSMA-25-072-01,Philips,Intellispace Cardiovascular (ISCV),K222360,AI-Rad Companion (Cardiovascular),Siemens Medical Solutions U.S.,cardiovascular
+ICSMA-25-072-01,Philips,Intellispace Cardiovascular (ISCV),K183268,AI-Rad Companion (Cardiovascular),"Siemens Medical Solutions USA,",cardiovascular
+ICSMA-25-198-01,Panoramic Corporation,Digital Imaging Software,K250525,Second Opinion® Panoramic,"Pearl, Inc.",panoramic
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,K243038,Salix Central,Artrya Limited,central
+ICSMA-25-030-01,Contec Health,CMS8000 Patient Monitor Firmware,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",firmware
+ICSMA-25-345-02,Varex Imaging,Panoramic Dental Imaging Software,K250525,Second Opinion® Panoramic,"Pearl, Inc.",panoramic
+ICSMA-25-058-01,Dario Health,USB-C Blood Glucose Monitoring System Starter Kit Android Ap,K243144,X100/X100HT with Full Field Peripheral Blood Smear (PBS) Application,"Scopio Labs , Ltd.",blood
+ICSMA-25-058-01,Dario Health,USB-C Blood Glucose Monitoring System Starter Kit Android Ap,K220013,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) ,Scopio Labs Ltd.,blood
+ICSMA-25-058-01,Dario Health,USB-C Blood Glucose Monitoring System Starter Kit Android Ap,K201301,X100 with Full Field Peripheral Blood Smear (PBS) Application,Scopio Labs LTD.,blood
+ICSMA-25-058-01,Dario Health,USB-C Blood Glucose Monitoring System Starter Kit Android Ap,K161834,One Drop Blood Glucose Monitoring System,"AgaMatrix, Inc.",blood glucose
+ICSMA-25-058-01,Dario Health,USB-C Blood Glucose Monitoring System Starter Kit Android Ap,K150817,Dario Blood Glucose Monitoring System,LabStyle Innovations Ltd.,blood dario glucose
+ICSMA-25-058-01,Dario Health,Dario Application Database and Internet-based Server Infrast,K243144,X100/X100HT with Full Field Peripheral Blood Smear (PBS) Application,"Scopio Labs , Ltd.",blood
+ICSMA-25-058-01,Dario Health,Dario Application Database and Internet-based Server Infrast,K220013,X100HT with Slide Loader with Full Field Peripheral Blood Smear (PBS) ,Scopio Labs Ltd.,blood
+ICSMA-25-058-01,Dario Health,Dario Application Database and Internet-based Server Infrast,K201301,X100 with Full Field Peripheral Blood Smear (PBS) Application,Scopio Labs LTD.,blood
+ICSMA-25-058-01,Dario Health,Dario Application Database and Internet-based Server Infrast,K161834,One Drop Blood Glucose Monitoring System,"AgaMatrix, Inc.",blood glucose
+ICSMA-25-058-01,Dario Health,Dario Application Database and Internet-based Server Infrast,K150817,Dario Blood Glucose Monitoring System,LabStyle Innovations Ltd.,blood dario glucose
+ICSMA-25-364-01,WHILL Inc.,Model C2 Electric WheelChair,K260673,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ,GE Medical Systems Ultrasound ,power
+ICSMA-25-364-01,WHILL Inc.,Model F Power Chair,K260673,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ,GE Medical Systems Ultrasound ,power
+ICSMA-22-167-01,"Hillrom and ELI, Baxter I",Welch Allyn ELI 150c/BUR 150c/MLBUR 150c Resting Electrocard,K251009,Cirrus Resting State fMRI Software,"Sora Neuroscience, Inc.",resting
+ICSMA-22-167-01,"Hillrom and ELI, Baxter I",Welch Allyn ELI 250c/BUR 250c Resting Electrocardiograph,K251009,Cirrus Resting State fMRI Software,"Sora Neuroscience, Inc.",resting
+ICSMA-22-167-01,"Hillrom and ELI, Baxter I",Welch Allyn ELI 280/BUR280/MLBUR 280 Resting Electrocardiogr,K251009,Cirrus Resting State fMRI Software,"Sora Neuroscience, Inc.",resting
+ICSMA-22-167-01,"Hillrom and ELI, Baxter I",Welch Allyn ELI 380 Resting Electrocardiograph,K251009,Cirrus Resting State fMRI Software,"Sora Neuroscience, Inc.",resting
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,K251200,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,K243687,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,K241633,Informed Vital Core Application (IVC App),"Mindset Medical, Inc.",vital
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,K220899,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,K211906,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,DEN200019,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-22-335-01,"Becton, Dickinson and Com",CME BodyGuard 323 Color Vision,K241949,Digital Color Doppler Ultrasound System (P60 Series),Sonoscape Medical Corp.,color
+ICSMA-22-062-01,"Becton, Dickinson and Com",BD Pyxis ProcedureStation (including EC),K253648,"Ingenia, Ingenia CX, Ingenia Elition S/X, Ingenia Ambition S/X, BlueSe",Philips Medical Systems Nederl,including
+ICSMA-22-062-01,"Becton, Dickinson and Com","BD Pyxis SupplyStation (including RF, EC, CP)",K253648,"Ingenia, Ingenia CX, Ingenia Elition S/X, Ingenia Ambition S/X, BlueSe",Philips Medical Systems Nederl,including
+ICSMA-21-343-01,Hillrom,Welch Allyn Connex Cardio,K234141,AISAP Cardio V1.0,Aisap,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Connex Cardio,K182790,Cardio-TriTest v6.5,Cardio-Phoenix Inc.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Connex Cardio,K163253,Arterys Cardio DL,ARTERYS INC.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Q-Stress Cardiac Stress Testing System,K234141,AISAP Cardio V1.0,Aisap,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Q-Stress Cardiac Stress Testing System,K182790,Cardio-TriTest v6.5,Cardio-Phoenix Inc.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Q-Stress Cardiac Stress Testing System,K163253,Arterys Cardio DL,ARTERYS INC.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Q-Stress Cardiac Stress Testing System,P940029,PAPNET Testing System,"Neuromedical Systems, Inc.",testing
+ICSMA-21-343-01,Hillrom,Welch Allyn X-Scribe Cardiac Stress Testing System,K234141,AISAP Cardio V1.0,Aisap,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn X-Scribe Cardiac Stress Testing System,K182790,Cardio-TriTest v6.5,Cardio-Phoenix Inc.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn X-Scribe Cardiac Stress Testing System,K163253,Arterys Cardio DL,ARTERYS INC.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn X-Scribe Cardiac Stress Testing System,P940029,PAPNET Testing System,"Neuromedical Systems, Inc.",testing
+ICSMA-21-343-01,Hillrom,Welch Allyn R-Scribe Resting ECG System,K251009,Cirrus Resting State fMRI Software,"Sora Neuroscience, Inc.",resting
+ICSMA-21-343-01,Hillrom,Welch Allyn R-Scribe Resting ECG System,K234141,AISAP Cardio V1.0,Aisap,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn R-Scribe Resting ECG System,K182790,Cardio-TriTest v6.5,Cardio-Phoenix Inc.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn R-Scribe Resting ECG System,K163253,Arterys Cardio DL,ARTERYS INC.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn H-Scribe Holter Analysis System,K250569,Cardiologs Holter Platform,Philips France Commercial,holter
+ICSMA-21-343-01,Hillrom,Welch Allyn H-Scribe Holter Analysis System,K234141,AISAP Cardio V1.0,Aisap,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn H-Scribe Holter Analysis System,K182790,Cardio-TriTest v6.5,Cardio-Phoenix Inc.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn H-Scribe Holter Analysis System,K163253,Arterys Cardio DL,ARTERYS INC.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Diagnostic Cardiology Suite,K234141,AISAP Cardio V1.0,Aisap,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Diagnostic Cardiology Suite,K182790,Cardio-TriTest v6.5,Cardio-Phoenix Inc.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Diagnostic Cardiology Suite,K163253,Arterys Cardio DL,ARTERYS INC.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Vision Express,K260673,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ,GE Medical Systems Ultrasound ,express
+ICSMA-21-343-01,Hillrom,Welch Allyn Vision Express,K234141,AISAP Cardio V1.0,Aisap,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Vision Express,K200833,RX-1 Rhythm Express Remote Cardiac Monitoring System,VivaQuant Inc.,express
+ICSMA-21-343-01,Hillrom,Welch Allyn Vision Express,K183704,RX-1 Rhythm Express Remote Cardiac Monitoring System,VivaQuant Inc.,express
+ICSMA-21-343-01,Hillrom,Welch Allyn Vision Express,K182790,Cardio-TriTest v6.5,Cardio-Phoenix Inc.,cardio
+ICSMA-21-343-01,Hillrom,Welch Allyn Vision Express,K163253,Arterys Cardio DL,ARTERYS INC.,cardio
+ICSMA-21-294-01,B. Braun Medical,Battery Pack SP with Wi-Fi,K253578,BriefCase-Triage: CARE Multi-Triage CT for Pneumothorax; Pericardial e,"Aidoc Medical , Ltd.",large
+ICSMA-21-294-01,B. Braun Medical,Battery Pack SP with Wi-Fi,K232363,"Viz HDS, Viz Volume Plus, Viz ICH+","Viz.ai, Inc.",volume
+ICSMA-21-294-01,B. Braun Medical,Battery Pack SP with Wi-Fi,K200980,Auto 3D Bladder Volume Tool,"Butterfly Network, Inc.",volume
+ICSMA-21-294-01,B. Braun Medical,Data module compactPlus,K253578,BriefCase-Triage: CARE Multi-Triage CT for Pneumothorax; Pericardial e,"Aidoc Medical , Ltd.",large
+ICSMA-21-294-01,B. Braun Medical,Data module compactPlus,K232363,"Viz HDS, Viz Volume Plus, Viz ICH+","Viz.ai, Inc.",volume
+ICSMA-21-294-01,B. Braun Medical,Data module compactPlus,K200980,Auto 3D Bladder Volume Tool,"Butterfly Network, Inc.",volume
+ICSMA-21-294-01,B. Braun Medical,SpaceStation with SpaceCom 2,K253578,BriefCase-Triage: CARE Multi-Triage CT for Pneumothorax; Pericardial e,"Aidoc Medical , Ltd.",large
+ICSMA-21-294-01,B. Braun Medical,SpaceStation with SpaceCom 2,K232363,"Viz HDS, Viz Volume Plus, Viz ICH+","Viz.ai, Inc.",volume
+ICSMA-21-294-01,B. Braun Medical,SpaceStation with SpaceCom 2,K200980,Auto 3D Bladder Volume Tool,"Butterfly Network, Inc.",volume
+ICSMA-21-294-01,B. Braun Medical,Battery pack SP with WiFi,K253578,BriefCase-Triage: CARE Multi-Triage CT for Pneumothorax; Pericardial e,"Aidoc Medical , Ltd.",large
+ICSMA-21-294-01,B. Braun Medical,Battery pack SP with WiFi,K232363,"Viz HDS, Viz Volume Plus, Viz ICH+","Viz.ai, Inc.",volume
+ICSMA-21-294-01,B. Braun Medical,Battery pack SP with WiFi,K200980,Auto 3D Bladder Volume Tool,"Butterfly Network, Inc.",volume
+ICSMA-21-007-01,Innokas Yhtymä Oy,VC150,K251200,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-007-01,Innokas Yhtymä Oy,VC150,K243687,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-007-01,Innokas Yhtymä Oy,VC150,K241633,Informed Vital Core Application (IVC App),"Mindset Medical, Inc.",vital
+ICSMA-21-007-01,Innokas Yhtymä Oy,VC150,K220899,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-007-01,Innokas Yhtymä Oy,VC150,K211906,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-007-01,Innokas Yhtymä Oy,VC150,DEN200019,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-019-01,Philips,Coronary Tools/Dynamic Coronary Roadmap/Stentboost Live,K253786,syngo.CT Coronary Cockpit,"Siemens Medical Solutions USA,",coronary
+ICSMA-21-019-01,Philips,Coronary Tools/Dynamic Coronary Roadmap/Stentboost Live,K251027,cvi42 Coronary Plaque Software Application,"Circle Cardiovascular Imaging,",coronary
+ICSMA-21-019-01,Philips,Coronary Tools/Dynamic Coronary Roadmap/Stentboost Live,K251837,Salix Coronary Plaque (V1.0.0),Artrya Limited,coronary
+ICSMA-21-019-01,Philips,Coronary Tools/Dynamic Coronary Roadmap/Stentboost Live,K180589,DR 800 with MUSICA Dynamic,Agfa HealthCare N.V.,dynamic
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Integrated Wall System (CIWS),K253459,OPTIS Mobile Next Imaging System (1014932); OPTIS Integrated Next Imag,ABBOTT MEDICAL,integrated
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Integrated Wall System (CIWS),K210458,"OPTIS Mobile Next Imaging System, OPTIS Integrated Next Imaging System",Abbott Medical,integrated
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Vital Signs Monitor (CVSM),K251200,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Vital Signs Monitor (CVSM),K243687,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Vital Signs Monitor (CVSM),K241633,Informed Vital Core Application (IVC App),"Mindset Medical, Inc.",vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Vital Signs Monitor (CVSM),K220899,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Vital Signs Monitor (CVSM),K211906,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Vital Signs Monitor (CVSM),DEN200019,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Central Station (CS),K243038,Salix Central,Artrya Limited,central
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,K251200,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,K243687,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,K241633,Informed Vital Core Application (IVC App),"Mindset Medical, Inc.",vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,K221727,syngo.CT Extended Functionality,"Siemens Medical Solutions USA,",extended
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,K220899,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,K214019,syngo.CT Extended Functionality,"Siemens Medical Solutions USA,",extended
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,K211906,Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch,DEN200019,Oxehealth Vital Signs,Oxehealth Limited,signs vital
+ICSMA-21-152-01,Hillrom,Welch Allyn Software Development Kit (SDK),K223622,FaceHeart Vitals Software Development Kit (FH vitals SDK),FaceHeart Corp.,development sdk
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Device Integration Suite - Network Connec,K193294,AI-Rad Companion Engine,"Siemens Medical Solutions USA,",engine
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Device Integration Suite - Network Connec,K183282,Biovitals Analytics Engine,Biofourmis Singapore Pte. Ltd,engine
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Device Integration Suite - Network Connec,K183272,AI Rad Companion (Engine),"Siemens Medical Solutions USA,",engine
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Device Integration Suite - Network Connec,K142512,Personalized Physiology Analytics Engine software,"VGBio, Inc (DBA PhysIQ)",engine
+ICSMA-21-273-01,Boston Scientific,ZOOM LATITUDE Programmer/Recorder/Monitor (PRM) Model,K163694,"Rooti Rx ECG Event Recorder, Rooti Link APP Software",Rooti Labs Ltd.,recorder
+ICSMA-21-161-01,ZOLL,Defibrillator Dashboard,P230022,"Jewel Patch Wearable Cardioverter Defibrillator (P-WCD) (Jewel), Jewel","Element Science, Inc.",defibrillator
+ICSMA-21-161-01,ZOLL,Defibrillator Dashboard,P210015,Avive Automated External Defibrillator (AED) System,"Avive Solutions, Inc.",defibrillator

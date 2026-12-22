@@ -1,0 +1,331 @@
+advisory,adv_product,submission,device,shared
+ICSMA-19-192-01,Holter 2010 Plus,K250569,Cardiologs Holter Platform,holter
+ICSMA-19-080-01,CareLink Monitor,K230553,"LINQ II Insertable Cardiac Monitor, CareLink SmartSync LINQ II ICM App",carelink
+ICSMA-19-080-01,CareLink 2090 Programmer,K230553,"LINQ II Insertable Cardiac Monitor, CareLink SmartSync LINQ II ICM App",carelink
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K262548,EPIQ Inspira Series Diagnostic Ultrasound System; Affiniti Series Diag,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K261211,Philips EPIQ Series Diagnostic Ultrasound System; Philips Affiniti Ser,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K260123,EPIQ Series Diagnostic Ultrasound System,epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K260680,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic ,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K253595,"EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic U",affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K251651,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic U,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K251455,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic U,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K250886,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic ,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K243793,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic U,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K251110,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic ,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K250177,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic U,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K243794,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic U,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K242020,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic U,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K240980,EPIQ Series Diagnostic Ultrasound System,epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K240850,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic ,affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K233788,"EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic U",affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K233545,EPIQ Series Diagnostic Ultrasound System,epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K231190,EPIQ Series Diagnostic Ultrasound System,epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K212704,"Philips EPIQ Diagnostic Ultrasound System, Philips Affiniti Diagnostic",affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K211597,"EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic U",affiniti epiq
+ICSMA-20-177-01,Ultrasound EPIQ/Affiniti,K201012,"EPIQ Diagnostic Ultrasound System Series, Affiniti Diagnostic Ultrasou",affiniti epiq
+ICSMA-20-177-01,Ultrasound Sparq,K201012,"EPIQ Diagnostic Ultrasound System Series, Affiniti Diagnostic Ultrasou",sparq
+ICSMA-20-343-01,3.0T Signa Hdxt,K253780,SIGNA Bolt,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K253779,SIGNA Sprint Select,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K251399,SIGNA Sprint,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K250379,SIGNA Prime Elite,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K241242,SIGNA MAGNUS,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K233728,SIGNA Champion,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K223439,SIGNA Victor,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K213603,SIGNA Artist Evo,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K213668,SIGNA Hero,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K211980,SIGNA Prime,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K211118,SIGNA 7.0T,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K201615,SIGNA 7.0T,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K202238,SIGNA Artist,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K193282,SIGNA Premier,signa
+ICSMA-20-343-01,3.0T Signa Hdxt,K183231,SIGNA Premier,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K253780,SIGNA Bolt,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K253779,SIGNA Sprint Select,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K251399,SIGNA Sprint,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K250379,SIGNA Prime Elite,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K241242,SIGNA MAGNUS,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K233728,SIGNA Champion,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K223439,SIGNA Victor,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K213603,SIGNA Artist Evo,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K213668,SIGNA Hero,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K211980,SIGNA Prime,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K211118,SIGNA 7.0T,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K201615,SIGNA 7.0T,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K202238,SIGNA Artist,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K193282,SIGNA Premier,signa
+ICSMA-20-343-01,3.0T Signa HDXx,K183231,SIGNA Premier,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K253780,SIGNA Bolt,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K253779,SIGNA Sprint Select,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K251399,SIGNA Sprint,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K250379,SIGNA Prime Elite,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K241242,SIGNA MAGNUS,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K233728,SIGNA Champion,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K223439,SIGNA Victor,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K213603,SIGNA Artist Evo,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K213668,SIGNA Hero,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K211980,SIGNA Prime,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K211118,SIGNA 7.0T,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K201615,SIGNA 7.0T,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K202238,SIGNA Artist,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K193282,SIGNA Premier,signa
+ICSMA-20-343-01,1.5T Signa Hdx,K183231,SIGNA Premier,signa
+ICSMA-20-343-01,Signa Hdi,K253780,SIGNA Bolt,signa
+ICSMA-20-343-01,Signa Hdi,K253779,SIGNA Sprint Select,signa
+ICSMA-20-343-01,Signa Hdi,K251399,SIGNA Sprint,signa
+ICSMA-20-343-01,Signa Hdi,K250379,SIGNA Prime Elite,signa
+ICSMA-20-343-01,Signa Hdi,K241242,SIGNA MAGNUS,signa
+ICSMA-20-343-01,Signa Hdi,K233728,SIGNA Champion,signa
+ICSMA-20-343-01,Signa Hdi,K223439,SIGNA Victor,signa
+ICSMA-20-343-01,Signa Hdi,K213603,SIGNA Artist Evo,signa
+ICSMA-20-343-01,Signa Hdi,K213668,SIGNA Hero,signa
+ICSMA-20-343-01,Signa Hdi,K211980,SIGNA Prime,signa
+ICSMA-20-343-01,Signa Hdi,K211118,SIGNA 7.0T,signa
+ICSMA-20-343-01,Signa Hdi,K201615,SIGNA 7.0T,signa
+ICSMA-20-343-01,Signa Hdi,K202238,SIGNA Artist,signa
+ICSMA-20-343-01,Signa Hdi,K193282,SIGNA Premier,signa
+ICSMA-20-343-01,Signa Hdi,K183231,SIGNA Premier,signa
+ICSMA-20-343-01,Signa VIBRANT,K253780,SIGNA Bolt,signa
+ICSMA-20-343-01,Signa VIBRANT,K253779,SIGNA Sprint Select,signa
+ICSMA-20-343-01,Signa VIBRANT,K251399,SIGNA Sprint,signa
+ICSMA-20-343-01,Signa VIBRANT,K250379,SIGNA Prime Elite,signa
+ICSMA-20-343-01,Signa VIBRANT,K241242,SIGNA MAGNUS,signa
+ICSMA-20-343-01,Signa VIBRANT,K233728,SIGNA Champion,signa
+ICSMA-20-343-01,Signa VIBRANT,K223439,SIGNA Victor,signa
+ICSMA-20-343-01,Signa VIBRANT,K213603,SIGNA Artist Evo,signa
+ICSMA-20-343-01,Signa VIBRANT,K213668,SIGNA Hero,signa
+ICSMA-20-343-01,Signa VIBRANT,K211980,SIGNA Prime,signa
+ICSMA-20-343-01,Signa VIBRANT,K211118,SIGNA 7.0T,signa
+ICSMA-20-343-01,Signa VIBRANT,K201615,SIGNA 7.0T,signa
+ICSMA-20-343-01,Signa VIBRANT,K202238,SIGNA Artist,signa
+ICSMA-20-343-01,Signa VIBRANT,K193282,SIGNA Premier,signa
+ICSMA-20-343-01,Signa VIBRANT,K183231,SIGNA Premier,signa
+ICSMA-20-343-01,LOGIQ 5,K261835,LOGIQ Focus,logiq
+ICSMA-20-343-01,LOGIQ 5,K260673,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ,logiq
+ICSMA-20-343-01,LOGIQ 5,K253370,LOGIQ Totus,logiq
+ICSMA-20-343-01,LOGIQ 5,K253366,LOGIQ Fortis,logiq
+ICSMA-20-343-01,LOGIQ 5,K251985,LOGIQ E10,logiq
+ICSMA-20-343-01,LOGIQ 5,K251963,LOGIQ E10s,logiq
+ICSMA-20-343-01,LOGIQ 5,K242005,Versana Premier; Versana Premier Lotus; LOGIQ F,logiq
+ICSMA-20-343-01,LOGIQ 5,K232381,LOGIQ Totus,logiq
+ICSMA-20-343-01,LOGIQ 5,K231966,LOGIQ E10,logiq
+ICSMA-20-343-01,LOGIQ 5,K231989,"LOGIQ E10s, LOGIQ Fortis",logiq
+ICSMA-20-343-01,LOGIQ 7,K261835,LOGIQ Focus,logiq
+ICSMA-20-343-01,LOGIQ 7,K260673,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ,logiq
+ICSMA-20-343-01,LOGIQ 7,K253370,LOGIQ Totus,logiq
+ICSMA-20-343-01,LOGIQ 7,K253366,LOGIQ Fortis,logiq
+ICSMA-20-343-01,LOGIQ 7,K251985,LOGIQ E10,logiq
+ICSMA-20-343-01,LOGIQ 7,K251963,LOGIQ E10s,logiq
+ICSMA-20-343-01,LOGIQ 7,K242005,Versana Premier; Versana Premier Lotus; LOGIQ F,logiq
+ICSMA-20-343-01,LOGIQ 7,K232381,LOGIQ Totus,logiq
+ICSMA-20-343-01,LOGIQ 7,K231966,LOGIQ E10,logiq
+ICSMA-20-343-01,LOGIQ 7,K231989,"LOGIQ E10s, LOGIQ Fortis",logiq
+ICSMA-20-343-01,LOGIQ 9,K261835,LOGIQ Focus,logiq
+ICSMA-20-343-01,LOGIQ 9,K260673,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ,logiq
+ICSMA-20-343-01,LOGIQ 9,K253370,LOGIQ Totus,logiq
+ICSMA-20-343-01,LOGIQ 9,K253366,LOGIQ Fortis,logiq
+ICSMA-20-343-01,LOGIQ 9,K251985,LOGIQ E10,logiq
+ICSMA-20-343-01,LOGIQ 9,K251963,LOGIQ E10s,logiq
+ICSMA-20-343-01,LOGIQ 9,K242005,Versana Premier; Versana Premier Lotus; LOGIQ F,logiq
+ICSMA-20-343-01,LOGIQ 9,K232381,LOGIQ Totus,logiq
+ICSMA-20-343-01,LOGIQ 9,K231966,LOGIQ E10,logiq
+ICSMA-20-343-01,LOGIQ 9,K231989,"LOGIQ E10s, LOGIQ Fortis",logiq
+ICSMA-20-343-01,Vivid I,K261313,Vivid Explorer/Vivid Advanced/Vivid Focus,vivid
+ICSMA-20-343-01,Vivid I,K251169,Vivid Pioneer,vivid
+ICSMA-20-343-01,Vivid I,K243628,Vivid T9/Vivid T8,vivid
+ICSMA-20-343-01,Vivid I,K243620,Vivid iq,vivid
+ICSMA-20-343-01,Vivid I,K220882,"Vivid E80, Vivid E90, Vivid E95",vivid
+ICSMA-20-343-01,Vivid I,K221148,Vivid iq,vivid
+ICSMA-20-343-01,Vivid I,K221147,"Vivid T8, Vivid T9",vivid
+ICSMA-20-343-01,Vivid I,K220619,"Vivid S60N, Vivid S70N",vivid
+ICSMA-20-343-01,Vivid I,K200708,Vivid iq,vivid
+ICSMA-20-343-01,Vivid I,K200851,"Vivid T8, Vivid T9",vivid
+ICSMA-20-343-01,Vivid I,K200743,Vivid E80/ Vivid E90/ Vivid E95,vivid
+ICSMA-20-343-01,Vivid I,K200497,"Vivid S60N, Vivid S70N",vivid
+ICSMA-20-343-01,Vivid I,K181685,"Vivid E80, Vivid E90, Vivid E95",vivid
+ICSMA-20-343-01,Vivid 7,K261313,Vivid Explorer/Vivid Advanced/Vivid Focus,vivid
+ICSMA-20-343-01,Vivid 7,K251169,Vivid Pioneer,vivid
+ICSMA-20-343-01,Vivid 7,K243628,Vivid T9/Vivid T8,vivid
+ICSMA-20-343-01,Vivid 7,K243620,Vivid iq,vivid
+ICSMA-20-343-01,Vivid 7,K220882,"Vivid E80, Vivid E90, Vivid E95",vivid
+ICSMA-20-343-01,Vivid 7,K221148,Vivid iq,vivid
+ICSMA-20-343-01,Vivid 7,K221147,"Vivid T8, Vivid T9",vivid
+ICSMA-20-343-01,Vivid 7,K220619,"Vivid S60N, Vivid S70N",vivid
+ICSMA-20-343-01,Vivid 7,K200708,Vivid iq,vivid
+ICSMA-20-343-01,Vivid 7,K200851,"Vivid T8, Vivid T9",vivid
+ICSMA-20-343-01,Vivid 7,K200743,Vivid E80/ Vivid E90/ Vivid E95,vivid
+ICSMA-20-343-01,Vivid 7,K200497,"Vivid S60N, Vivid S70N",vivid
+ICSMA-20-343-01,Vivid 7,K181685,"Vivid E80, Vivid E90, Vivid E95",vivid
+ICSMA-20-343-01,EchoPAC (Turnkey),K261623,EchoPAC Software Only / EchoPAC Plug-in (v211),echopac
+ICSMA-20-343-01,EchoPAC (Turnkey),K251342,EchoPAC Software Only / EchoPAC Plug-in,echopac
+ICSMA-20-343-01,EchoPAC (Turnkey),K220940,"EchoPAC Software Only, EchoPAC Plug-in",echopac
+ICSMA-20-343-01,EchoPAC (Turnkey),K200852,"EchoPAC Software Only, EchoPAC Plug-In",echopac
+ICSMA-20-343-01,Voluson 730,K252328,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,voluson
+ICSMA-20-343-01,Voluson 730,K250543,Voluson Performance 16; Voluson Performance 18,voluson
+ICSMA-20-343-01,Voluson 730,K242168,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,voluson
+ICSMA-20-343-01,Voluson 730,K233692,"Voluson Signature 20, Voluson Signature 18",voluson
+ICSMA-20-343-01,Voluson 730,K231965,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",voluson
+ICSMA-20-343-01,Voluson 730,K230346,Voluson SWIFT; Voluson SWIFT+,voluson
+ICSMA-20-343-01,Voluson 730,K220358,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",voluson
+ICSMA-20-343-01,Voluson 730,K213689,"Voluson P6, Voluson P8",voluson
+ICSMA-20-343-01,Voluson 730,K213642,"Voluson S6, Voluson S8, Voluson S8t, Voluson S10, Voluson S10 Expert",voluson
+ICSMA-20-343-01,Definium 5000,K250788,Definium Tempo Select,definium
+ICSMA-20-343-01,Definium 6000,K250788,Definium Tempo Select,definium
+ICSMA-20-343-01,Definium 8000,K250788,Definium Tempo Select,definium
+ICSMA-20-343-01,Discovery Xr650,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery XR656,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery XR656+,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Precision 500D,K223212,Precision DL,precision
+ICSMA-20-343-01,Precision WDR1,K223212,Precision DL,precision
+ICSMA-20-343-01,BrightSpeed Elite,K250379,SIGNA Prime Elite,elite
+ICSMA-20-343-01,BrightSpeed Elite Select,K253520,"Photonova Spectra, Photonova Spectra Select",select
+ICSMA-20-343-01,BrightSpeed Elite Select,K253779,SIGNA Sprint Select,select
+ICSMA-20-343-01,BrightSpeed Elite Select,K250788,Definium Tempo Select,select
+ICSMA-20-343-01,BrightSpeed Elite Select,K250379,SIGNA Prime Elite,elite
+ICSMA-20-343-01,BrightSpeed Edge Select,K253520,"Photonova Spectra, Photonova Spectra Select",select
+ICSMA-20-343-01,BrightSpeed Edge Select,K253779,SIGNA Sprint Select,select
+ICSMA-20-343-01,BrightSpeed Edge Select,K250788,Definium Tempo Select,select
+ICSMA-20-343-01,Discovery CT590RT,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery CT750HD,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Optima CT680 Expert,K252328,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,expert
+ICSMA-20-343-01,Optima CT680 Expert,K242168,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,expert
+ICSMA-20-343-01,Optima CT680 Expert,K231965,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",expert
+ICSMA-20-343-01,Optima CT680 Expert,K220358,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",expert
+ICSMA-20-343-01,Optima CT680 Expert,K213642,"Voluson S6, Voluson S8, Voluson S8t, Voluson S10, Voluson S10 Expert",expert
+ICSMA-20-343-01,Revolution EVO,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution EVO,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution EVO,K213603,SIGNA Artist Evo,evo
+ICSMA-20-343-01,Revolution EVO,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution EVO,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution HD,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution HD,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution HD,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution HD,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution HACT,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution HACT,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution HACT,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution HACT,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution ACTs,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution ACTs,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution ACTs,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution ACTs,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution CT,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution CT,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution CT,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution CT,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution Discover CT,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution Discover CT,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution Discover CT,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution Discover CT,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution Frontier,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution Frontier,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution Frontier,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution Frontier,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution Frontier ES,K250941,Revolution Vibe,revolution
+ICSMA-20-343-01,Revolution Frontier ES,K233749,Revolution Ascend Sliding,revolution
+ICSMA-20-343-01,Revolution Frontier ES,K213938,Revolution Ascend,revolution
+ICSMA-20-343-01,Revolution Frontier ES,K203169,Revolution Ascend,revolution
+ICSMA-20-343-01,Discovery NM 630,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM 750b,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM D530c,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM/CT D570c,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM/CT 670,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM830,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM/CT 860,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM/CT 850,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery NM/CT 870,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery MI MI DR,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Discovery IQ,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,Xeleris,K221680,Xeleris V Processing and Review System,xeleris
+ICSMA-20-343-01,Xeleris,K201103,Xeleris V Processing and Review Systems,xeleris
+ICSMA-20-343-01,PET Discovery IQ,K211846,Discovery MI Gen2,discovery
+ICSMA-20-343-01,PET Discovery IQ upgrade,K211846,Discovery MI Gen2,discovery
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K261623,EchoPAC Software Only / EchoPAC Plug-in (v211),echopac
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K261313,Vivid Explorer/Vivid Advanced/Vivid Focus,vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K251342,EchoPAC Software Only / EchoPAC Plug-in,echopac
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K251169,Vivid Pioneer,vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K243628,Vivid T9/Vivid T8,vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K243620,Vivid iq,vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K220940,"EchoPAC Software Only, EchoPAC Plug-in",echopac
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K220882,"Vivid E80, Vivid E90, Vivid E95",vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K221148,Vivid iq,vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K221147,"Vivid T8, Vivid T9",vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K220619,"Vivid S60N, Vivid S70N",vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K200852,"EchoPAC Software Only, EchoPAC Plug-In",echopac
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K200708,Vivid iq,vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K200851,"Vivid T8, Vivid T9",vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K200743,Vivid E80/ Vivid E90/ Vivid E95,vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K200497,"Vivid S60N, Vivid S70N",vivid
+ICSMA-20-049-02,"Vivid products, not including EchoPAC",K181685,"Vivid E80, Vivid E90, Vivid E95",vivid
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K261835,LOGIQ Focus,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K260673,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K253370,LOGIQ Totus,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K253366,LOGIQ Fortis,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K251985,LOGIQ E10,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K251963,LOGIQ E10s,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K242005,Versana Premier; Versana Premier Lotus; LOGIQ F,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K232381,LOGIQ Totus,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K231966,LOGIQ E10,logiq
+ICSMA-20-049-02,"LOGIQ, not including LOGIQ 100 Pro",K231989,"LOGIQ E10s, LOGIQ Fortis",logiq
+ICSMA-20-049-02,"Voluson, not including ImageVault",K252328,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K250543,Voluson Performance 16; Voluson Performance 18,voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K242168,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K233692,"Voluson Signature 20, Voluson Signature 18",voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K231965,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K230346,Voluson SWIFT; Voluson SWIFT+,voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K220358,"Voluson Expert 22, Voluson Expert 20, Voluson Expert 18",voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K213689,"Voluson P6, Voluson P8",voluson
+ICSMA-20-049-02,"Voluson, not including ImageVault",K213642,"Voluson S6, Voluson S8, Voluson S8t, Voluson S10, Voluson S10 Expert",voluson
+ICSMA-20-049-02,Versana Essential,K242005,Versana Premier; Versana Premier Lotus; LOGIQ F,versana
+ICSMA-20-049-02,Versana Essential,K220446,Versana Balance,versana
+ICSMA-20-049-02,Versana Essential,K210438,Versana Premier,versana
+ICSMA-20-049-02,"Invenia ABUS Scan station, not including VScan product line",K250087,Vscan Air,vscan
+ICSMA-20-049-02,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",K261668,Venue Go,venue
+ICSMA-20-049-02,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",K251322,Venue; Venue Go; Venue Fit; Venue Sprint,venue
+ICSMA-20-049-02,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",K220851,Venue,venue
+ICSMA-20-049-02,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",K220848,Venue Fit,venue
+ICSMA-20-049-02,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",K220800,Venue Go,venue
+ICSMA-20-049-02,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",K180599,Venue,venue
+ICSMA-18-058-01,29901 Encore Programmer,K230553,"LINQ II Insertable Cardiac Monitor, CareLink SmartSync LINQ II ICM App",carelink
+ICSMA-18-058-01,2090 CareLink Programmer,K230553,"LINQ II Insertable Cardiac Monitor, CareLink SmartSync LINQ II ICM App",carelink
+ICSMA-18-037-02,Discovery NM530c,K211846,Discovery MI Gen2,discovery
+ICSMA-18-037-02,Discovery NM750b,K211846,Discovery MI Gen2,discovery
+ICSMA-18-037-02,Discovery XR656,K211846,Discovery MI Gen2,discovery
+ICSMA-18-037-02,Discovery XR656 Plus,K211846,Discovery MI Gen2,discovery
+ICSMA-18-037-02,Revolution XQ/i,K250941,Revolution Vibe,revolution
+ICSMA-18-037-02,Revolution XQ/i,K233749,Revolution Ascend Sliding,revolution
+ICSMA-18-037-02,Revolution XQ/i,K213938,Revolution Ascend,revolution
+ICSMA-18-037-02,Revolution XQ/i,K203169,Revolution Ascend,revolution
+ICSMA-18-037-02,Centricity PACS Server,K182419,Centricity Universal Viewer,centricity
+ICSMA-18-037-02,Centricity PACS RA1000,K182419,Centricity Universal Viewer,centricity
+ICSMA-18-037-02,Centricity PACS-IW,K182419,Centricity Universal Viewer,centricity
+ICSMA-18-037-02,Centricity DMS,K182419,Centricity Universal Viewer,centricity
+ICSMA-18-037-02,Discovery VH,K211846,Discovery MI Gen2,discovery
+ICSMA-18-037-02,eNTEGRA 2.0/2.5 Processing and Review Workstation,K221680,Xeleris V Processing and Review System,processing review
+ICSMA-18-037-02,eNTEGRA 2.0/2.5 Processing and Review Workstation,K201103,Xeleris V Processing and Review Systems,processing review
+ICSMA-18-037-02,Precision MP/i,K223212,Precision DL,precision
+ICSMA-18-037-02,Xeleris 1.0,K221680,Xeleris V Processing and Review System,xeleris
+ICSMA-18-037-02,Xeleris 1.0,K201103,Xeleris V Processing and Review Systems,xeleris
+ICSMA-18-037-02,Xeleris 1.1,K221680,Xeleris V Processing and Review System,xeleris
+ICSMA-18-037-02,Xeleris 1.1,K201103,Xeleris V Processing and Review Systems,xeleris
+ICSMA-18-037-02,Xeleris 2.1,K221680,Xeleris V Processing and Review System,xeleris
+ICSMA-18-037-02,Xeleris 2.1,K201103,Xeleris V Processing and Review Systems,xeleris
+ICSMA-18-037-02,Xeleris 3.0,K221680,Xeleris V Processing and Review System,xeleris
+ICSMA-18-037-02,Xeleris 3.0,K201103,Xeleris V Processing and Review Systems,xeleris
+ICSMA-18-037-02,Xeleris 3.1,K221680,Xeleris V Processing and Review System,xeleris
+ICSMA-18-037-02,Xeleris 3.1,K201103,Xeleris V Processing and Review Systems,xeleris
+ICSMA-18-347-01,CareLink 9790 Programmer,K230553,"LINQ II Insertable Cardiac Monitor, CareLink SmartSync LINQ II ICM App",carelink
+ICSMA-18-347-01,29901 Encore Programmer,K230553,"LINQ II Insertable Cardiac Monitor, CareLink SmartSync LINQ II ICM App",carelink
+ICSMA-18-347-01,CareLink 2090 Programmer,K230553,"LINQ II Insertable Cardiac Monitor, CareLink SmartSync LINQ II ICM App",carelink
+ICSMA-17-215-02,Siemens PET/CT Systems Windows 7-Based,K193248,"Biograph Vision, Biograph mCT Family of PET/CTs",pet
+ICSMA-17-215-01,Siemens PET/CT Systems Windows XP-Based,K193248,"Biograph Vision, Biograph mCT Family of PET/CTs",pet
+ICSMA-17-009-01A,Inductive models EX1100,K251221,Assert-IQ  (DM5000); Assert-IQ (DM5300); Assert-IQ (DM5500); Merlin.ne,merlin
+ICSMA-17-009-01A,Inductive models EX1100 with MerlinOnDemand capability,K251221,Assert-IQ  (DM5000); Assert-IQ (DM5300); Assert-IQ (DM5500); Merlin.ne,merlin
+ICSMA-17-009-01A,RF models EX1150,K251221,Assert-IQ  (DM5000); Assert-IQ (DM5300); Assert-IQ (DM5500); Merlin.ne,merlin
+ICSMA-25-100-01,INFINITT PACS System Manager,K172803,Infinitt PACS 7.0,pacs
+ICSMA-25-233-01,Synapse Mobility,K261713,Synapse PACS (7.6.0),synapse
+ICSMA-25-233-01,Synapse Mobility,K254075,Synapse Lung Nodule AI,synapse
+ICSMA-25-233-01,Synapse Mobility,K254189,Synapse 3D Base Tools (V7.2),synapse
+ICSMA-25-233-01,Synapse Mobility,K243647,Synapse PACS (7.5),synapse
+ICSMA-25-233-01,Synapse Mobility,K243762,Synapse 3D Base Tools (V7.0),synapse
+ICSMA-25-233-01,Synapse Mobility,K203103,"Synapse 3D, Synapse 3D Base Tools v6.1",synapse
+ICSMA-21-084-01,Gemini PET/CT Family,K211764,Vereos PET/CT,pet

@@ -1,0 +1,88 @@
+submission,advisory,level,why,device,company,decision_date,n_reports
+K262548,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Inspira Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,"Philips Ultrasound, LLC",2026-09-25,0
+K261313,ICSMA-20-049-02,family,whole family named; decided after last revision,Vivid Explorer/Vivid Advanced/Vivid Focus,GE Medical Systems Ultrasound and Primary Care Diagnostics,2026-09-02,0
+K261668,ICSMA-20-049-02,family,whole family named; decided after last revision,Venue Go,"GE Medical Systems Ultrasound and Primary care Diagnostics, LLC",2026-08-07,0
+K261835,ICSMA-20-049-02,family,whole family named; decided after last revision,LOGIQ Focus,GE Medical Systems Ultrasound and Primary Care Diagnostics,2026-07-30,0
+K261211,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,Philips EPIQ Series Diagnostic Ultrasound System; Philips Affiniti Series Diagnostic Ultrasound System,"Philips Ultrasound, LLC",2026-07-27,0
+K260123,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System,"Philips Ultrasound, LLC",2026-05-27,0
+K260680,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems,"Philips Ultrasound, LLC",2026-05-27,0
+K253595,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,"EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic Ultrasound System","Philips Ultrasound, LLC",2026-03-27,0
+K260673,ICSMA-20-049-02,family,whole family named; decided after last revision,LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ Vita Power; LOGIQ S20; LOGIQ S20 Pro; LOGIQ S20 Express; LOGIQ S20 Plus; LOGIQ S20 Power,GE Medical Systems Ultrasound and Primary Care Diagnostics,2026-03-24,0
+K253780,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Bolt,"Ge Medical Systems, LLC",2026-02-06,0
+K253779,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Sprint Select,"Ge Medical Systems, LLC",2026-02-05,0
+K253370,ICSMA-20-049-02,family,whole family named; decided after last revision,LOGIQ Totus,GE Medical Systems Ultrasound and Primary Care Diagnostics,2026-01-08,0
+K253366,ICSMA-20-049-02,family,whole family named; decided after last revision,LOGIQ Fortis,GE Medical Systems Ultrasound and Primary Care Diagnostics,2026-01-07,0
+K252328,ICSMA-20-049-02,family,whole family named; decided after last revision,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,Ge Medical Systems Ultrasound and Primary Care Diagnostics,2025-11-24,0
+K251985,ICSMA-20-049-02,family,whole family named; decided after last revision,LOGIQ E10,Ge Medical Systems Ultrasound and Primary Care Diagnostics,2025-10-29,0
+K251963,ICSMA-20-049-02,family,whole family named; decided after last revision,LOGIQ E10s,Ge Medical Systems Ultrasound and Primary Care Diagnostics,2025-10-29,0
+K251651,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,"Philips Ultrasound, LLC",2025-10-09,5
+K251399,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Sprint,"GE Medical Systems, LLC",2025-09-11,0
+K250788,ICSMA-20-343-01,family,sibling models of the family are named,Definium Tempo Select,"GE Hualun Medical Systems Co., Ltd",2025-08-28,0
+K250941,ICSMA-20-343-01,family,sibling models of the family are named,Revolution Vibe,"GE Medical Systems, LLC",2025-08-01,0
+K251322,ICSMA-20-049-02,family,whole family named; decided after last revision,Venue; Venue Go; Venue Fit; Venue Sprint,"GE Medical Systems Ultrasound and Primary care Diagnostics,",2025-07-25,0
+K251455,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2025-07-24,2
+K251169,ICSMA-20-049-02,family,whole family named; decided after last revision,Vivid Pioneer,GE Medical Systems Ultrasound and Primary Care Diagnostics,2025-07-10,0
+K250886,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems,Philips Ultrasound LLC,2025-06-18,0
+K250543,ICSMA-20-049-02,family,whole family named; decided after last revision,Voluson Performance 16; Voluson Performance 18,GE Medical Systems Ultrasound and Primary care Diagnostics,2025-05-29,0
+K243793,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2025-05-21,0
+K251110,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems,Philips Ultrasound LLC,2025-05-09,0
+K250177,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2025-04-10,0
+K250379,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Prime Elite,"GE Medical Systems, LLC",2025-03-17,0
+K243628,ICSMA-20-049-02,family,whole family named; decided after last revision,Vivid T9/Vivid T8,GE Medical Systems Ultrasound and Primary Care Diagnostics,2025-02-11,0
+K243620,ICSMA-20-049-02,family,whole family named; decided after last revision,Vivid iq,GE Medical Systems Ultrasound and Primary Care Diagnostics,2025-02-11,0
+K243794,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2025-02-06,0
+K242168,ICSMA-20-049-02,family,whole family named; decided after last revision,Voluson Expert 18; Voluson Expert 20; Voluson Expert 22,GE Medical Systems Ultrasound and Primary care Diagnostics,2024-12-20,0
+K242020,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2024-12-12,0
+K241242,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA MAGNUS,"GE Medical Systems, LLC",2024-10-17,0
+K240980,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2024-10-07,0
+K242005,ICSMA-20-049-02,family,whole family named; decided after last revision,Versana Premier; Versana Premier Lotus; LOGIQ F,GE Medical Systems Ultrasound and Primary Care Diagnostics,2024-10-02,0
+K240850,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems,Philips Ultrasound LLC,2024-04-24,0
+K233692,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Voluson Signature 20, Voluson Signature 18","GE Medical Systems Ultrasound and Primary care Diagnostics,",2024-03-07,0
+K233692,ICSMA-20-343-01,family,sibling models of the family are named,"Voluson Signature 20, Voluson Signature 18","GE Medical Systems Ultrasound and Primary care Diagnostics,",2024-03-07,0
+K233749,ICSMA-20-343-01,family,sibling models of the family are named,Revolution Ascend Sliding,"GE Hangwei Medical Systems Co., Ltd.",2024-02-22,0
+K233788,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,"EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic Ultrasound System",Philips Ultrasound LLC,2024-02-13,0
+K233728,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Champion,GE Healthcare (Tianjin) Company Limited,2024-01-19,0
+K232381,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",LOGIQ Totus,"GE Medical Systems Ultrasound and Primary care Diagnostics,",2023-12-07,0
+K233545,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2023-11-30,0
+K231966,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",LOGIQ E10,"GE Medical Systems Ultrasound and Primary care Diagnostics,",2023-11-07,0
+K231989,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","LOGIQ E10s, LOGIQ Fortis","GE Medical Systems Ultrasound and Primary Care Diagnostic,",2023-11-07,0
+K231965,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Voluson Expert 22, Voluson Expert 20, Voluson Expert 18","GE Medical Systems Ultrasound and Primary Care Diagnostics,",2023-10-30,0
+K230346,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Voluson SWIFT; Voluson SWIFT+,"GE Medical Systems Ultrasound & Primary Care Diagnostic, LLC",2023-06-20,257
+K231190,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,EPIQ Series Diagnostic Ultrasound System,Philips Ultrasound LLC,2023-05-12,6
+K221680,ICSMA-20-343-01,family,"Xeleris, all versions",Xeleris V Processing and Review System,GE Healthcare,2023-03-01,0
+K223439,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Victor,GE Healthcare (Tianjin) Company Limited,2023-02-13,1
+K220882,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Vivid E80, Vivid E90, Vivid E95",GE Medical Systems Ultrasound and,2022-07-22,1
+K221148,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Vivid iq,GE Medical Systems Ultrasound & Primary Care Diagnostics LLC,2022-07-18,0
+K221147,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Vivid T8, Vivid T9","GE Medical Systems Ultrasound and Primary Care Diagnostics,",2022-07-18,0
+K220619,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Vivid S60N, Vivid S70N","GE Medical Systems Ultrasound and Primary Care Diagnostics,",2022-07-15,0
+K220851,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Venue,GE Medical Systems,2022-06-27,1
+K220848,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Venue Fit,GE Medical Systems,2022-06-27,0
+K220800,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Venue Go,GE Medical Systems Ultrasound and Primary Care Diagnostics,2022-06-21,0
+K220358,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Voluson Expert 22, Voluson Expert 20, Voluson Expert 18","GE Medical Systems Ultrasound and Primary Care Diagnostics,",2022-06-06,0
+K220446,ICSMA-20-049-02,family,"Versana Essential is named, listed model differs",Versana Balance,"GE Medical Systems Ultrasound and Primary Care Diagnostics,",2022-05-11,0
+K213689,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Voluson P6, Voluson P8",GE Healthcare,2022-02-17,137
+K213603,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Artist Evo,GE Healthcare(Tianjin) Company Limited,2022-02-11,0
+K213938,ICSMA-20-343-01,family,sibling models of the family are named,Revolution Ascend,GE Healthcare Japan Corporation,2022-02-04,2
+K213668,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Hero,"GE Healthcare (GE Medical Systems, LLC)",2022-01-20,1
+K211980,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Prime,GE Healthcare (Tianjin) Company Limited,2022-01-16,1
+K213642,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Voluson S6, Voluson S8, Voluson S8t, Voluson S10, Voluson S10 Expert",GE Healthcare,2022-01-13,202
+K212704,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,"Philips EPIQ Diagnostic Ultrasound System, Philips Affiniti Diagnostic Ultrasound System",Philips Medical Systems,2021-09-24,1
+K210438,ICSMA-20-049-02,family,"Versana Essential is named, listed model differs",Versana Premier,"GE Medical Systems Ultrasound and Primary Care Diagnostics,",2021-09-10,0
+K211597,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,"EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic Ultrasound System",Philips Medical Systems,2021-09-08,1
+K211846,ICSMA-20-343-01,family,sibling models of the family are named,Discovery MI Gen2,"GE Medical Systems, LLC.",2021-08-20,1
+K211118,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA 7.0T,"GE Medical Systems, LLC",2021-05-13,0
+K203169,ICSMA-20-343-01,family,sibling models of the family are named,Revolution Ascend,GE Healthcare Japan Corporation,2020-11-20,0
+K201615,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA 7.0T,"GE Medical Systems, LLC",2020-10-15,0
+K201103,ICSMA-20-343-01,in scope,"Xeleris, all versions",Xeleris V Processing and Review Systems,GE Healthcare,2020-09-25,0
+K200708,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Vivid iq,GE Medical Systems Ultrasound and,2020-09-09,0
+K200851,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Vivid T8, Vivid T9",GE Medical Systems Ultrasound and Primary Care Diagnostics,2020-09-09,0
+K202238,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Artist,GE Healthcare (Tianjin) Company Limited,2020-09-04,5
+K200743,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Vivid E80/ Vivid E90/ Vivid E95,GE Medical Systems Ultrasound and,2020-07-23,0
+K200497,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Vivid S60N, Vivid S70N",GE Medical Systems Ultrasound and Primary Care Diagnostics,2020-07-16,1
+K201012,ICSMA-20-177-01,family,EPIQ/Affiniti up to VM5.0; listed version not public,"EPIQ Diagnostic Ultrasound System Series, Affiniti Diagnostic Ultrasound System Series, CX50 Diagnostic Ultrasound System, Sparq Diagnostic Ultrasound System, Lumify Diagnostic Ultrasound System","Philips Ultrasound, Inc.",2020-05-01,2
+K193282,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Premier,"GE Healthcare (GE Medical Systems, LLC)",2020-04-10,3
+K183231,ICSMA-20-343-01,family,sibling models of the family are named,SIGNA Premier,"GE Medical Systems, LLC",2019-01-18,0
+K181685,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision","Vivid E80, Vivid E90, Vivid E95","GE Medical Systems Ultrasound and Primary Care Diagnostics,",2018-10-25,3
+K180599,ICSMA-20-049-02,in scope,"whole family, all versions; decided before last revision",Venue,"GE Medical Systems Ultrasound and Primary Care Diagnostics,",2018-05-02,3
+K172803,ICSMA-25-100-01,family,System Manager component,Infinitt PACS 7.0,"Infinitt Healthcare Co.,Ltd.",2017-10-27,0
+K150817,ICSMA-25-058-01,family,phone app and server of the same product line,Dario Blood Glucose Monitoring System,LabStyle Innovations Ltd.,2015-12-21,553

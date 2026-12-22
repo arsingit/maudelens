@@ -1,0 +1,24 @@
+{
+ "lookup_random": {
+  "all": 0.971,
+  "cap": 0.914
+ },
+ "n_unique": 1999,
+ "unique_random": {
+  "all": 0.978,
+  "cap": 0.933
+ },
+ "unique_device": {
+  "all": 0.488,
+  "cap": 0.483
+ },
+ "unique_vendor": {
+  "all": 0.468,
+  "cap": 0.199
+ },
+ "devices_one_sided": 99,
+ "ge10": {
+  "n": 30,
+  "over90_or_under10": 24
+ }
+}

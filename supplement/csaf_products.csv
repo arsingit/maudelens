@@ -1,0 +1,712 @@
+id,vendor,product,version
+ICSMA-19-190-01,General Electric (GE),GE Aespire,7100 | 7900 | 100 | Protiva Carestation View
+ICSMA-19-190-01,General Electric (GE),GE Aestiva,7100 | 7900 MRI
+ICSMA-19-190-01,General Electric (GE),GE Carestation,620 | 650 | 650c
+ICSMA-19-190-01,General Electric (GE),GE Aisys,CS2  Avance | Amingo | Avance CS2
+ICSMA-19-318-01,Philips,IntelliBridge EC80 Hub,vers:all/*
+ICSMA-19-318-01,Philips,IntelliBridge EC40 Hub,vers:all/*
+ICSMA-19-022-01,Dräger,Delta XL,vers:all/*
+ICSMA-19-022-01,Dräger,Kappa,vers:all/*
+ICSMA-19-022-01,Dräger,Infinity Delta,vers:all/*
+ICSMA-19-022-01,Dräger,Infinity Explorer C700,vers:all/*
+ICSMA-19-192-01,Philips,Holter 2010 Plus,vers:all/*
+ICSMA-19-311-02,Medtronic,Valleylab FX8 Energy Platform (VLFX8GEN) software,<= 1.0.0
+ICSMA-19-311-02,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN) software,<= 4.0.0
+ICSMA-19-311-02,Medtronic,Valleylab Exchange Client,<= 3.4
+ICSMA-19-311-01,Medtronic,Valleylab LS10 Energy Platform (VLLS10GEN),<= 1.20.2
+ICSMA-19-311-01,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN),<= 2.1.0
+ICSMA-19-311-01,Medtronic,Valleylab FT10 Energy Platform (VLFT10GEN),<= 2.0.3
+ICSMA-19-241-02,Philips,Philips HDI 4000 Ultrasound Systems,"* running on old, unsupported operating systems such as Windows 2000"
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 522K/722K pumps,vers:all/*
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 515/715 pumps,vers:all/*
+ICSMA-19-178-01,Medtronic,MiniMed 508 pump,vers:all/*
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 712E pump,vers:all/*
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm Veo 554/754 pumps,<= 2.6A
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 522/722 pumps,vers:all/*
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm Veo 554CM and 754CM models only,<= 2.7A
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 523K/723K pumps,<= 2.4A
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 523/723 pumps,<= 2.4A
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 511 pump,vers:all/*
+ICSMA-19-178-01,Medtronic,MiniMed Paradigm 512/712 pumps,vers:all/*
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation Alaris GS,2.3.6 and  below
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation,1.1.6
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation,1.1.5
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation Alaris GH,2.3.6 and  below
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation Alaris CC,2.3.6 and  below
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation,1.3.1 Build 13
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation,1.1.3 MR Build 11
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation Alaris TIVA,2.3.6 and  below
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation,1.0.13
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation,1.3.0 Build 14
+ICSMA-19-164-01,"Becton, Dickinson and Company (BD)",Alaris Gateway Workstation,1.1.3 Build 10
+ICSMA-19-120-01,Philips,Tasy EMR,<= 3.01.1744
+ICSMA-19-120-01,Philips,Tasy WebPortal,<= 3.02.1757
+ICSMA-19-353-01,Philips,Pulsera (718095) and Endura (718075),with wireless option (shipped between 26-June-2017 through 07-August 2018)
+ICSMA-19-353-01,Philips,Veradius Unity (718132),with ViewForum option (shipped between 2016-August 2018)
+ICSMA-19-353-01,Philips,Veradius Unity (718132),with wireless option (shipped between 2016-August 2018)
+ICSMA-19-353-01,Philips,Pulsera (718095) and Endura (718075),with ViewForum option (shipped between 26-June-2017 through 07-August 2018)
+ICSMA-19-255-01,Philips,IntelliVue MP monitors MX800/700/600 ((865240/41/42) WLAN,"Version B, Firmware A.01.09, Part #: N/A (Replaced by Version C)"
+ICSMA-19-255-01,Philips,IntelliVue MP monitors MP2/X2 (M8102A/M3002A) WLAN,"Version B, Firmware A.01.09, Part #: N/A (Replaced by Version C)"
+ICSMA-19-255-01,Philips,IntelliVue MP monitors MP5/5SC (M8105A/5AS) WLAN,"Version A, Firmware A.03.09, Part #: M8096-67501"
+ICSMA-19-255-01,Philips,IntelliVue MP monitors MP20-MP90 (M8001A/2A/3A/4A/5A/7A/8A/10A) WLAN,"Version A, Firmware A.03.09"
+ICSMA-19-080-01,Medtronic,MyCareLink Monitor,24950 | 24952
+ICSMA-19-080-01,Medtronic,Brava CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Amplia CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,CareLink Monitor,2490C
+ICSMA-19-080-01,Medtronic,CareLink 2090 Programmer,vers:all/*
+ICSMA-19-080-01,Medtronic,Concerto CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Evera ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Mirro ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Virtuoso II ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Concerto II CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Visia AF ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Mirro MRI ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Viva CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Virtuoso ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Claria CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Secura ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Primo ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Consulta CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Protecta ICD and CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Maximo II CRT-D and ICD,vers:all/*
+ICSMA-19-080-01,Medtronic,Compia CRT-D,vers:all/*
+ICSMA-19-080-01,Medtronic,Nayamed ND ICD,vers:all/*
+ICSMA-19-248-01,"Becton, Dickinson and Company (BD)",Pyxis ES,>= 1.3.4 | < 1.5.3
+ICSMA-19-248-01,"Becton, Dickinson and Company (BD)",Pyxis Enterprise Server with Windows Server,>= 4.4 | <= 4.12
+ICSMA-19-029-02,"Becton, Dickinson and Company (BD)",FACSLyric IVD,Windows 10 Professional Operating System U.S. release
+ICSMA-19-029-02,"Becton, Dickinson and Company (BD)",FACSLyric Research Use Only,"Windows 10 Professional Operating System, U.S. and Malaysian Releases, between November 2017 and November 2018"
+ICSMA-19-297-01,Philips,IntelliSpace Perinatal,<= K
+ICSMA-19-029-01,Stryker,S3 MedSurg Bed (enabled with iBed Wireless),3002 S3 | 3005 S3
+ICSMA-19-029-01,Stryker,Secure II MedSurg Bed (enabled with iBed Wireless),3002
+ICSMA-19-029-01,Stryker,InTouch ICU Bed (enabled with Bed Wireless),2131 and 2141
+ICSMA-19-241-01,Change Healthcare,Change Healthcare Cardiology,14.1.x
+ICSMA-19-241-01,Change Healthcare,Horizon Cardiology,12.x
+ICSMA-19-241-01,Change Healthcare,McKesson Cardiology,14.x
+ICSMA-19-241-01,Change Healthcare,McKesson Cardiology,13.x
+ICSMA-19-241-01,Change Healthcare,Horizon Cardiology,<= 11.x
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",Ipnet TCP/IP Stack,vers:all/*
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",OSE,4
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",OSE,5
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",INTEGRITY RTOS,>= 2003 | <= 2006
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River","VxWorks under CURRENT support (6.9.4.11, Vx7 SR540, Vx7 SR610)",vers:all/*
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",Advanced Networking Technology (ANT),vers:all/*
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",VxWorks,<= 6.5
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",VxWorks bootrom network stack,vers:all/*
+ICSMA-19-274-01,"ENEA, Green Hills Software, ITRON, IP Infusion, and Wind River",VxWorks,653 MCE 3.x
+ICSMA-19-113-01,Fujifilm,FCR XC-2,CR-IR 357
+ICSMA-19-113-01,Fujifilm,FCR Capsula X,CR-IR 357
+ICSMA-19-113-01,Fujifilm,FCR Carbon X,CR-IR 357
+ICSMA-23-194-01,"Becton, Dickinson and Company (BD)",BD Alaris Point-of-Care Unit (PCU) Model 8015,<=12.1.3
+ICSMA-23-194-01,"Becton, Dickinson and Company (BD)",BD Alaris Guardrails Editor,<=12.1.2
+ICSMA-23-194-01,"Becton, Dickinson and Company (BD)",BD Alaris Guardrails Editor,12.1.3
+ICSMA-23-194-01,"Becton, Dickinson and Company (BD)",BD Alaris Systems Manager,<=12.3
+ICSMA-23-194-01,"Becton, Dickinson and Company (BD)",CQI Reporter,<=10.17
+ICSMA-23-194-01,"Becton, Dickinson and Company (BD)",Calculation Services,<=1.0
+ICSMA-23-285-02,Santesoft,Sante FFT Imaging,<=1.4.0
+ICSMA-23-331-01,"Becton, Dickinson and Company (BD)","BD FACSChorus (HP Z2 G9 workstation, shipped with FACSDiscover S8 Cell Sorter)",5.0|5.1
+ICSMA-23-331-01,"Becton, Dickinson and Company (BD)","BD FACSChorus (HP Z2 G5 workstation, shipped with FACSMelody Cell Sorter)",3.0|3.1
+ICSMA-23-117-01,Illumina,iScan Control Software,4.0.0
+ICSMA-23-117-01,Illumina,iScan Control Software,4.0.5
+ICSMA-23-117-01,Illumina,iSeq 100,vers:all/*
+ICSMA-23-117-01,Illumina,MiniSeq Control Software,>= 2.0
+ICSMA-23-117-01,Illumina,MiSeq Control Software,4.0
+ICSMA-23-117-01,Illumina,MiSeqDx Operating Software,>= 4.0.1
+ICSMA-23-117-01,Illumina,NextSeq 500/550 Control Software,4.0
+ICSMA-23-117-01,Illumina,NextSeq 550Dx Control Software,4.0
+ICSMA-23-117-01,Illumina,NextSeq 550Dx Operating Software,>= 1.0.0  | <= 1.3.1
+ICSMA-23-117-01,Illumina,NextSeq 550Dx Operating Software,>= 1.3.3
+ICSMA-23-117-01,Illumina,NextSeq 1000/2000 Control Software,<= 1.4.1
+ICSMA-23-117-01,Illumina,NovaSeq 6000 Control Software,<= 1.7
+ICSMA-23-117-01,Illumina,NovaSeq Control Software,1.8
+ICSMA-23-061-01,Medtronic ,Micro Clinician,A51200
+ICSMA-23-061-01,Medtronic ,InterStim X Clinician,A51300
+ICSMA-23-248-01,Softneta,MedDream PACS,<= 7.2.8.810
+ICSMA-23-047-01,"Becton, Dickinson and Company (BD)",Alaris Infusion Central software,>= 1.1 | <= 1.3.2
+ICSMA-23-103-01,B. Braun Melsungen AG,Battery pack SP with WIFI,053L000091 (global) / 054U000091 (U.S.) and 053L000092 (global) / 054U000092 (U.S.)
+ICSMA-23-285-01,Santesoft,Sante DICOM Viewer Pro,<=12.2.4
+ICSMA-23-180-01,Medtronic,Paceart Optima,<= 1.11
+ICSMA-20-261-01,Philips,Clinical Collaboration Platform,<= 12.2.1
+ICSMA-20-196-01,Capsule Technologies,Capsule Technologies SmartLinx Neuron 2,<= 9.0.3
+ICSMA-20-177-01,Philips,Ultrasound ClearVue,<= 3.2
+ICSMA-20-177-01,Philips,Ultrasound Xperius,vers:all/*
+ICSMA-20-177-01,Philips,Ultrasound CX,<= 5.0.2
+ICSMA-20-177-01,Philips,Ultrasound EPIQ/Affiniti,<= VM5.0
+ICSMA-20-177-01,Philips,Ultrasound Sparq,<= 3.0.2
+ICSMA-20-296-01,B. Braun Medical,AP,<= 3.0
+ICSMA-20-170-06,"Becton, Dickinson and Company (BD)",Alaris PC Unit,9.13 | 9.19 | 9.33 | 12.1
+ICSMA-20-212-01,Philips,DreamMapper,<= 2.24
+ICSMA-20-254-01,Philips,Patient Information Center iX (PICiX),B.02
+ICSMA-20-254-01,Philips,Patient Information Center iX (PICiX),C.02
+ICSMA-20-254-01,Philips,Patient Information Center iX (PICiX),C.03
+ICSMA-20-254-01,Philips,PerformanceBridge Focal Point,A.01
+ICSMA-20-254-01,Philips,IntelliVue patient monitor MX100,<=N
+ICSMA-20-254-01,Philips,IntelliVue patient monitor MX400-MX850,<=N
+ICSMA-20-254-01,Philips,IntelliVue patient monitor MP2-MP90,<=N
+ICSMA-20-254-01,Philips,IntelliVue X2,<=N
+ICSMA-20-254-01,Philips,IntelliVue X3,<=N
+ICSMA-20-170-01,Baxter,ExactaMix EM2400,1.10 | 1.11 | 1.13 | 1.14
+ICSMA-20-170-01,Baxter,ExactaMix EM1200,1.1 | 1.2 | 1.4 | 1.5
+ICSMA-20-343-01,GE Healthcare,3.0T Signa Hdxt,HD 16 | HD23
+ICSMA-20-343-01,GE Healthcare,3.0T Signa HDXx,HD 16 | HD23
+ICSMA-20-343-01,GE Healthcare,1.5T Brivo MR355,SV20.1 | SV23.0
+ICSMA-20-343-01,GE Healthcare,Optima MR360,SV20.1 | SV23.0
+ICSMA-20-343-01,GE Healthcare,1.5T Signa Hdx,HD 16 | HD23
+ICSMA-20-343-01,GE Healthcare,1.5T Signa Hdx,HD 16 | HD23
+ICSMA-20-343-01,GE Healthcare,Signa Hdi,HD 16 | HD23
+ICSMA-20-343-01,GE Healthcare,Signa VIBRANT,HD 16 | HD23
+ICSMA-20-343-01,GE Healthcare,LOGIQ 5,BT03
+ICSMA-20-343-01,GE Healthcare,LOGIQ 7,BT03 | BT04 | BT06
+ICSMA-20-343-01,GE Healthcare,LOGIQ 9,BT02 | BT03 | BT04 | BT06
+ICSMA-20-343-01,GE Healthcare,Vivid I,BT06
+ICSMA-20-343-01,GE Healthcare,Vivid 7,>=BT02 | <= BT06
+ICSMA-20-343-01,GE Healthcare,EchoPAC (Turnkey),BT06
+ICSMA-20-343-01,GE Healthcare,Image Vault (Turnkey),4.3
+ICSMA-20-343-01,GE Healthcare,Voluson 730,BT05 | BT08
+ICSMA-20-343-01,GE Healthcare,AW,>= 4.0 | <= 4.6
+ICSMA-20-343-01,GE Healthcare,AWS,>= 2.0 | <= 3.0
+ICSMA-20-343-01,GE Healthcare,Innova 2000,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova 3100,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova 4100,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova 2100-IQ,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova 3100-IQ,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova 4100-IQ,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova 212-IQ,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova 313-IQ,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima 320,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CL320i,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CL323i,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CL320,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima 3100,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima IGS 320,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima IGS 330,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova IGS 5x0,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova IGS 6x0,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Innova IGS 7x0,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Brivo XR118,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Brivo XR383,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Brivo XR515,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Brivo XR575,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Definium 5000,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Definium 6000,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Definium 8000,vers:all/*
+ICSMA-20-343-01,GE Healthcare,AMX 700,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery Xr650,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery XR656,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery XR656+,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima XR640,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima XR646,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima XR220amx,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima XR200amx,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Precision 500D,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Precision WDR1,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Seno 200D,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Seno DS,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Essential,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Senographe Pristina,vers:all/*
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite,vers:all/*
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Elite Select,vers:all/*
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Edge,vers:all/*
+ICSMA-20-343-01,GE Healthcare,BrightSpeed Edge Select,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Brivo CT385,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery CT590RT,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery CT750HD,vers:all/*
+ICSMA-20-343-01,GE Healthcare,LightSpeed VCT,vers:all/*
+ICSMA-20-343-01,GE Healthcare,LightSpeed Pro16,vers:all/*
+ICSMA-20-343-01,GE Healthcare,LightSpeed RT16,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima Advance,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT520,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT540,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT660,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT580,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT580RT,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT580W,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT670,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT680 Quantum,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT680 Expert,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima CT680 Professional,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution EVO,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution HD,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution HACT,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution ACTs,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution CT,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution Discover CT,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution Frontier,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Revolution Frontier ES,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Brivio NM 615,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM 630,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM 750b,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM D530c,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM/CT D570c,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM/CT 670,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Infinia,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM830,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM/CT 860,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM/CT 850,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery NM/CT 870,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery MI MI DR,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Discovery IQ,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Optima NM/CT640,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Ventri,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Xeleris,vers:all/*
+ICSMA-20-343-01,GE Healthcare,PET Discovery IQ,vers:all/*
+ICSMA-20-343-01,GE Healthcare,PET Discovery IQ upgrade,vers:all/*
+ICSMA-20-343-01,GE Healthcare,PETrace 800,vers:all/*
+ICSMA-20-343-01,GE Healthcare,GE Imaging and Ultrasound Products,vers:all/*
+ICSMA-20-343-01,GE Healthcare,Alaris PC Unit,vers:all/*
+ICSMA-20-170-05,BIOTRONIK,CardioMessenger II-S T-Line T4APP,2.2
+ICSMA-20-170-05,BIOTRONIK,CardioMessenger II-S GSM T4APP,2.2
+ICSMA-20-184-01,OpenClinic GA,OpenClinic GA,5.09.02
+ICSMA-20-184-01,OpenClinic GA,OpenClinic GA,5.89.05b
+ICSMA-20-049-02,GE Healthcare,"Vivid products, not including EchoPAC",vers:all/*
+ICSMA-20-049-02,GE Healthcare,"LOGIQ, not including LOGIQ 100 Pro",vers:all/*
+ICSMA-20-049-02,GE Healthcare,"Voluson, not including ImageVault",vers:all/*
+ICSMA-20-049-02,GE Healthcare,Versana Essential,vers:all/*
+ICSMA-20-049-02,GE Healthcare,"Invenia ABUS Scan station, not including VScan product line",vers:all/*
+ICSMA-20-049-02,GE Healthcare,"Venue, not including Venue 40 R1-3 and Venue 50 R4-5",vers:all/*
+ICSMA-20-170-03,Baxter,Phoenix Hemodialysis Delivery System,3.36 | 3.40
+ICSMA-20-317-01,"Becton, Dickinson and Company (BD)",Alaris PC Unit Model 8015,<= 9.33.1
+ICSMA-20-317-01,"Becton, Dickinson and Company (BD)",Alaris Systems Manager,<= 4.33
+ICSMA-20-233-01,Philips,SureSigns,<= S4 A.07.107
+ICSMA-20-345-01,Medtronic,Smart Model 25000 Patient Reader,vers:all/*
+ICSMA-20-079-01,Insulet,Omnipod Insulin Management System,UDI/Model/NDC number ZXP425 (10-Pack) | ZXR425 (10-Pack Canada)
+ICSMA-20-079-01,Insulet,Omnipod Insulin Management System,Product ID/Reorder number 19191 | 40160
+ICSMA-20-023-01,General Electric (GE),B450,2.X
+ICSMA-20-023-01,General Electric (GE),B850,2.X
+ICSMA-20-023-01,General Electric (GE),B650,1.X
+ICSMA-20-023-01,General Electric (GE),CARESCAPE Central Station (CSCS),2.X
+ICSMA-20-023-01,General Electric (GE),ApexPro Telemetry Server,<= 4.2
+ICSMA-20-023-01,General Electric (GE),CARESCAPE Telemetry Server,4.3
+ICSMA-20-023-01,General Electric (GE),CARESCAPE Central Station (CSCS),1.X
+ICSMA-20-023-01,General Electric (GE),B850,1.X
+ICSMA-20-023-01,General Electric (GE),CARESCAPE Telemetry Server,<= 4.2
+ICSMA-20-023-01,General Electric (GE),B650,2.X
+ICSMA-20-023-01,General Electric (GE),Clinical Information Center (CIC),4.X | 5.X
+ICSMA-20-049-01,Spacelabs,Windows Server 2003,vers:all/*
+ICSMA-20-049-01,Spacelabs,Windows XP,vers:all/*
+ICSMA-20-049-01,Spacelabs,Windows Server 2008,vers:all/*
+ICSMA-20-049-01,Spacelabs,Xhibit Telemetry Receiver (XTR) Model number 96280,1.0.2
+ICSMA-20-049-01,Spacelabs,Windows 2000,vers:all/*
+ICSMA-20-049-01,Spacelabs,Windows 7,vers:all/*
+ICSMA-20-049-01,Spacelabs,Windows Vista,vers:all/*
+ICSMA-20-049-01,Spacelabs,Windows Server 2003 R2,vers:all/*
+ICSMA-20-049-01,Spacelabs,Windows Server 2008 R2,vers:all/*
+ICSMA-20-049-01,Spacelabs,Arkon (99999),vers:all/*
+ICSMA-20-170-02,Baxter,PrisMax,< 3.x
+ICSMA-20-170-02,Baxter,PrismaFlex,vers:all/*
+ICSMA-20-091-01,"Becton, Dickinson and Company (BD)",Pyxis Anesthesia (PAS) ES System,1.6.1
+ICSMA-20-091-01,"Becton, Dickinson and Company (BD)",Pyxis MedStation ES System,1.6.1
+ICSMA-20-170-04,Baxter,Baxter Spectrum,v8.x model 35700BAX2
+ICSMA-20-170-04,Baxter,Sigma Spectrum LVP,v6.x (with Wireless Battery Modules v9 | v11 | v13 | v14 | v15 | v16 | v16D38 | v17 | v17D19 | >= v20D29 | <= v20D32 | >= v22D24 | <= v22D28)
+ICSMA-20-170-04,Baxter,Sigma Spectrum,v6.x model 35700BAX
+ICSMA-20-170-04,Baxter,Baxter Spectrum LVP,v8.x (with Wireless Battery Modules v17 | v17D19 | >= v20D29 | <= v20D32 | >= v22D24 | <= v22D28)
+ICSMA-20-170-04,Baxter,Baxter Spectrum,v9.x model 35700BAX3
+ICSMA-20-170-04,Baxter,Baxter Spectrum LVP,v9.x (with Wireless Battery Module >= v22D19 | <= v22D28)
+ICSMA-20-296-02,B. Braun Medical,SpaceCom,<= U61 |<= L81
+ICSMA-20-296-02,B. Braun Medical,Battery pack with Wi-Fi,<= U61 |<= L81
+ICSMA-20-296-02,B. Braun Medical,Data module compactplus,A10 | A11
+ICSMA-20-163-01,Philips,IntelliBridge Enterprise system integration with IntelliVue Guardian,IGS
+ICSMA-20-163-01,Philips,IntelliBridge Enterprise system integration with SureSigns,VS4
+ICSMA-20-163-01,Philips,IntelliBridge Enterprise system integration with EarlyVue,VS30
+ICSMA-20-163-01,Philips,IntelliBridge Enterprise (IBE),<= B.12
+ICSMA-18-156-01,Philips,Avalon Fetal/Maternal Monitors FM20/FM30/FM40/FM50,F.0.G.0 | J.3
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MX (MX400-550),Rev J-M | (X3/MX100 for Rev M only)
+ICSMA-18-156-01,Philips,IntelliVue Patient Monitors MP Series (includingMP2/X2/MP30/MP50/MP70/NP90/MX700/800),Rev B-M
+ICSMA-18-058-02,Phillips,IntelliSpace Portal 8.0.x,vers:all/*
+ICSMA-18-058-02,Phillips,IntelliSpace Portal 7.0.x,vers:all/*
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-512 / MMT-712 Paradigm x12
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-523 / MMT-723 Paradigm Revel
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-523(K) / MMT-723(K) Paradigm
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-515 / MMT-715 Paradigm x15
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-551 / MMT-751 MiniMed 530G
+ICSMA-18-219-02,Medtronic,MMT-500 Remote Controller,MMT-508 MiniMed pump
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-511 pump Paradigm
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-554 / MMT-754 MiniMed Veo
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-522(K) / MMT-722(K) Paradigm REAL-TIME
+ICSMA-18-219-02,Medtronic,MMT-503 Remote Controller,MMT-522 / MMT-722 Paradigm REAL-TIME
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis Anesthesia ES,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis Anesthesia System 4000,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis Anesthesia System 3500,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation 4000 T2,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation ES,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyStation,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyRoller,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis ParAssist System,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis PARx,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis CIISafe - Workstation,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis StockStation System,vers:all/*
+ICSMA-18-114-01,"Becton, Dickinson and Company (BD)",BD Pyxis Parx handheld,vers:all/*
+ICSMA-18-137-01,Medtronic,8870 N'Vision removable Application Card,vers:all/*
+ICSMA-18-137-01,Medtronic,8840 N'Vision Clinician Programmer,vers:all/*
+ICSMA-18-142-01,"Becton, Dickinson and Company (BD)",Database (DB) Manager,3.0.1.0
+ICSMA-18-142-01,"Becton, Dickinson and Company (BD)",BD Kiestra TLA WCA InoqulA+ speciman processor - PerformA,<=3.0.0.0
+ICSMA-18-142-01,"Becton, Dickinson and Company (BD)",BD Kiestra TLA WCA InoqulA+ speciman processor - Database (DB) Manager,3.0.1.0
+ICSMA-18-142-01,"Becton, Dickinson and Company (BD)",BD Kiestra TLA WCA InoqulA+ speciman processor - ReadA Overview,<=1.1.0.2
+ICSMA-18-142-01,"Becton, Dickinson and Company (BD)",PerformA,<=3.0.0.0
+ICSMA-18-142-01,"Becton, Dickinson and Company (BD)",ReadA Overview,<=1.1.0.2
+ICSMA-18-025-01,Phillips,IntelliSpace Cardiovascular,<= 2.3.0
+ICSMA-18-226-01,Philips,IntelliSpace Cardiovascular,<= 3.1
+ICSMA-18-226-01,Philips,Xcelera,<= 4.1
+ICSMA-18-233-01,Philips,Philips IntelliVue Information Center iX,B.02
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,Accu-Chek Inform II
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,CoaguChek Pro II
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,CoaguChek XS Plus
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,CoaguChek XS Pro
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,cobas h 232 POC
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,base units (BU)|handheld base units (HBU)
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,Accu-Chek Inform II Base Unit Light
+ICSMA-18-310-01,Roche Diagnostics,Point of Care handheld medical devices,Accu-Chek Inform II Base Unit NEW with Software 04.00.00 or newer
+ICSMA-18-240-01,Qualcomm Life,Allegro RomPager embedded web server,>= 4.01 | <= 4.34
+ICSMA-18-086-01,Philips,Version,<= R8.0.3
+ICSMA-18-277-01,Carestream,RIS Client Builds,<=11.2 on Windows 8.1 with IIS 7.5
+ICSMA-18-165-01,"Natus Medical, Inc. (Natus)",Natus Xltek NeuroWorks,8
+ICSMA-18-058-01,Medtronic,29901 Encore Programmer,vers:all/*
+ICSMA-18-058-01,Medtronic,2090 CareLink Programmer,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Optima 520,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Optima 540,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Optima 640,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Optima 680,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Discovery NM530c,< 1.003
+ICSMA-18-037-02,GE Healthcare,Discovery NM750b,< 2.003
+ICSMA-18-037-02,GE Healthcare,Discovery XR656,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Discovery XR656 Plus,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Revolution XQ/i,vers:all/*
+ICSMA-18-037-02,GE Healthcare,THUNIS-800+,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Centricity PACS Server,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Centricity PACS RA1000,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Centricity PACS-IW,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Centricity DMS,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Discovery VH,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Millenium VG,vers:all/*
+ICSMA-18-037-02,GE Healthcare,eNTEGRA 2.0/2.5 Processing and Review Workstation,vers:all/*
+ICSMA-18-037-02,GE Healthcare,CADstream,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Optima MR360,vers:all/*
+ICSMA-18-037-02,GE Healthcare,GEMNet License server (EchoServer),vers:all/*
+ICSMA-18-037-02,GE Healthcare,Image Vault 3.x medical imaging software,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Infinia,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Infinia with Hawkeye 4 / 1,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Millenium MG,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Millenium NC,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Millenium MyoSIGHT,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Precision MP/i,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Xeleris 1.0,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Xeleris 1.1,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Xeleris 2.1,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Xeleris 3.0,vers:all/*
+ICSMA-18-037-02,GE Healthcare,Xeleris 3.1,vers:all/*
+ICSMA-18-107-01,Abbott Laboratories,Fortify Assura,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Promote Quadra,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Current,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Promote,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Quadra Assura MP,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Unify Quadra,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Quadra Assura,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Ellipse,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Unify,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Fortify,"distributed  < april 1, 2018"
+ICSMA-18-107-01,Abbott Laboratories,Unify Assura,"distributed  < april 1, 2018"
+ICSMA-18-340-01,Philips,Philips HealthSuite Health Android App,vers:all/*
+ICSMA-18-123-01,Philips,Brilliance CT Big Bore,<=2.3.5
+ICSMA-18-123-01,Philips,Brilliance iCT,<=4.1.6
+ICSMA-18-123-01,Philips,Brilliance iCT,<=3.2.4
+ICSMA-18-123-01,Philips,Brilliance 64,<=2.6.2
+ICSMA-18-312-01,Philips,iSite PACS,vers:all/*
+ICSMA-18-312-01,Philips,IntelliSpace PACS,vers:all/*
+ICSMA-18-277-02,Change Healthcare,PeerVue Web Server,<7.6.2
+ICSMA-18-228-01,Philips,PageWriter TC10 TC20 TC30 TC50 TC70 Cardiographs,<May 2018
+ICSMA-18-347-01,Medtronic,CareLink 9790 Programmer,vers:all/*
+ICSMA-18-347-01,Medtronic,29901 Encore Programmer,vers:all/*
+ICSMA-18-347-01,Medtronic,CareLink 2090 Programmer,vers:all/*
+ICSMA-18-179-01,Medtronic,24952 MyCareLink Monitor,vers:all/*
+ICSMA-18-179-01,Medtronic,24950 MyCareLink Monitor,vers:all/*
+ICSMA-18-037-01,Vyaire Medical,CareFusion Upgrade Utility used with Windows XP systems,<= 2.0.2.2
+ICSMA-18-219-01,Medtronic,24950 MyCareLink Monitor,vers:all/*
+ICSMA-18-219-01,Medtronic,24952 MyCareLink Monitor,vers:all/*
+ICSMA-18-137-02,Philips,EncoreAnywhere APAC,<= 2.36.3.3
+ICSMA-18-235-01,"Becton, Dickinson and Company (BD)",Alaris CC,<= 2.3.6
+ICSMA-18-235-01,"Becton, Dickinson and Company (BD)",Alaris TIVA,<= 2.3.6
+ICSMA-18-235-01,"Becton, Dickinson and Company (BD)",Alaris GH,<= 2.3.6
+ICSMA-18-235-01,"Becton, Dickinson and Company (BD)",Alaris GS,<= 2.3.6
+ICSMA-18-128-01,Silex Technology and GE Healthcare,SX-500,* (end-of-life 2011)
+ICSMA-18-128-01,Silex Technology and GE Healthcare,GEH-500,<= 1.54 (integrated into GE MobileLink)
+ICSMA-18-128-01,Silex Technology and GE Healthcare,GEH-SD-320AN,<= GEH-1.1 (integrated into GE MobileLink)
+ICSMA-18-128-01,Silex Technology and GE Healthcare,SD-320AN,<= 2.01 (end-of-life Nov 2017)
+ICSMA-18-144-01,BeaconMedaes,TotalAlert Scroll Medical Air Systems,<= 4107600010.23
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems 3500/3500xL Series Data Collection Software,<=4.0.2
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems 3730/3730xL Series Data Collection Software,<=5.0.2
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems SeqStudio Genetic Analyzer Data Collection Software,<=1.2.5
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems SeqStudio Flex Series Instrument Software,<=1.2.0
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems GeneMapper ID-X Software,<=v1.7.3
+ICSMA-26-216-01,Thermo Fisher,Applied Biosystems 3130 Series Data Collection Software,<=4.1
+ICSMA-26-216-01,Thermo Fisher,ABI PRISM 3100/3100-Avant Data Collection Software,<=2.0
+ICSMA-26-216-01,Thermo Fisher,ABI PRISM 310 Data Collection Software,<=3.1
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Lite),1.1.8
+ICSMA-26-223-02,Pulsetto,Vagus Nerve Stimulator (Fit),1.1.22
+ICSMA-26-146-01,Eppendorf,BioFlo 320 Bioreactor,vers:all/*
+ICSMA-26-288-01,Thermo Fisher,Torrent Suite Software,<=5.18
+ICSMA-26-351-02,Oxford Instruments,Imaris Viewer,<=11.01
+ICSMA-26-083-01,Grassroots,Grassroots DICOM (GDCM),3.2.2
+ICSMA-26-335-02,OFFIS DCMTK,Toolkit,>=3.5.4|<=3.7.0
+ICSMA-26-148-01,Fourth Frontier,Frontier X Android application,<v15.0.0
+ICSMA-26-148-01,Fourth Frontier,Frontier X IOS application,<v25.0.0
+ICSMA-26-148-01,Fourth Frontier,Frontier X2,vers:all/*
+ICSMA-26-253-02,Orthanc,DICOM Server,<1.13.0.
+ICSMA-26-169-01,Apollo Pharmacy,Blood Glucose Monitoring System (Model No. APG-01 BT),0x0110_v1.1.0
+ICSMA-26-181-01,OFFIS,DCMTK,<=3.7.0
+ICSMA-26-218-01,Medixant,RadiAnt DICOM,<=2025.2
+ICSMA-26-344-01,Mindray,TE7 Max,<=5.9.0
+ICSMA-26-344-01,Mindray,TE7 Max,>=5.0.0|<=5.9.0
+ICSMA-26-344-01,Mindray,TE5,<=5.9.0
+ICSMA-26-344-01,Mindray,TE5,>=5.0.0|<=5.9.0
+ICSMA-26-344-01,Mindray,TE7,<=5.9.0
+ICSMA-26-344-01,Mindray,TE7,>=5.0.0|<=5.9.0
+ICSMA-26-225-01,Flow Neuroscience,Flow Neuroscience FL-100,<July_2026
+ICSMA-26-225-01,Flow Neuroscience,Halo Neuroscience FL-100,<July_2026
+ICSMA-26-176-01,pydicom,pynetdicom,>=v1.0.0|<v3.0.4
+ICSMA-26-223-01,Quanovate Tech Inc. (operating as Mira / Mira Care),Mira Monitor Firmware,1.7.1.47
+ICSMA-26-223-01,Quanovate Tech Inc. (operating as Mira / Mira Care),Mira Android App,4.5.15.4
+ICSMA-26-295-01,InterSystems Corporation,InterSystems IRIS for Health,2026.2.0.221
+ICSMA-26-295-01,InterSystems Corporation,InterSystems IRIS for Health,2026.1.0.235
+ICSMA-26-295-01,InterSystems Corporation,InterSystems IRIS for Health,2025.3.0.226
+ICSMA-26-041-01,ZOLL,ePCR IOS Mobile Application,2.6.7
+ICSMA-26-351-01,OFFIS DCMTK,Toolkit,<3.6.9
+ICSMA-26-351-01,OFFIS DCMTK,Toolkit,<3.7.1
+ICSMA-26-335-01,Innovar Healthcare,BridgeLink,<26.3.1
+ICSMA-26-335-01,Nextgen Healthcare,Mirth Connect,<=4.7.1
+ICSMA-26-335-01,Nextgen Healthcare,Mirth Connect,<4.7.0
+ICSMA-26-335-01,Open Integration Engine,Open Integration Engine,<=4.6.0
+ICSMA-26-349-01,Advance Care,IP Nurse Call System (web management interface),vers:all/*
+ICSMA-26-253-01,NextGen Healthcare,Mirth Connect,<=v4.7.1
+ICSMA-26-288-02,J4Care,dcm4chee-arc-light,5.35.1
+ICSMA-26-176-02,Open Health Imaging Foundation (OHIF),OHIF DICOM Web Viewer Framework,<=v3.12.0
+ICSMA-24-151-01,Baxter,Welch Allyn Product Configuration Tool,<=1.9.4.1
+ICSMA-24-058-01,Santesoft,Sante DICOM Viewer Pro,<=14.0.3
+ICSMA-24-060-01,MicroDicom,MicroDicom DICOM Viewer,<=2023.3_Build_9342
+ICSMA-24-163-01,MicroDicom,DICOM Viewer,<2024.2
+ICSMA-24-151-02,Baxter,Welch Allyn Connex Spot Monitor (CSM),<=1.52
+ICSMA-24-254-01,BPL Medical Technologies,Be Well Android Application,<=3.64
+ICSMA-24-254-01,BPL Medical Technologies,PWS-01-BT,vers:all/*
+ICSMA-24-354-01,Ossur,Logic Mobile Application,<1.5.5
+ICSMA-24-319-01,Baxter,Life2000 Ventilation System,<=06.08.00.00
+ICSMA-24-065-01,Santesoft,Sante FFT Imaging,<=1.4.1
+ICSMA-24-200-01,Philips,Vue PACS,<12.2.8.410
+ICSMA-24-023-01,Orthanc,Osimis WebViewer,1.4.2.0-9d9eff4
+ICSMA-24-352-01,"Becton, Dickinson and Company (BD)",BD BACTEC Blood Culture System,vers:all/*
+ICSMA-24-352-01,"Becton, Dickinson and Company (BD)",BD COR System,vers:all/*
+ICSMA-24-352-01,"Becton, Dickinson and Company (BD)",BD EpiCenter Microbiology Data Management System,vers:all/*
+ICSMA-24-352-01,"Becton, Dickinson and Company (BD)",BD MAX System,vers:all/*
+ICSMA-24-352-01,"Becton, Dickinson and Company (BD)",BD Phoenix M50 Automated Microbiology System,vers:all/*
+ICSMA-24-352-01,"Becton, Dickinson and Company (BD)",BD Synapsys Informatics Solution,vers:all/*
+ICSMA-24-249-01,Baxter,Baxter Connex Health Portal,<8/30/2024
+ICSMA-17-215-02,Siemens,Siemens PET/CT Systems Windows 7-Based,vers:all/*
+ICSMA-17-215-02,Siemens,Siemens SPECT/CT Systems Windows 7-Based,vers:all/*
+ICSMA-17-215-02,Siemens,Siemens SPECT Workplaces/Symbia.net Windows 7-Based,vers:all/*
+ICSMA-17-215-02,Siemens,Siemens SPECT Systems Windows 7-Based,vers:all/*
+ICSMA-17-250-02A,Smiths Medical,Medfusion 4000 Wireless Syringe Infusion Pump,1.1
+ICSMA-17-250-02A,Smiths Medical,Medfusion 4000 Wireless Syringe Infusion Pump,1.6
+ICSMA-17-250-02A,Smiths Medical,Medfusion 4000 Wireless Syringe Infusion Pump,1.5
+ICSMA-17-250-01,i-SENS Inc,SmartLog Diabetes Management Software,< 2.4.0
+ICSMA-17-215-01,Siemens,Siemens SPECT Workplaces/Symbia.net Windows XP-Based,vers:all/*
+ICSMA-17-215-01,Siemens,Siemens SPECT/CT Systems Windows XP-Based,vers:all/*
+ICSMA-17-215-01,Siemens,Siemens SPECT Systems Windows XP-Based,vers:all/*
+ICSMA-17-215-01,Siemens,Siemens PET/CT Systems Windows XP-Based,vers:all/*
+ICSMA-17-082-02,B. Braun,SpaceStation with SpaceCom module (integrated as part number 8713142U),< 012U000040
+ICSMA-17-082-02,B. Braun,SpaceStation (part number 8713140U) with installed SpaceCom module (part number 8713160U),< 012U000040
+ICSMA-17-017-02,"Becton, Dickinson and Company (BD)",Alaris 8015 PC unit,9.7
+ICSMA-17-017-02,"Becton, Dickinson and Company (BD)",Alaris 8015 PC unit,<= 9.33
+ICSMA-17-017-02,"Becton, Dickinson and Company (BD)",Alaris 8015 PC unit,<= 9.5
+ICSMA-17-229-01,Philips,DoseWise Portal,1.1.7.333 | 2.1.1.3069
+ICSMA-17-318-01,Philips,IntelliSpace Cardiovascular,<= 2.3.0
+ICSMA-17-318-01,Philips,Xcelera,<= R4.1L1
+ICSMA-17-292-01,Boston Scientific,ZOOM LATITUDE Programmer/Recorder/Monitor (PRM) - Model 3120,vers:all/*
+ICSMA-17-017-01,"Becton, Dickinson and Company (BD)",Alaris 8000 PC unit,vers:all/*
+ICSMA-17-241-01,Abbott Laboratories,Accent MRI,< august 28
+ICSMA-17-241-01,Abbott Laboratories,Assurity/Allure,< august 28
+ICSMA-17-241-01,Abbott Laboratories,Assurity MRI,< august 28
+ICSMA-17-241-01,Abbott Laboratories,Accent/Anthem,< august 28
+ICSMA-17-082-01,"Becton, Dickinson and Company (BD)",PerformA,<= 2.0.14.0
+ICSMA-17-082-01,"Becton, Dickinson and Company (BD)",KLA Journal Service,<= 1.0.51
+ICSMA-17-332-01,Johnson & Johnson,Ethicon Endo-Surgery Generator Gen11,<  november 29 2017
+ICSMA-17-009-01A,St. Jude Medical,Inductive models EX1100,< 8.2.2
+ICSMA-17-009-01A,St. Jude Medical,Inductive models EX1100 with MerlinOnDemand capability,< 8.2.2
+ICSMA-17-009-01A,St. Jude Medical,RF models EX1150,< 8.2.2
+ICSMA-17-227-01,"BMC Medical, 3B Medical",Luna CPAP Machine,<  july 1 2017
+ICSMA-17-255-01,Philips,IntelliVue MX40 Patient Worn Monitor (WLAN only),< B.06.18
+ICSMA-16-306-01,Smiths Medical,CADD-Solis Medication Safety Software,1.0
+ICSMA-16-306-01,Smiths Medical,CADD-Solis Medication Safety Software,2.0
+ICSMA-16-306-01,Smiths Medical,CADD-Solis Medication Safety Software,3.0
+ICSMA-16-306-01,Smiths Medical,CADD-Solis Medication Safety Software,3.1
+ICSMA-16-279-01,Animas,OneTouch Ping insulin pump system,vers:all/*
+ICSMA-25-301-01,Vertikal Systems,Hospital Manager Backend Services,<=September_19_2025
+ICSMA-25-128-01,Pixmeo,OsiriX MD,<=14.0.1_Build_2024-02-28
+ICSMA-25-051-01,Medixant,RadiAnt DICOM Viewer,2024.02
+ICSMA-25-072-01,Philips,Intellispace Cardiovascular (ISCV),<=4.1
+ICSMA-25-072-01,Philips,Intellispace Cardiovascular (ISCV),<=5.1
+ICSMA-25-044-01,Qardio,Qardio Heart Health IOS Mobile Application,2.7.4
+ICSMA-25-044-01,Qardio,Qardio Heart Health Android Mobile Application,2.5.1
+ICSMA-25-044-01,Qardio,QardioARM A100,vers:all/*
+ICSMA-25-198-01,Panoramic Corporation,Digital Imaging Software,9.1.2.7600
+ICSMA-25-100-01,INFINITT Healthcare,INFINITT PACS System Manager,<=3.0.11.5_BN9
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,01-03
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,01-04
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,01-05
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,01-06
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,02-10
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,02-11
+ICSMA-25-296-01,NIHON KOHDEN,Central Monitor CNS-6201,02-40
+ICSMA-25-079-01,Santesoft,Sante DICOM Viewer Pro,<=14.1.2
+ICSMA-25-037-02,Orthanc,Orthanc server,<1.5.8
+ICSMA-25-160-01,MicroDicom,DICOM Viewer,<=2025.2_Build_8154
+ICSMA-25-233-01,FUJIFILM Healthcare Americas Corporation,Synapse Mobility,<8.2
+ICSMA-25-345-01,Grassroots,Grassroots DICOM (GDCM),<=3.0.24
+ICSMA-25-345-01,Grassroots,SimpleITK,<=2.5.2
+ICSMA-25-345-01,Grassroots,medInria,<=4.0
+ICSMA-25-030-01,Contec Health,CMS8000 Patient Monitor Firmware,smart3250-2.6.27-wlan2.1.7.cramfs
+ICSMA-25-030-01,Contec Health,CMS8000 Patient Monitor Firmware,CMS7.820.075.08/0.74(0.75)
+ICSMA-25-030-01,Contec Health,CMS8000 Patient Monitor Firmware,CMS7.820.120.01/0.93(0.95)
+ICSMA-25-030-01,Contec Health,CMS8000 Patient Monitor,vers:all/*
+ICSMA-25-121-01,MicroDicom,DICOM Viewer,<=2025.1_Build_3321
+ICSMA-25-224-01,Santesoft,Sante PACS Server,<4.2.3
+ICSMA-25-148-01,Santesoft,Sante DICOM Viewer Pro,<=14.2.1
+ICSMA-25-037-01,MicroDicom,MicroDicom DICOM Viewer,2024.03
+ICSMA-25-345-02,Varex Imaging,Panoramic Dental Imaging Software,<6.6.1.490
+ICSMA-25-058-01,Dario Health,USB-C Blood Glucose Monitoring System Starter Kit Android Applications,<=5.8.7.0.36
+ICSMA-25-058-01,Dario Health,Dario Application Database and Internet-based Server Infrastructure,vers:all/*
+ICSMA-25-336-01,Mirion Medical,EC2 Software NMIS BioDose,<23.0
+ICSMA-25-294-01,Oxford Nanopore Technologies,MinKNOW,<24.06
+ICSMA-25-294-01,Oxford Nanopore Technologies,MinKNOW,<24.11
+ICSMA-25-205-01,Medtronic,MyCareLink Patient Monitor model 24950,vers:all/*
+ICSMA-25-205-01,Medtronic,MyCareLink Patient Monitor model 24952,vers:all/*
+ICSMA-25-364-01,WHILL Inc.,Model C2 Electric WheelChair,<HMI_v3.00
+ICSMA-25-364-01,WHILL Inc.,Model F Power Chair,<HMI_v3.01
+ICSMA-22-263-01,Medtronic,MiniMed 620G,MMT-1710
+ICSMA-22-263-01,Medtronic,MiniMed 630G,MMT-1715 | MMT-1754 | MMT-1755
+ICSMA-22-263-01,Medtronic,MiniMed 640G,MMT-1711 | MMT-1712 | MMT-1751 | MMT-1752
+ICSMA-22-263-01,Medtronic,MiniMed 670G,MMT-1740 | MMT-1741 | MMT-1742 | MMT-1760 | MMT-1762 | MMT-1762 | MMT-1780 | MMT-1781 | MMT-1782
+ICSMA-22-151-02,"Becton, Dickinson and Company (BD)",BD Synapsys,4.20 | 4.20 SR1 | 4.30
+ICSMA-22-088-01,Philips,e-Alert,<= 2.7
+ICSMA-22-298-01,AliveCor,Kardia App Android application,<=5.17.1-754993421
+ICSMA-22-298-01,AliveCor,KardiaMobile IoT device,vers:all/*
+ICSMA-22-167-01,"Hillrom and ELI, Baxter International Inc.",Welch Allyn ELI 150c/BUR 150c/MLBUR 150c Resting Electrocardiograph,<= 2.2.0
+ICSMA-22-167-01,"Hillrom and ELI, Baxter International Inc.",Welch Allyn ELI 250c/BUR 250c Resting Electrocardiograph,<= 2.1.2
+ICSMA-22-167-01,"Hillrom and ELI, Baxter International Inc.",Welch Allyn ELI 280/BUR280/MLBUR 280 Resting Electrocardiograph,<= 2.3.1
+ICSMA-22-167-01,"Hillrom and ELI, Baxter International Inc.",Welch Allyn ELI 380 Resting Electrocardiograph,<= 2.6.0
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis ES Anesthesia Station,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis StockStation,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyCenter,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyRoller,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyStation,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyStation EC,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyStation RF auxiliary,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Rowa Pouch Packaging Systems,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis CIISafe,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis Logistics,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedBank,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation 4000,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation ES,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation ES Server,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis ParAssist,vers:all/*
+ICSMA-22-151-01,"Becton, Dickinson and Company (BD)",BD Pyxis Rapid Rx,vers:all/*
+ICSMA-22-095-01,LifePoint Informatics,Patient Portal,LPI 3.5.12.P30
+ICSMA-22-277-01,"Becton, Dickinson and Company (BD)",BD Totalys MultiProcessor,<= 1.70
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,<=smart3250-2.6.27-wlan2.1.7.cramfs
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,<=CMS7.820.075.08/0.740.75
+ICSMA-22-244-01,Contec Health,CMS8000 CONTEC ICU CCU Vital Signs Patient Monitor,<=CMS7.820.120.01/0.930.95
+ICSMA-22-335-01,"Becton, Dickinson and Company (BD)",BodyGuard Pumps,vers:all/*
+ICSMA-22-335-01,"Becton, Dickinson and Company (BD)",CME BodyGuard 323,2nd Edition
+ICSMA-22-335-01,"Becton, Dickinson and Company (BD)",CME BodyGuard 323 Color Vision,2nd Edition
+ICSMA-22-335-01,"Becton, Dickinson and Company (BD)",CME BodyGuard 323 Color Vision,3rd Edition
+ICSMA-22-335-01,"Becton, Dickinson and Company (BD)",CME BodyGuard Twins,2nd Edition
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis Anesthesia Station ES,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis Med Link Family,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedBank,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation 4000,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation ES,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis MedStation ES Server,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis ParAssist,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis PharmoPack,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis ProcedureStation (including EC),vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis Rapid Rx,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis StockStation,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis Anesthesia Station 4000,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyCenter,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis SupplyRoller,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)","BD Pyxis SupplyStation (including RF, EC, CP)",vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis Track and Deliver,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Rowa Pouch Packaging Systems,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis CATO,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis CIISafe,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis Inventory Connect,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis IV Prep,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis JITrBUD,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis KanBan RF,vers:all/*
+ICSMA-22-062-01,"Becton, Dickinson and Company (BD)",BD Pyxis Logistics,vers:all/*
+ICSMA-22-006-01,Philips,Engage Software,<= 6.2.1
+ICSMA-22-251-01,Baxter,Baxter Spectrum IQ,9.x model 35700BAX3
+ICSMA-22-251-01,Baxter,Baxter Spectrum IQ LVP,9.x (with Wireless Battery Modules >= 22D19 | <= v22D28)
+ICSMA-22-251-01,Baxter,Sigma Spectrum,8.x model 35700BAX2
+ICSMA-22-251-01,Baxter,Sigma Spectrum,6.x model 35700BAX
+ICSMA-22-251-01,Baxter,Sigma Spectrum LVP,8.x (Wireless Battery Modules v17 | v17D19 >= 20D29 | <= 20D32 | >= 22D24 | <= 22D28)
+ICSMA-22-251-01,Baxter,Sigma Spectrum LVP,6.x (Wireless Battery Modules (16 | 16D38 | 17 | 17D19 | >= 20D29 | <= v20D32 | >= 22D24 | <= v22D28)
+ICSMA-22-062-02,"Becton, Dickinson and Company (BD)",BD Viper LT system,>= 2.0
+ICSMA-22-174-01,OFFIS,DCMTK,< 3.6.7
+ICSMA-21-322-01,Philips,IntelliBridge EC 40 Hub,<= C.00.04
+ICSMA-21-322-01,Philips,IntelliBridge EC 80 Hub,<= C.00.04
+ICSMA-21-215-01,Swisslog Healthcare,Nexus Control Panel,< 7.2.5.7
+ICSMA-21-047-01,Hamilton Medical AG,T1 Ventilator,<= 2.2.3
+ICSMA-21-343-01,Hillrom,Welch Allyn Connex Cardio,>= 1.0.0 | <= 1.1.1
+ICSMA-21-343-01,Hillrom,Welch Allyn Q-Stress Cardiac Stress Testing System,>= 6.0.0 | <= 6.3.1
+ICSMA-21-343-01,Hillrom,Welch Allyn X-Scribe Cardiac Stress Testing System,>= 5.01 | <= 6.3.1
+ICSMA-21-343-01,Hillrom,Welch Allyn R-Scribe Resting ECG System,>= 5.01 | <= 7.0.0
+ICSMA-21-343-01,Hillrom,Welch Allyn H-Scribe Holter Analysis System,>= 5.01 | <= 6.4.0
+ICSMA-21-343-01,Hillrom,Welch Allyn Diagnostic Cardiology Suite,2.1.0
+ICSMA-21-343-01,Hillrom,Welch Allyn Vision Express,>= 6.1.0 | <= 6.4.0
+ICSMA-21-012-01,"SOOIL Developments Co, Ltd.",AnyDana-A,< 3.0
+ICSMA-21-012-01,"SOOIL Developments Co, Ltd.",Dana Diabecare RS,< 3.0
+ICSMA-21-012-01,"SOOIL Developments Co, Ltd.",AnyDana-i,< 3.0
+ICSMA-21-175-01,Philips,Interoperability Solution XDS,>= 2.5 | <= 3.11
+ICSMA-21-175-01,Philips,Interoperability Solution XDS,>= 2018-1 | <= 2021-1
+ICSMA-21-294-01,B. Braun Medical,Battery Pack SP with Wi-Fi,<= L81
+ICSMA-21-294-01,B. Braun Medical,Data module compactPlus,A10 < A11
+ICSMA-21-294-01,B. Braun Medical,SpaceStation with SpaceCom 2,<= L81
+ICSMA-21-294-01,B. Braun Medical,SpaceStation with SpaceCom 2,<= 012U000061
+ICSMA-21-294-01,B. Braun Medical,Battery pack SP with WiFi,<= 028U000061
+ICSMA-21-187-01,Philips,Vue PACS,<= 12.2.x.x
+ICSMA-21-187-01,Philips,Vue Motion,<= 12.2.1.5
+ICSMA-21-187-01,Philips,Vue MyVue,<= 12.2.x.x
+ICSMA-21-187-01,Philips,Vue Speech,<= 12.2.x.x
+ICSMA-21-308-01,Philips,Tasy EMR HTML5,<= 3.06.1803
+ICSMA-21-322-02,Philips,Efficia CM Series,A.01 <= C.0x | 4.0
+ICSMA-21-322-02,Philips,Patient Information Center iX (PIC iX),B.02 | C.02 | C.03
+ICSMA-21-007-01,Innokas Yhtymä Oy,VC150,<1.7.15
+ICSMA-21-196-01,Ypsomed,Ypsomed mylife App,< 1.7.5
+ICSMA-21-196-01,Ypsomed,Ypsomed mylife Cloud,< 1.7.2
+ICSMA-21-019-01,Philips,Interventional Workspot,(Release 1.3.2 1.4.0 1.4.1 1.4.3 1.4.5)
+ICSMA-21-019-01,Philips,ViewForum,6.3V1L10
+ICSMA-21-019-01,Philips,Coronary Tools/Dynamic Coronary Roadmap/Stentboost Live,1.0
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Spot Monitor (CSM),< 1.52
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Integrated Wall System (CIWS),< 2.43.02
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Vital Signs Monitor (CVSM),< 2.43.02
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Central Station (CS),< 1.8.4 Service Pack 01
+ICSMA-21-152-01,Hillrom,Welch Allyn Spot Vital Signs 4400 Device (Spot 4400) / Welch Allyn Spot 4400 Vital Signs Extended Care Device,< 1.11.00
+ICSMA-21-152-01,Hillrom,Welch Allyn Software Development Kit (SDK),< 3.2
+ICSMA-21-152-01,Hillrom,Welch Allyn Service Tool,< 1.10
+ICSMA-21-152-01,Hillrom,Welch Allyn Connex Device Integration Suite - Network Connectivity Engine (NCE),< 5.3
+ICSMA-21-152-01,Hillrom,Welch Allyn Service Monitor,< 1.7.0.0
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882300 Gemini 16 Slice
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882160 Gemini Dual
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882400 Gemini GXL 10 Slice
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882390 Gemini GXL 6 Slice
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882410 Gemini GXL 16 Slice
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882412 GEMINI LXL
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882473 Gemini TF Ready
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882470 Gemini TF 16 w/ TOF Performance
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882471 Gemini TF 64 w/ TOF Performance
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882476 Gemini TF Big Bore
+ICSMA-21-084-01,Philips,Gemini PET/CT Family,882438 TruFlight Select PET/CT
+ICSMA-21-355-01,Fresenius Kabi,Agilia Connect WiFi module of the pumps,<= D25
+ICSMA-21-355-01,Fresenius Kabi,Agilia Partner maintenance software,<= 3.3.0
+ICSMA-21-355-01,Fresenius Kabi,Agilia Link+,<= 3.0 D15
+ICSMA-21-273-01,Boston Scientific,ZOOM LATITUDE Programmer/Recorder/Monitor (PRM) Model,3120
+ICSMA-21-313-01,Philips,MRI 1.5T,>=5.3|<5.8.1
+ICSMA-21-313-01,Philips,MRI 3T,>=5.3|<5.8.1
+ICSMA-21-161-01,ZOLL,Defibrillator Dashboard,< 2.2
