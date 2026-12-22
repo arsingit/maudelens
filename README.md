@@ -4,9 +4,9 @@ The FDA lists 1,709 AI-enabled medical devices. MAUDElens shows what two public 
 
 https://github.com/user-attachments/assets/2d719f9f-e3cf-42fb-8af6-600a4292ad04
 
-It links three public sources: the FDA list of AI-enabled devices, FDA adverse event reports (MAUDE, through openFDA) and CISA medical advisories. For every device it counts reports, flags the ones that concern the software's analytic output, and checks whether the vendor has a security advisory. It works offline on files you download yourself.
+The classifier scores in the video are from an earlier version and have been replaced by the ones below.
 
-![MAUDElens demo page](images/app.png)
+It links three public sources: the FDA list of AI-enabled devices, FDA adverse event reports (MAUDE, through openFDA) and CISA medical advisories. For every device it counts reports, flags the ones that concern the software's analytic output, and checks whether the vendor has a security advisory. It works offline on files you download yourself.
 
 An interactive copy of the recorded results is in [`demo/index.html`](demo/index.html). Open it in a browser, or serve the repository with GitHub Pages.
 
@@ -15,12 +15,15 @@ An interactive copy of the recorded results is in [`demo/index.html`](demo/index
 - 116 of 1,705 devices (6.8%) have any MAUDE report. Six devices hold 64% of the 2,580 reports.
 - 451 reports describe an algorithm problem in their text but carry no software or algorithm problem code from FDA's own coding.
 - No report describes a security event. The one keyword match was the product name CyberKnife.
-- 328 listed devices come from 15 vendor groups named in CISA medical advisories; a product-name match finds 11 candidate pairs, most of them a different product of the same family.
-- On 300 labelled reports, a text classifier scores F1 0.79 on a random split and 0.45 on devices it has not seen. A plain keyword rule scores 0.71.
+- CISA's affected-product sections name the product family of 86 listed devices, including four of the six with the most MAUDE reports. No affected version could be confirmed for a listed submission.
+- Older devices have a report more often, but with the same 12 months of follow-up the difference disappears.
+- Text classifiers that find wrong-result reports score F1 0.94 with random folds, 0.52 on new devices and 0.38 on new manufacturers. A lookup that never reads the text scores 0.91 with random folds.
 
-The labelled results are provisional: the labels were drafted with an AI assistant and are still being checked by hand. See [`docs/deviation_log.md`](docs/deviation_log.md).
+The analysis files behind these numbers are in [`supplement/`](supplement/).
 
-![F1 by method](images/p1_f1_by_method.png)
+The target is the problem code filed with each report; no hand or AI labels are used. See [`docs/deviation_log.md`](docs/deviation_log.md).
+
+![F1 by validation setting](images/p1_f1_by_split.svg)
 
 ## Using it
 
