@@ -1,0 +1,28 @@
+{
+ "model": "emilyalsentzer/Bio_ClinicalBERT",
+ "max_tokens": 512,
+ "epochs": 3,
+ "batch": 16,
+ "lr": 2e-05,
+ "seed": 0,
+ "share_cut": 0.255,
+ "vendor": {
+  "f1_capped": 0.487,
+  "f1_uncapped": 0.551,
+  "precision_capped": 0.506,
+  "recall_capped": 0.47
+ },
+ "random": {
+  "f1_capped": 0.937,
+  "f1_uncapped": 0.979,
+  "precision_capped": 0.947,
+  "recall_capped": 0.928
+ },
+ "device": {
+  "f1_capped": 0.602,
+  "f1_uncapped": 0.679,
+  "precision_capped": 0.684,
+  "recall_capped": 0.538
+ },
+ "flag_all_capped": 0.445
+}
